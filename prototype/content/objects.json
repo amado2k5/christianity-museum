@@ -1,0 +1,1016 @@
+{
+ "about": "Twelve objects of Christian use from open catalogues, and one photograph of a khachkar.",
+ "warning": "A missing mark proves nothing: two of the pictures looked at show a figure that no mark names. Manifest says looked_at false for all museum pictures.",
+ "with_picture_on_drive": 8,
+ "not_found": [
+  "communion token (the two candidates with this word are a trade catalogue and a painting)",
+  "khachkar as a museum object",
+  "Syriac manuscript as a museum object: the British Library descriptions are text only",
+  "hymnal with a picture",
+  "bell with a picture",
+  "Chicago pictures: not fetched"
+ ],
+ "reserves_with_picture": [
+  {
+   "museum": "met",
+   "id": "40552",
+   "title": "[Rosary]",
+   "place": "Philippines",
+   "note": "picture shows a museum tag; plain study photograph"
+  },
+  {
+   "museum": "met",
+   "id": "477148",
+   "title": "Double-Sided Gospel Leaf",
+   "place": "Ethiopia",
+   "note": "not looked at"
+  },
+  {
+   "museum": "met",
+   "id": "475416",
+   "title": "Ampulla (Flask) of Saint Menas",
+   "note": "saint's image to be expected from the title"
+  }
+ ],
+ "candidate_files_note": "The candidates-*.jsonl files are lists made by the harvest from the catalogues; they have no manifest line of their own. The facts here come from the catalogues, which have one.",
+ "objects": [
+  {
+   "museum": "The Walters Art Museum",
+   "object_id": "4545",
+   "kind": "processional cross",
+   "region": "Ethiopia",
+   "accession": "54.2894",
+   "title": "Processional Cross",
+   "date": "15th century (Solomonic)",
+   "culture": "Christian Highland Ethiopian",
+   "medium": "copper alloy",
+   "dimensions": "Overall: 10 1/4 × 6 1/4 × 13/16 in. (26 × 15.9 × 2 cm)",
+   "credit_line": "Walters Art Museum, 1996, by purchase.",
+   "provenance": "Robert and Nancy Nooter Collection [Nooter 20.20], Washington, D.C.; Walters Art Museum, 1996, by purchase.",
+   "inscriptions": null,
+   "public_domain": "the data file is CC0; the file has no rights field for the object or its picture (candidate file: null)",
+   "object_url": "https://purl.thewalters.org/art/54.2894",
+   "fields": "AccessionNumber, Title, DateText, Culture, Medium, Dimensions, CreditLine, Provenance, Inscriptions, ResourceURL",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-walters.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "weak"
+   },
+   "figure": "not known: no picture on the drive; look before use",
+   "picture_on_drive": "none: the picture was not fetched",
+   "full_catalogue_record": {
+    "ObjectID": "4545",
+    "AccessionNumber": "54.2894",
+    "ObjectName": "processional crosses; sculptures",
+    "DateBeginYear": "1400",
+    "DateEndYear": "1499",
+    "DateText": "15th century (Solomonic)",
+    "Title": "Processional Cross",
+    "Dimensions": "Overall: 10 1/4 × 6 1/4 × 13/16 in. (26 × 15.9 × 2 cm)",
+    "Medium": "copper alloy",
+    "Culture": "Christian Highland Ethiopian",
+    "Classification": "Metal",
+    "ResourceURL": "https://purl.thewalters.org/art/54.2894",
+    "Description": "The exceptional quality of this cross demonstrates the high level of technical skill attained by the monastic artisans of the 15th century. Its multiple openings create a complicated pattern composed of nine interlocking circles enclosed within a quatrelobe frame. Intricate ribbon work fills the boundary between this frame and the circular shapes of the interior. Fine linear decoration completes the design and accentuates the delicate appearance of the composition. At the outside edges of the terminal points of the cross, intertwining lines end in serpentine curves. The snake-like forms assume a more distinct shape on either side of the looping brackets that secure the cross to its base. Such details possibly incorporate references to the brazen serpent of Moses as described in the Book of Numbers (21:4-9). In the wake of a devastating plague of poisonous snakes, God instructed the Israelites to erect a brass serpent upon a pole. Because gazing upon this object was believed to cure those bitten, Christians interpreted the brazen serpent as a prefiguration of the redemptive cross of Christ. The three large crosses at the terminal positions appear to emerge, plant-like, from the diamond-shaped supports that connect them to the frame. The organic shape of these details alludes to the sprouting leaves of the Tree of Paradise, an object with which the cross was often associated. The perforated crosses that flank the shaft would have secured the fabric with which the cross was \"dressed\" for processions. The intricate patterns and brilliant execution make this object one of the most important crosses to exist outside of Ethiopia. For the latest information about this object, Processional Cross , visit the Online Collection of the Walters Art Museum.",
+    "CreditLine": "Walters Art Museum, 1996, by purchase.",
+    "Provenance": "Robert and Nancy Nooter Collection [Nooter 20.20], Washington, D.C.; Walters Art Museum, 1996, by purchase.",
+    "Images": "PS4_54.2894_SideB_DD_AT21_25605-tms.jpg|PL1_54.2894_SideA_TR_T01II.jpg|PS4_54.2894_SideA_DD_AT21_25601-tms.jpg",
+    "CollectionID": "ETH",
+    "MuseumLocation": "To learn whether this object is now on view, and in which gallery, visit https://purl.thewalters.org/art/54.2894",
+    "Creators": "6264",
+    "Exhibitions": "962|955|1958"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/walters-art.csv",
+   "inside": "object id 4545",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Walters Art Museum open data)",
+   "licence_class": "cc0"
+  },
+  {
+   "museum": "The Walters Art Museum",
+   "object_id": "1385",
+   "kind": "Gospel book",
+   "region": "Armenian; the provenance names the church of St. Stephen in Tokat",
+   "accession": "W.544",
+   "title": "Gospels",
+   "date": "1666",
+   "culture": "Armenian",
+   "medium": "ink and pigments on cream color paper covered with brown goatskin; silk embroidered headbands",
+   "dimensions": "Folio H: 7 3/4 × W: 5 1/2 in. (19.7 × 14 cm)",
+   "credit_line": "Walters Art Museum, 1931, by bequest.[1] On deposit as a memorial for Khan Sult'an, his father T'at'os, his mother Ghimat', his brother T'oros, and his sons Sahak' and Abraham[2] The precise location of the manuscript is unknown between 1666 and 1925, and it may have been removed from Armenian territory at some point during the 19th-century Armenian Massacres, World War I, or the Armenian Genocide.",
+   "provenance": "Written by the scribe Mik'ayel, 1666, [location unknown]. Church of Surb Step’anos (St. Stephen), Tokat, Armenia [Türkiye] [1], [date of acquisition unknown] [2]. Dikran Kelekian, New York and Paris, by 1925, [mode of acquisition unknown] [inv. no. 5519]; Henry Walters, Baltimore, 1925, by purchase; Walters Art Museum, 1931, by bequest.[1] On deposit as a memorial for Khan Sult'an, his father T'at'os, his mother Ghimat', his brother T'oros, and his sons Sahak' and Abraham[2] The precise location of the manuscript is unknown between 1666 and 1925, and it may have been removed from Armenian territory at some point during the 19th-century Armenian Massacres, World War I, or the Armenian Genocide.",
+   "inscriptions": null,
+   "public_domain": "the data file is CC0; the file has no rights field for the object or its picture (candidate file: null)",
+   "object_url": "https://purl.thewalters.org/art/W.544",
+   "fields": "AccessionNumber, Title, DateText, Culture, Medium, Dimensions, CreditLine, Provenance, Inscriptions, ResourceURL",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-walters.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "not known: no picture on the drive",
+   "picture_on_drive": "none: the picture was not fetched",
+   "full_catalogue_record": {
+    "ObjectID": "1385",
+    "AccessionNumber": "W.544",
+    "ObjectName": "illuminated manuscripts",
+    "DateBeginYear": "1666",
+    "DateEndYear": "1666",
+    "DateText": "1666",
+    "Title": "Gospels",
+    "Dimensions": "Folio H: 7 3/4 × W: 5 1/2 in. (19.7 × 14 cm)",
+    "Medium": "ink and pigments on cream color paper covered with brown goatskin; silk embroidered headbands",
+    "Culture": "Armenian",
+    "ResourceURL": "https://purl.thewalters.org/art/W.544",
+    "Description": "This manuscript was executed in 1115 of the Armenian era [1666 CE], and the scribe, Mikayel son of Bargham, identifies himself in a brief colophon on fol. 126r. Mikayel was a prominent scribe and artist active in second half of the 17th century. Close to two dozen manuscripts are associated with his name. The style of the miniatures and marginal illustrations in this manuscript is quite distinct from Mikayels own. It has been suggested that Mikayel copied the text and an associate, perhaps Mkrtum of New Julfa or Mkrtitch Djahenkal, who both worked in the city of Tokat, painted the images. Two folios of the manuscript are precisely dated (fol. 20r, April 24; fol. 200v, June 25), so we can observe the speed at which the scribe worked, about 90 folios per month. Another inscription on fol. 254r shows that the manuscript was later dedicated at the Church of St. Stephen. For the latest information about this object, Gospels , visit the Online Collection of the Walters Art Museum.",
+    "CreditLine": "Walters Art Museum, 1931, by bequest.[1] On deposit as a memorial for Khan Sult'an, his father T'at'os, his mother Ghimat', his brother T'oros, and his sons Sahak' and Abraham[2] The precise location of the manuscript is unknown between 1666 and 1925, and it may have been removed from Armenian territory at some point during the 19th-century Armenian Massacres, World War I, or the Armenian Genocide.",
+    "Provenance": "Written by the scribe Mik'ayel, 1666, [location unknown]. Church of Surb Step’anos (St. Stephen), Tokat, Armenia [Türkiye] [1], [date of acquisition unknown] [2]. Dikran Kelekian, New York and Paris, by 1925, [mode of acquisition unknown] [inv. no. 5519]; Henry Walters, Baltimore, 1925, by purchase; Walters Art Museum, 1931, by bequest.[1] On deposit as a memorial for Khan Sult'an, his father T'at'os, his mother Ghimat', his brother T'oros, and his sons Sahak' and Abraham[2] The precise location of the manuscript is unknown between 1666 and 1925, and it may have been removed from Armenian territory at some point during the 19th-century Armenian Massacres, World War I, or the Armenian Genocide.",
+    "RelatedObjects": "81502",
+    "Images": "CPS_W.544.binding_Fp_DD.jpg",
+    "CollectionID": "MSS",
+    "MuseumLocation": "To learn whether this object is now on view, and in which gallery, visit https://purl.thewalters.org/art/W.544",
+    "Creators": "6300",
+    "Exhibitions": "664|2707"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/walters-art.csv",
+   "inside": "object id 1385",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Walters Art Museum open data)",
+   "licence_class": "cc0",
+   "notes": [
+    "The provenance names the church the book came from: read it before use."
+   ]
+  },
+  {
+   "museum": "The Cleveland Museum of Art",
+   "object_id": "132025",
+   "kind": "Coptic manuscript (homily)",
+   "region": "Egypt",
+   "accession": "1954.590",
+   "title": "Leaves from a Christian Homily",
+   "date": "500s-600s",
+   "culture": [
+    "Egypt, Coptic period"
+   ],
+   "medium": "ink on vellum",
+   "dimensions": "Sheet: 32.5 x 24.5 cm (12 13/16 x 9 5/8 in.)",
+   "credit_line": "Gift of Mrs. Charles E. Roseman in memory of Charles E. Roseman Jr.",
+   "provenance": "empty in the catalogue",
+   "inscriptions": null,
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1954.590",
+   "fields": "accession_number, title, creation_date, culture, technique, measurements, creditline, provenance, share_license_status, url",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-cleveland.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "none seen (picture looked at)",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/cleveland/132025.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-cleveland.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "id": 132025,
+    "accession_number": "1954.590",
+    "share_license_status": "CC0",
+    "tombstone": "Leaves from a Christian Homily, 500s-600s. Egypt, Coptic period. Ink on vellum; sheet: 32.5 x 24.5 cm (12 13/16 x 9 5/8 in.). The Cleveland Museum of Art, Gift of Mrs. Charles E. Roseman in memory of Charles E. Roseman Jr., 1954.590",
+    "title": "Leaves from a Christian Homily",
+    "creation_date": "500s-600s",
+    "creation_date_earliest": 500,
+    "creation_date_latest": 700,
+    "culture": [
+     "Egypt, Coptic period"
+    ],
+    "technique": "ink on vellum",
+    "department": "Medieval Art",
+    "collection": "MED - Byzantine",
+    "type": "Manuscript",
+    "measurements": "Sheet: 32.5 x 24.5 cm (12 13/16 x 9 5/8 in.)",
+    "exhibitions": {
+     "current": [],
+     "legacy": []
+    },
+    "external_resources": {
+     "wikidata": [
+      "https://www.wikidata.org/wiki/Q80023674"
+     ],
+     "internet_archive": [
+      "https://archive.org/details/clevelandart-1954.590-leaves-from-a-christ"
+     ]
+    },
+    "url": "https://clevelandart.org/art/1954.590",
+    "creditline": "Gift of Mrs. Charles E. Roseman in memory of Charles E. Roseman Jr."
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+   "inside": "object id 132025",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-files.jsonl",
+   "licence": "CC0 1.0 (Cleveland Museum of Art Open Access)",
+   "licence_class": "cc0"
+  },
+  {
+   "museum": "The Cleveland Museum of Art",
+   "object_id": "127716",
+   "kind": "chalice",
+   "region": "Constantinople or Syria",
+   "accession": "1950.378",
+   "title": "Chalice from the Beth Misona Treasure",
+   "date": "c. 500–700",
+   "culture": [
+    "early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century"
+   ],
+   "medium": "silver",
+   "dimensions": "Overall: 17 x 14.2 cm (6 11/16 x 5 9/16 in.)",
+   "credit_line": "Purchase from the J. H. Wade Fund",
+   "provenance": [
+    {
+     "description": "Jacques O. Matossian; Paul Mallon, New York).",
+     "citations": [],
+     "footnotes": null,
+     "date": null,
+     "sortorder": null
+    }
+   ],
+   "inscriptions": [
+    {
+     "inscription": "the Greek inscription at the top, under an engraved line translates as: + The priest, KYRIAKOS, son of DOMNOS, (gave this chalice) to St. Sergios, in the time of  Zeno the priest.",
+     "inscription_translation": null,
+     "inscription_remark": null,
+     "sortorder": null
+    }
+   ],
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1950.378",
+   "fields": "accession_number, title, creation_date, culture, technique, measurements, creditline, provenance, share_license_status, url",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-cleveland.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "YES: a bust in a roundel is on the bowl. The candidate file has no mark for it.",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/cleveland/127716.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-cleveland.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "id": 127716,
+    "accession_number": "1950.378",
+    "share_license_status": "CC0",
+    "tombstone": "Chalice from the Beth Misona Treasure, c. 500–700. Early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century. Silver; overall: 17 x 14.2 cm (6 11/16 x 5 9/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1950.378",
+    "current_location": "105 Byzantine",
+    "title": "Chalice from the Beth Misona Treasure",
+    "creation_date": "c. 500–700",
+    "creation_date_earliest": 500,
+    "creation_date_latest": 700,
+    "culture": [
+     "early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century"
+    ],
+    "technique": "silver",
+    "department": "Medieval Art",
+    "collection": "MED - Byzantine",
+    "type": "Metalwork",
+    "measurements": "Overall: 17 x 14.2 cm (6 11/16 x 5 9/16 in.)",
+    "inscriptions": [
+     {
+      "inscription": "the Greek inscription at the top, under an engraved line translates as: + The priest, KYRIAKOS, son of DOMNOS, (gave this chalice) to St. Sergios, in the time of  Zeno the priest.",
+      "inscription_translation": null,
+      "inscription_remark": null,
+      "sortorder": null
+     }
+    ],
+    "exhibitions": {
+     "current": [
+      {
+       "id": 311898,
+       "title": "35th Anniversary Exhibition",
+       "description": "<i>35th Anniversary Exhibition</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (June 20-September 30, 1951).",
+       "opening_date": "1951-06-20T04:00:00"
+      },
+      {
+       "id": 311637,
+       "title": "All That Glitters: Great Silver Vessels in Cleveland's Collection",
+       "description": "<i>All That Glitters: Great Silver Vessels in Cleveland's Collection</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 23, 1994-January 8, 1995).",
+       "opening_date": "1994-11-23T05:00:00"
+      },
+      {
+       "id": 214606,
+       "title": "Antioch: The Lost Ancient City",
+       "description": "<i>Antioch: The Lost Ancient City</i>. Worcester Art Museum, Worcester, MA (organizer) (October 7, 2000-February 4, 2001); The Cleveland Museum of Art, Cleveland, OH (March 25-June 3, 2001); The Baltimore Museum of Art, Baltimore, MD (August 30-December 30, 2001).",
+       "opening_date": "2000-10-07T00:00:00"
+      },
+      {
+       "id": 180667,
+       "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+       "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+       "opening_date": "2007-05-10T00:00:00"
+      }
+     ],
+     "legacy": [
+      {
+       "description": "Baltimore, Walters Art Gallery: \"Silver from Early Byzantium\" 1986, cat. no. 57, p. 228",
+       "opening_date": "1986-01-01T00:00:00"
+      },
+      {
+       "description": "New York, The Metropolitan Museum of Art, October 5, 1977-March, 1, 1978.",
+       "opening_date": "1977-10-05T00:00:00"
+      },
+      {
+       "description": "Worcester Art Museum (10/7/00-2/4/01); The Cleveland Museum of Art (3/18/01-6/3/01);",
+       "opening_date": "2000-10-07T00:00:00"
+      },
+      {
+       "description": "The Baltimore Museum of Art (9/16/01-12/30/01); \"Antioch:  The Lost Ancient City\", exh. cat. no. 98, p. 211; color repr. p. 211.",
+       "opening_date": "2001-09-16T00:00:00"
+      },
+      {
+       "description": "Bavarian Nationalmuseum, Munich (5/10/2007 - 9/16/2007), the J. Paul Getty Musuem, Los Angeles (10/30/2007 - 1/20/2008) and Frist Center for the Visual Arts, Nashville, TN (2/13/2009 - 6/7/2009): \"Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art\"",
+       "opening_date": "2007-05-10T00:00:00"
+      }
+     ]
+    },
+    "provenance": [
+     {
+      "description": "Jacques O. Matossian; Paul Mallon, New York).",
+      "citations": [],
+      "footnotes": null,
+      "date": null,
+      "sortorder": null
+     }
+    ],
+    "related_works": [
+     {
+      "id": 127718,
+      "description": "Chalice from the Beth Misona Treasure, c. 500-700. Early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century. Silver; overall: 17 x 14.7 cm (6 11/16 x 5 13/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund 1950.380",
+      "relationship": null
+     },
+     {
+      "id": 127717,
+      "description": "Chalice from the Beth Misona Treasure, c. 500–700. Early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century. Silver; overall: 17.1 x 14.9 cm (6 3/4 x 5 7/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1950.379",
+      "relationship": null
+     },
+     {
+      "id": 127719,
+      "description": "Paten (Dedicated to Saint Sergius) from the Beth Misona Treasure, c. 500. Early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century. Silver; diameter: 32.2 x 3.5 cm (12 11/16 x 1 3/8 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund 1950.381",
+      "relationship": null
+     }
+    ],
+    "description": "These four liturgical silver vessels—a paten and three chalices (1950.378–81)—form what is now called the Beth Misona Treasure, named for the village in northern Syria for which the objects were made. While nothing is known about the exact location and circumstances of the treasure's discovery, the people of the village of Beth Misona were, like other Christian communities in Syria and Palestine, probably forced to bury their church silver to hide it from the Persians or Arabs, who conquered their lands in the first half of the 600s. The paten, which held pieces of Eucharistic bread used during Mass, is decorated with an engraved Latin cross surrounded by a dedicatory inscription that names the paten's donor—Domnos—and its original location, the church of Saint Sergios in Beth Misona. The chalices, which contained the Eucharistic wine used during Mass, feature broad cups decorated with portrait busts of Saints Peter and Paul, Christ, and the Virgin. One chalice bears a dedicatory inscription naming its donor—Kyriakos, Domnos's son—and the priest of the church that received the pious gift—Zeno.",
+    "external_resources": {
+     "wikidata": [
+      "https://www.wikidata.org/wiki/Q60779383"
+     ],
+     "internet_archive": [
+      "https://archive.org/details/clevelandart-1950.378-chalice-from-the-bet"
+     ]
+    },
+    "citations": [
+     {
+      "citation": "Milliken, William. \"The Cleveland Byzantine Silver Treasure.\" <em>The Bulletin of the Cleveland Museum of Art </em>38, no. 6 (June 1951): 142-145.",
+      "page_number": "Reproduced: p. 134; Mentioned: p. 143",
+      "url": "https://www.jstor.org/stable/25141721"
+     },
+     {
+      "citation": "Cleveland Museum of Art, “Recent Acquisitions Press Release,” July 9, 1951, Cleveland Museum of Art Archives.",
+      "page_number": null,
+      "url": "https://archive.org/details/cmapr0024"
+     },
+     {
+      "citation": "The Cleveland Museum of Art. <em>The Cleveland Museum of Art Handbook.</em> Cleveland, OH: The Cleveland Museum of Art, 1958.",
+      "page_number": "Mentioned and Reproduced: cat. no. 51",
+      "url": "https://archive.org/details/CMAHandbook1958/page/n24"
+     },
+     {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1966</em>. Cleveland, OH: The Cleveland Museum of Art, 1966.",
+      "page_number": "Reproduced: p. 38",
+      "url": "https://archive.org/details/CMAHandbook1966/page/n62"
+     },
+     {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1969</em>. Cleveland, OH: The Cleveland Museum of Art, 1969.",
+      "page_number": "Reproduced: p. 38",
+      "url": "https://archive.org/details/CMAHandbook1969/page/n60"
+     },
+     {
+      "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1978</em>. Cleveland, OH: The Cleveland Museum of Art, 1978.",
+      "page_number": "Reproduced: p. 38",
+      "url": "https://archive.org/details/CMAHandbook1978/page/n58"
+     },
+     {
+      "citation": "Cleveland Museum of Art, and Holger A. Klein<em>. Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art.</em> Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+      "page_number": "Mentioned and reproduced: P. 52-53, no. 9",
+      "url": ""
+     },
+     {
+      "citation": "Leader-Newby, Ruth. \"Early Christian Silver: Sacred and Domestic.\" In <em>The Routledge Handbook of Early Christian Art. </em>Robin Margaret Jensen and Mark D. Ellison, editors. Abingdon Oxon; New York, NY: Routledge, 2018.",
+      "page_number": "Reproduced: p. 244, fig. 15.2",
+      "url": null
+     }
+    ],
+    "url": "https://clevelandart.org/art/1950.378",
+    "creditline": "Purchase from the J. H. Wade Fund"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+   "inside": "object id 127716",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-files.jsonl",
+   "licence": "CC0 1.0 (Cleveland Museum of Art Open Access)",
+   "licence_class": "cc0",
+   "notes": [
+    "Treat as holy-figure although the mark is missing."
+   ]
+  },
+  {
+   "museum": "The Walters Art Museum",
+   "object_id": "11744",
+   "kind": "censer",
+   "region": "Byzantine",
+   "accession": "54.2357",
+   "title": "Censer",
+   "date": "6th-7th century (Late Antique)",
+   "culture": "Byzantine",
+   "medium": "bronze",
+   "dimensions": "H: 21 5/8 x W: 4 13/16 x D: 5 1/8 in. (55 x 12.3 x 13 cm)",
+   "credit_line": "Walters Art Museum, 1949, by purchase.",
+   "provenance": "Joseph Brummer, Paris and New York, by purchase; Sale, Parke-Bernet, New York, May 11, 1949, no. 312; Walters Art Museum, 1949, by purchase.",
+   "inscriptions": "[Transcription] Κύριε, βοήθι Καλλερωῆ; [Translation] Lord, help Kalleroe",
+   "public_domain": "the data file is CC0; the file has no rights field for the object or its picture (candidate file: null)",
+   "object_url": "https://purl.thewalters.org/art/54.2357",
+   "fields": "AccessionNumber, Title, DateText, Culture, Medium, Dimensions, CreditLine, Provenance, Inscriptions, ResourceURL",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-walters.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "not known: no picture on the drive",
+   "picture_on_drive": "none: the picture was not fetched",
+   "full_catalogue_record": {
+    "ObjectID": "11744",
+    "AccessionNumber": "54.2357",
+    "ObjectName": "incense burners",
+    "DateBeginYear": "501",
+    "DateEndYear": "700",
+    "DateText": "6th-7th century (Late Antique)",
+    "Title": "Censer",
+    "Dimensions": "H: 21 5/8 x W: 4 13/16 x D: 5 1/8 in. (55 x 12.3 x 13 cm)",
+    "Medium": "bronze",
+    "Culture": "Byzantine",
+    "Inscriptions": "[Transcription] Κύριε, βοήθι Καλλερωῆ; [Translation] Lord, help Kalleroe",
+    "ResourceURL": "https://purl.thewalters.org/art/54.2357",
+    "Description": "In the Early Byzantine period, the burning of incense, common during Christian church services, also accompanied private worship in the home. The aromatic scent honored God and the saints, and was also thought to ward off evil spirits. This hanging censer (incense burner) was intended for private devotion, as is clear from the Greek inscription that names its owner, a woman. For the latest information about this object, Censer , visit the Online Collection of the Walters Art Museum.",
+    "CreditLine": "Walters Art Museum, 1949, by purchase.",
+    "Provenance": "Joseph Brummer, Paris and New York, by purchase; Sale, Parke-Bernet, New York, May 11, 1949, no. 312; Walters Art Museum, 1949, by purchase.",
+    "Images": "PL2_54.2357_Fnt_NF_H49.jpg",
+    "CollectionID": "BYZ",
+    "MuseumLocation": "To learn whether this object is now on view, and in which gallery, visit https://purl.thewalters.org/art/54.2357",
+    "Creators": "6640"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/walters-art.csv",
+   "inside": "object id 11744",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Walters Art Museum open data)",
+   "licence_class": "cc0"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "object_id": "207340",
+   "kind": "church bell",
+   "region": "Italy, Abruzzo",
+   "accession": "1982.453.3",
+   "title": "Church bell",
+   "date": "1597",
+   "culture": "Italian, Abruzzo",
+   "medium": "Bronze",
+   "dimensions": "Height: 15 1/4 in. (38.7 cm)",
+   "credit_line": "Gift of Nathaniel Spear Jr., 1982",
+   "provenance": "not in this catalogue file (the Met CSV has no provenance column)",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/207340",
+   "fields": "Object Number, Title, Object Date, Culture, Medium, Dimensions, Credit Line, Is Public Domain, Link Resource",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-met.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "weak"
+   },
+   "figure": "not known: no picture on the drive",
+   "picture_on_drive": "none: the picture was not fetched",
+   "full_catalogue_record": {
+    "Object Number": "1982.453.3",
+    "Is Highlight": "False",
+    "Is Timeline Work": "False",
+    "Is Public Domain": "True",
+    "Object ID": "207340",
+    "Department": "European Sculpture and Decorative Arts",
+    "AccessionYear": "1982",
+    "Object Name": "Church bell",
+    "Title": "Church bell",
+    "Culture": "Italian, Abruzzo",
+    "Object Date": "1597",
+    "Object Begin Date": "1597",
+    "Object End Date": "1597",
+    "Medium": "Bronze",
+    "Dimensions": "Height: 15 1/4 in. (38.7 cm)",
+    "Credit Line": "Gift of Nathaniel Spear Jr., 1982",
+    "Classification": "Metalwork-Bronze",
+    "Link Resource": "http://www.metmuseum.org/art/collection/search/207340",
+    "Metadata Date": "3/17/2021 4:40:13 AM",
+    "Repository": "Metropolitan Museum of Art, New York, NY",
+    "Tags": "Human Figures|Musical Instruments",
+    "Tags AAT URL": "http://vocab.getty.edu/page/aat/300404114|http://vocab.getty.edu/page/aat/300041620",
+    "Tags Wikidata URL": "https://www.wikidata.org/wiki/Q5937779|https://www.wikidata.org/wiki/Q34379"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+   "inside": "object id 207340",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Met Open Access)",
+   "licence_class": "cc0"
+  },
+  {
+   "museum": "The Cleveland Museum of Art",
+   "object_id": "160974",
+   "kind": "pilgrim flask",
+   "region": "Egypt",
+   "accession": "1999.230",
+   "title": "Pilgrim's Flask with Saint Menas",
+   "date": "400–600 CE",
+   "culture": [
+    "Egypt, Coptic period"
+   ],
+   "medium": "terracotta",
+   "dimensions": "Overall: 10.2 x 6.6 x 2.3 cm (4 x 2 5/8 x 7/8 in.)",
+   "credit_line": "Gift of Bruce Ferrini in memory of Robert P. Bergman",
+   "provenance": "empty in the catalogue",
+   "inscriptions": null,
+   "public_domain": "CC0",
+   "object_url": "https://clevelandart.org/art/1999.230",
+   "fields": "accession_number, title, creation_date, culture, technique, measurements, creditline, provenance, share_license_status, url",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-cleveland.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "YES: Saint Menas is on it, as the title says. The candidate file has no mark for it.",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/cleveland/160974.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-cleveland.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "id": 160974,
+    "accession_number": "1999.230",
+    "share_license_status": "CC0",
+    "tombstone": "Pilgrim's Flask with Saint Menas, 400–600 CE. Egypt, Coptic period. Terracotta; overall: 10.2 x 6.6 x 2.3 cm (4 x 2 5/8 x 7/8 in.). The Cleveland Museum of Art, Gift of Bruce Ferrini in memory of Robert P. Bergman, 1999.230",
+    "current_location": "105 Byzantine",
+    "title": "Pilgrim's Flask with Saint Menas",
+    "creation_date": "400–600 CE",
+    "creation_date_earliest": 400,
+    "creation_date_latest": 600,
+    "culture": [
+     "Egypt, Coptic period"
+    ],
+    "technique": "terracotta",
+    "department": "Medieval Art",
+    "collection": "MED - Byzantine",
+    "type": "Ceramic",
+    "measurements": "Overall: 10.2 x 6.6 x 2.3 cm (4 x 2 5/8 x 7/8 in.)",
+    "exhibitions": {
+     "current": [
+      {
+       "id": 180667,
+       "title": "Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art",
+       "description": "<i>Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art</i>. National Museum of Bavaria, Munich, Germany (May 10-September 16, 2007); J. Paul Getty Museum, Los Angeles, CA (October 30, 2007-January 20, 2008); Frist Art Museum, Nashville, TN (February 13-June 7, 2009).",
+       "opening_date": "2007-05-10T00:00:00"
+      },
+      {
+       "id": 196195,
+       "title": "Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe",
+       "description": "<i>Treasures of Heaven: Saints, Relics, and Devotion in Medieval Europe</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (October 17, 2010-January 17, 2011); The Walters Art Museum, Baltimore, MD (February 13-May 15, 2011).",
+       "opening_date": "2010-10-17T00:00:00"
+      },
+      {
+       "id": 521317,
+       "title": "Africa & Byzantium",
+       "description": "<i>Africa & Byzantium</i>. The Metropolitan Museum of Art, New York, NY (organizer) (November 14, 2023-March 3, 2024); The Cleveland Museum of Art, Cleveland, OH (co-organizer) (April 14-July 21, 2024).",
+       "opening_date": "2023-11-13T05:00:00"
+      }
+     ],
+     "legacy": [
+      {
+       "description": "Bavarian Nationalmuseum, Munich (5/10/2007 - 9/16/2007), the J. Paul Getty Musuem, Los Angeles (10/30/2007 - 1/20/2008) and Frist Center for the Visual Arts, Nashville, TN (2/13/2009 - 6/7/2009): \"Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art\"",
+       "opening_date": "2007-05-10T00:00:00"
+      },
+      {
+       "description": "CMA, October 17, 2010 - January 17, 2011, Walters Art Museum February 13 - May 15, 2011: \"Treasures of Heaven: Saints, Relics and Devotion in Medieval Europe,\" cat. no. 22.",
+       "opening_date": "2011-02-13T00:00:00"
+      }
+     ]
+    },
+    "description": "These flasks bear the image of Saint Menas, an early martyr of the Christian Church whose shrine was in the desert southwest of Alexandria in Egypt. These flasks were probably used by pilgrims to hold oil taken from the lamp that burned over this saint's tomb. Probably manufactured near the shrine, pilgrim's flasks often bear decorations hinting at their place of origin, as is the case here.",
+    "external_resources": {
+     "wikidata": [
+      "https://www.wikidata.org/wiki/Q60779204"
+     ],
+     "internet_archive": [
+      "https://archive.org/details/clevelandart-1999.230-pilgrim-s-flask-with"
+     ]
+    },
+    "citations": [
+     {
+      "citation": "Cleveland Museum of Art, “Cleveland Museum of Art Acquires Rare Chinese Paintings, Baroque Porcelain Plaque and Other New Acquisitions Exhibited with Hanging Scrolls,” December 20, 1999, Cleveland Museum of Art Archives.",
+      "page_number": null,
+      "url": "https://archive.org/details/cmapr4305"
+     },
+     {
+      "citation": "Cleveland Museum of Art, and Holger A. Klein<em>. Sacred Gifts and Worldly Treasures: Medieval Masterworks from the Cleveland Museum of Art.</em> Cleveland, Ohio: Cleveland Museum of Art, 2007.",
+      "page_number": "Mentioned and reproduced: P. 58-59, no. 12",
+      "url": ""
+     },
+     {
+      "citation": "Bagnoli, Martina. <em>Treasures of heaven: saints, relics, and devotion in medieval Europe</em>. Cleveland, OH: The Cleveland Museum of Art, 2010.",
+      "page_number": "Reproduced: cat. no. 22, p. 43",
+      "url": ""
+     },
+     {
+      "citation": "Achi, Andrea Myers, et al. Africa and Byzantium. New York : The Metropolitan Museum of Art, 2023.",
+      "page_number": "Mentioned and reproduced: pp. 54-55, no. 16",
+      "url": ""
+     }
+    ],
+    "url": "https://clevelandart.org/art/1999.230",
+    "creditline": "Gift of Bruce Ferrini in memory of Robert P. Bergman"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/cleveland-data.json",
+   "inside": "object id 160974",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-files.jsonl",
+   "licence": "CC0 1.0 (Cleveland Museum of Art Open Access)",
+   "licence_class": "cc0",
+   "notes": [
+    "Treat as holy-figure although the mark is missing."
+   ]
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "object_id": "229490",
+   "kind": "textile: chasuble of Indian cotton",
+   "region": "India, Coromandel Coast, and Central Europe",
+   "accession": "1975.212.5",
+   "title": "Chasuble",
+   "date": "ca. 1725, patched and reassembled in current form ca. 1775",
+   "culture": "Indian, Coromandel Coast and Central European, for European market",
+   "medium": "Cotton, drawn and painted resist and mordant, dyed, silk trim",
+   "dimensions": "L. 47 1/2 in back x Gr. W. 28 1/2 inches\n120.7 x 72.4 cm",
+   "credit_line": "Gift of Mrs. William Sloane Coffin, 1975",
+   "provenance": "not in this catalogue file (the Met CSV has no provenance column)",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/229490",
+   "fields": "Object Number, Title, Object Date, Culture, Medium, Dimensions, Credit Line, Is Public Domain, Link Resource",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-met.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "none seen (picture looked at)",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/met/229490.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-met.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "Object Number": "1975.212.5",
+    "Is Highlight": "False",
+    "Is Timeline Work": "False",
+    "Is Public Domain": "True",
+    "Object ID": "229490",
+    "Department": "European Sculpture and Decorative Arts",
+    "AccessionYear": "1975",
+    "Object Name": "Chasuble",
+    "Title": "Chasuble",
+    "Culture": "Indian, Coromandel Coast and Central European, for European market",
+    "Object Date": "ca. 1725, patched and reassembled in current form ca. 1775",
+    "Object Begin Date": "1720",
+    "Object End Date": "1780",
+    "Medium": "Cotton, drawn and painted resist and mordant, dyed, silk trim",
+    "Dimensions": "L. 47 1/2 in back x Gr. W. 28 1/2 inches\n120.7 x 72.4 cm",
+    "Credit Line": "Gift of Mrs. William Sloane Coffin, 1975",
+    "Classification": "Textiles-Painted|Textiles-Ecclesiastical",
+    "Link Resource": "http://www.metmuseum.org/art/collection/search/229490",
+    "Metadata Date": "1/31/2025 4:54:36 AM",
+    "Repository": "Metropolitan Museum of Art, New York, NY"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+   "inside": "object id 229490",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Met Open Access)",
+   "licence_class": "cc0"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "object_id": "318320",
+   "kind": "crucifix",
+   "region": "Kongo peoples",
+   "accession": "1999.295.4",
+   "title": "Crucifix",
+   "date": "18th–19th century",
+   "culture": "Kongo peoples",
+   "medium": "Brass",
+   "dimensions": "H. 10 x W. 5 1/2 x D. 3/4 in. (25.4 x 14 x 1.9 cm)",
+   "credit_line": "Gift of Ernst Anspach, 1999",
+   "provenance": "not in this catalogue file (the Met CSV has no provenance column)",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/318320",
+   "fields": "Object Number, Title, Object Date, Culture, Medium, Dimensions, Credit Line, Is Public Domain, Link Resource",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-met.jsonl",
+    "marks": [
+     "holy-figure"
+    ],
+    "no_preview": true,
+    "strength": "strong"
+   },
+   "figure": "YES: marked holy-figure, no preview. Picture not opened here.",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/met/318320.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-met.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "Object Number": "1999.295.4",
+    "Is Highlight": "False",
+    "Is Timeline Work": "True",
+    "Is Public Domain": "True",
+    "Object ID": "318320",
+    "Department": "Arts of Africa, Oceania, and the Americas",
+    "AccessionYear": "1999",
+    "Object Name": "Crucifix",
+    "Title": "Crucifix",
+    "Culture": "Kongo peoples",
+    "Constituent ID": "21914",
+    "Artist Role": "Artist",
+    "Artist Display Name": "Kongo artist",
+    "Artist Alpha Sort": "Kongo artist",
+    "Object Date": "18th–19th century",
+    "Object Begin Date": "1700",
+    "Object End Date": "1897",
+    "Medium": "Brass",
+    "Dimensions": "H. 10 x W. 5 1/2 x D. 3/4 in. (25.4 x 14 x 1.9 cm)",
+    "Credit Line": "Gift of Ernst Anspach, 1999",
+    "Country": "Angola or Democratic Republic of the Congo",
+    "Region": "coastal region, Democratic Republic of the Congo; southern region, Republic of the Congo; or Cabind, Angola",
+    "Classification": "Metal-Sculpture",
+    "Link Resource": "http://www.metmuseum.org/art/collection/search/318320",
+    "Metadata Date": "8/18/2026 4:48:11 AM",
+    "Repository": "Metropolitan Museum of Art, New York, NY",
+    "Tags": "Christ|Cross|Crucifixion",
+    "Tags AAT URL": "http://vocab.getty.edu/page/ia/901000087|http://vocab.getty.edu/page/aat/300235443|http://vocab.getty.edu/page/aat/300404300",
+    "Tags Wikidata URL": "https://www.wikidata.org/wiki/Q642420|https://www.wikidata.org/wiki/Q40843|https://www.wikidata.org/wiki/Q3235597"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+   "inside": "object id 318320",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Met Open Access)",
+   "licence_class": "cc0"
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "object_id": "228992",
+   "kind": "Bible with the Book of Common Prayer and Psalms",
+   "region": "Britain",
+   "accession": "64.101.1292",
+   "title": "The Bible, The Book of Common Prayer, The Book of Psalms with Royal Stuart arms",
+   "date": "ca. 1624",
+   "culture": "British",
+   "medium": "Satin worked with silk and metal thread.",
+   "dimensions": "Overall: 13 1/4 × 9 1/4 × 3 3/8 in. (33.7 × 23.5 × 8.6 cm)",
+   "credit_line": "Gift of Irwin Untermyer, 1964",
+   "provenance": "not in this catalogue file (the Met CSV has no provenance column)",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/228992",
+   "fields": "Object Number, Title, Object Date, Culture, Medium, Dimensions, Credit Line, Is Public Domain, Link Resource",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-met.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "small embroidered shapes and arms; no holy figure seen at reduced size: look again at full size",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/met/228992.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-met.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "Object Number": "64.101.1292",
+    "Is Highlight": "False",
+    "Is Timeline Work": "False",
+    "Is Public Domain": "True",
+    "Object ID": "228992",
+    "Department": "European Sculpture and Decorative Arts",
+    "AccessionYear": "1964",
+    "Object Name": "Book cover",
+    "Title": "The Bible, The Book of Common Prayer, The Book of Psalms with Royal Stuart arms",
+    "Culture": "British",
+    "Constituent ID": "17355917355917356",
+    "Artist Role": "Printer|Printer|Printer",
+    "Artist Prefix": "The Book of Common Prayer printed by|The Bible, Geneva Version, printed by|The Book of Psalms printed by the",
+    "Artist Display Name": "Robert Barker|Robert Barker|Company of Stationers",
+    "Artist Display Bio": "| |",
+    "Artist Suffix": ", London, 1616|, London, 1612|, London, 1624",
+    "Artist Alpha Sort": "Barker, Robert|Barker, Robert|Company of Stationers",
+    "Artist Nationality": "| |",
+    "Artist Begin Date": "|          |",
+    "Artist End Date": "|          |",
+    "Artist Gender": "||",
+    "Artist ULAN URL": "||",
+    "Artist Wikidata URL": "||",
+    "Object Date": "ca. 1624",
+    "Object Begin Date": "1619",
+    "Object End Date": "1629",
+    "Medium": "Satin worked with silk and metal thread.",
+    "Dimensions": "Overall: 13 1/4 × 9 1/4 × 3 3/8 in. (33.7 × 23.5 × 8.6 cm)",
+    "Credit Line": "Gift of Irwin Untermyer, 1964",
+    "Classification": "Textiles-Embroidered",
+    "Link Resource": "http://www.metmuseum.org/art/collection/search/228992",
+    "Metadata Date": "8/6/2026 4:51:07 AM",
+    "Repository": "Metropolitan Museum of Art, New York, NY",
+    "Tags": "Fruit|Bible|Coat of Arms",
+    "Tags AAT URL": "http://vocab.getty.edu/page/aat/300011868|http://vocab.getty.edu/page/aat/300264513|http://vocab.getty.edu/page/aat/300126352",
+    "Tags Wikidata URL": "https://www.wikidata.org/wiki/Q1364|https://www.wikidata.org/wiki/Q1845|https://www.wikidata.org/wiki/Q14659"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+   "inside": "object id 228992",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Met Open Access)",
+   "licence_class": "cc0",
+   "notes": [
+    "Date about 1624: a century after the first Reformation Bibles. No picture of an earlier Reformation Bible was found in the picture files of the Met."
+   ]
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "object_id": "319019",
+   "kind": "Bible marker, Maliseet",
+   "region": "Canada",
+   "accession": "2011.154.81",
+   "title": "Bible Marker",
+   "date": "mid-19th century",
+   "culture": "Maliseet",
+   "medium": "Wood, metal, silk",
+   "dimensions": "H. 1 1/2 x W. 3 5/8 in. (3.8 x 9.2 cm)",
+   "credit_line": "Ralph T. Coe Collection, Gift of Ralph T. Coe Foundation for the Arts, 2011",
+   "provenance": "not in this catalogue file (the Met CSV has no provenance column)",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/319019",
+   "fields": "Object Number, Title, Object Date, Culture, Medium, Dimensions, Credit Line, Is Public Domain, Link Resource",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-met.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "none seen (picture looked at)",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/met/319019.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-met.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "Object Number": "2011.154.81",
+    "Is Highlight": "False",
+    "Is Timeline Work": "False",
+    "Is Public Domain": "True",
+    "Object ID": "319019",
+    "Department": "The American Wing",
+    "AccessionYear": "2011",
+    "Object Name": "Bible marker",
+    "Title": "Bible Marker",
+    "Culture": "Maliseet",
+    "Object Date": "mid-19th century",
+    "Object Begin Date": "1830",
+    "Object End Date": "1870",
+    "Medium": "Wood, metal, silk",
+    "Dimensions": "H. 1 1/2 x W. 3 5/8 in. (3.8 x 9.2 cm)",
+    "Credit Line": "Ralph T. Coe Collection, Gift of Ralph T. Coe Foundation for the Arts, 2011",
+    "Geography Type": "Object place",
+    "Country": "Canada",
+    "Link Resource": "http://www.metmuseum.org/art/collection/search/319019",
+    "Metadata Date": "1/30/2025 4:54:21 AM",
+    "Repository": "Metropolitan Museum of Art, New York, NY",
+    "Tags": "Arrows|Leaves",
+    "Tags AAT URL": "http://vocab.getty.edu/page/aat/300036976|http://vocab.getty.edu/page/aat/300011892",
+    "Tags Wikidata URL": "https://www.wikidata.org/wiki/Q45922|https://www.wikidata.org/wiki/Q33971"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+   "inside": "object id 319019",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Met Open Access)",
+   "licence_class": "cc0",
+   "notes": [
+    "The catalogue says nothing of who used it or of a mission: do not call it a mission object without a source."
+   ]
+  },
+  {
+   "museum": "The Metropolitan Museum of Art",
+   "object_id": "4384",
+   "kind": "holy water basin",
+   "region": "Mexico",
+   "accession": "11.87.72",
+   "title": "Holy Water Basin",
+   "date": "ca. 1820",
+   "culture": "Mexican",
+   "medium": "Tin-glazed earthenware",
+   "dimensions": "H. 10 in. (25.4 cm)",
+   "credit_line": "Gift of Mrs. Robert W. de Forest, 1911",
+   "provenance": "not in this catalogue file (the Met CSV has no provenance column)",
+   "public_domain": "True",
+   "object_url": "http://www.metmuseum.org/art/collection/search/4384",
+   "fields": "Object Number, Title, Object Date, Culture, Medium, Dimensions, Credit Line, Is Public Domain, Link Resource",
+   "candidate_file": {
+    "path": "/Volumes/LaCie/christianity-museum-raw/museums/candidates-met.jsonl",
+    "marks": [],
+    "no_preview": false,
+    "strength": "strong"
+   },
+   "figure": "none seen: a plain cross (picture looked at)",
+   "picture_on_drive": [
+    {
+     "path": "/Volumes/LaCie/christianity-museum-raw/images/museums/met/4384.jpg",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-pictures-met.jsonl",
+     "licence": "CC0 (open access of the museum)",
+     "looked_at_in_manifest": false
+    }
+   ],
+   "full_catalogue_record": {
+    "Object Number": "11.87.72",
+    "Is Highlight": "False",
+    "Is Timeline Work": "False",
+    "Is Public Domain": "True",
+    "Object ID": "4384",
+    "Department": "The American Wing",
+    "AccessionYear": "1911",
+    "Object Name": "Holy water basin",
+    "Title": "Holy Water Basin",
+    "Culture": "Mexican",
+    "Object Date": "ca. 1820",
+    "Object Begin Date": "1817",
+    "Object End Date": "1820",
+    "Medium": "Tin-glazed earthenware",
+    "Dimensions": "H. 10 in. (25.4 cm)",
+    "Credit Line": "Gift of Mrs. Robert W. de Forest, 1911",
+    "Geography Type": "Made in",
+    "Country": "Mexico",
+    "Link Resource": "http://www.metmuseum.org/art/collection/search/4384",
+    "Object Wikidata URL": "https://www.wikidata.org/wiki/Q116367218",
+    "Metadata Date": "3/31/2026 9:41:00 AM",
+    "Repository": "Metropolitan Museum of Art, New York, NY",
+    "Tags": "Cross|Baptismal Fonts",
+    "Tags AAT URL": "http://vocab.getty.edu/page/aat/300235443|http://vocab.getty.edu/page/aat/300080617",
+    "Tags Wikidata URL": "https://www.wikidata.org/wiki/Q40843|https://www.wikidata.org/wiki/Q208820"
+   },
+   "source_path": "/Volumes/LaCie/religion-museums/datasets/museums/MetObjects.csv",
+   "inside": "object id 4384",
+   "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+   "licence": "CC0 1.0 (The Met Open Access)",
+   "licence_class": "cc0"
+  }
+ ],
+ "extra": {
+  "kind": "khachkar (photograph of a stone at Goshavank, Armenia, not a museum object)",
+  "picture": "/Volumes/LaCie/christianity-museum-raw/images/design/goshavank-khachkar.jpg",
+  "description_in_manifest": "Խաչքար Գոշավանքում:",
+  "author": "Pandukht",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Khachkar_in_Goshavank-3.JPG",
+  "figure": "none seen (picture looked at)",
+  "source_path": "/Volumes/LaCie/christianity-museum-raw/images/design/goshavank-khachkar.jpg",
+  "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-design-pictures.jsonl",
+  "licence": "CC0",
+  "licence_class": "cc0"
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "plain_answer": "One audio file with an open licence is on the drive (Chaldean vespers). All else is scores: they can be played by software, but they are Western hymn tunes. No recording or score of Ethiopian, Coptic, Byzantine, Armenian or Indian chant, and nothing from African or Asian churches: not_on_the_drive.",
+ "audio": [
+  {
+   "title": "Chaldean Rite Martyrs prayer - Monday Vespers.ogg",
+   "author": "Ritual Ensemble of the Chaldean Church of the East in Jönköping",
+   "credit": "http://www.ankawa.com/forum/index.php/topic,601495.0.html",
+   "date": "July 2012",
+   "description": "Chaldean Rite Martyrs prayer - Monday Vespers. Performed by the Ritual Ensemble of the Chaldean Church of the East in Jönköping. Attributed to Maruthas of Martyropolis.",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chaldean_Rite_Martyrs_prayer_-_Monday_Vespers.ogg",
+   "size_bytes": 15235542,
+   "tradition": "Chaldean (East Syriac), as the file title says",
+   "not_listened_to": true,
+   "doubt": "The credit field names a page of a web forum (ankawa.com) as origin. Whether the ensemble itself gave the CC BY licence should be checked with it. HARVEST-STATUS says no reusable chant recording is on the drive.",
+   "care": "A recording of worship: ask the community, never play by itself, and give credit (CC BY).",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/audio/design/chaldean-monday-vespers.ogg",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-design-pictures.jsonl",
+   "licence": "CC BY 3.0",
+   "licence_class": "cc-by"
+  }
+ ],
+ "open_hymnal": {
+  "pieces": 347,
+  "rule": "Read the \"copyright\" line of each piece: several have a modern setting or text with conditions (for example \"Setting: Copyright 2009\"). Only pieces whose line begins \"public domain\" and names no newer right are listed.",
+  "pieces_with_a_modern_right": 18,
+  "examples": [
+   {
+    "title": "Were You There?",
+    "tune_number_X": "122",
+    "words_music_setting": [
+     "Words: African-American Spiritual, before 1899.",
+     "Music: 'Were You There' African-American Spiritual, before 1899.  Setting: attr. Charles Winfred Douglas, 1940."
+    ],
+    "source_note": [
+     "Music source: The Hymnal (Episcopal), 1940 hymn 80 listed without copyright.  Although the setting is usually attributed to Douglas,",
+     "who as on the 1940 hymnal committee, no credit or copyright is called out in the hymnal as it is onother hymns.",
+     "The 1940 copyright on this hymnal was never renewed."
+    ],
+    "licence_note_of_the_piece": "copyright: public domain.  This score is a part of the Open Hymnal Project, 2013 Revision.",
+    "tradition": "African American spiritual (the file: \"African-American Spiritual, before 1899\")",
+    "format": "ABC score (notes and words; can be played by software)",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/open-hymnal/OpenHymnal2026.11.abc",
+    "inside": "X: 122",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+    "licence": "mixed: 'It must be in the public domain or freely distributable'; the notes of each hymn say which (openhymnal.org/about.html)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "Of The Father's Love Begotten",
+    "tune_number_X": "74",
+    "words_music_setting": [
+     "Words: Aurelius Prudentius Clemens, 5th Century.",
+     "Verses 1, 4-8 translated by John Mason Neale, 1854. Verses 2-3, 9 translated by Henry Williams Baker, 1859.",
+     "Music: 'Divinum Mysterium' or 'Corde Natus' Latin Plainsong, 13th Century.",
+     "Setting: \"The Church Hymnal, Revised and Enlarged\" (Episcopal), 1892, alt."
+    ],
+    "source_note": [
+     "Music source: \"The Church Hymnal, Revised and Enlarged\" (Episcopal), 1892  Ed. Charles Hutchins Hymn 52 (first tune)",
+     "Lyrics source: \"Hymns Ancient and Modern\", 1904 Hymn 58 except verse 6 kept Neale's original instead of Baker's altered: from \"Collected Hymns, Sequences and Carols of John Mason Neale\" By John Mason Neale"
+    ],
+    "licence_note_of_the_piece": "copyright: public domain.  This score is a part of the Open Hymnal Project, 2014 Revision.",
+    "tradition": "Latin plainsong, 13th century, words of the 5th century",
+    "format": "ABC score (notes and words; can be played by software)",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/open-hymnal/OpenHymnal2026.11.abc",
+    "inside": "X: 74",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+    "licence": "mixed: 'It must be in the public domain or freely distributable'; the notes of each hymn say which (openhymnal.org/about.html)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "All People That On Earth Do Dwell",
+    "tune_number_X": "287",
+    "words_music_setting": [
+     "Words: William Kethe, circa 1561, alt.  Music: 'Old 100th' Genevan Psalter, attr. Louis Bourgeois, c. 1551.",
+     "Setting: Sternhold and Hopkins' Psalter, 1561."
+    ],
+    "source_note": [
+     "Music source:ccel from Sternhold and Hopkins' Psalter 1561.  Words: \"Hymnal and Canticles of the Protestant Episcopal Church\", 1875, hymn 405."
+    ],
+    "licence_note_of_the_piece": "copyright: public domain.  This score is a part of the Open Hymnal Project, 2025 Revision.",
+    "tradition": "Genevan Psalter, Reformed",
+    "format": "ABC score (notes and words; can be played by software)",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/open-hymnal/OpenHymnal2026.11.abc",
+    "inside": "X: 287",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+    "licence": "mixed: 'It must be in the public domain or freely distributable'; the notes of each hymn say which (openhymnal.org/about.html)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "Now Praise We Christ, the Holy One",
+    "tune_number_X": "71",
+    "words_music_setting": [
+     "Words: Coelius Sedulius, circa 450.  Translated to German by Martin Luther, 1524.",
+     "Translated from German to English by Richard Massie, 1854, alt.",
+     "Music: 'Christum Wir Sollen Loben Schon' ancient Latin found in Erfurt Enchiridion, 1524.",
+     "Setting: Michael Praetorius, 1609."
+    ],
+    "source_note": [],
+    "licence_note_of_the_piece": "copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision.",
+    "tradition": "Latin tune in Luther's Erfurt Enchiridion, 1524; Lutheran",
+    "format": "ABC score (notes and words; can be played by software)",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/open-hymnal/OpenHymnal2026.11.abc",
+    "inside": "X: 71",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+    "licence": "mixed: 'It must be in the public domain or freely distributable'; the notes of each hymn say which (openhymnal.org/about.html)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "Immortal, Invisible, God Only Wise",
+    "tune_number_X": "294",
+    "words_music_setting": [
+     "Words: Walter Chalmers Smith, 1876.",
+     "Music: 'St. Denio' or 'Joanna' or 'Palestrina'",
+     "traditional Welsh found in \"Caniadau y Cyssegr\" by John Roberts, 1839.",
+     "Setting: \"Caniadau y Cyssegr a'r Teulu\", 1878, alt."
+    ],
+    "source_note": [
+     "Music source: Episcopal Hymnal, 1940, Hymn 301.  Also in English Hymnal, 1906 Hymn 407 (page missing in my copy).",
+     "Setting from \"Caniadau y Cyssegr a'r Teulu\", 1878 hymn 442, alt."
+    ],
+    "licence_note_of_the_piece": "copyright: public domain.  This score is a part of the Open Hymnal Project, 2005 Revision.",
+    "tradition": "Welsh melody",
+    "format": "ABC score (notes and words; can be played by software)",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/open-hymnal/OpenHymnal2026.11.abc",
+    "inside": "X: 294",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+    "licence": "mixed: 'It must be in the public domain or freely distributable'; the notes of each hymn say which (openhymnal.org/about.html)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "O Trinity of Blessed Light",
+    "tune_number_X": "371",
+    "words_music_setting": [
+     "Words: Ambrose of Milan, 4th Century.  German version by M. Luther, 1543.",
+     "English translation by John Mason Neale, 1852.",
+     "Music: 'O Lux Beata Trinitas' ancient Latin.  Setting: \"A Hymnal\" (Episcopal), 1916."
+    ],
+    "source_note": [],
+    "licence_note_of_the_piece": "copyright: public domain.  This score is a part of the Open Hymnal Project, 2009 Revision.",
+    "tradition": "Latin hymn, words under the name of Ambrose of Milan",
+    "format": "ABC score (notes and words; can be played by software)",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/open-hymnal/OpenHymnal2026.11.abc",
+    "inside": "X: 371",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+    "licence": "mixed: 'It must be in the public domain or freely distributable'; the notes of each hymn say which (openhymnal.org/about.html)",
+    "licence_class": "mixed"
+   }
+  ]
+ },
+ "mutopia": {
+  "rule": "The licence is in the header of each piece: mostly CC0-1.0, some CC-BY-SA-4.0.",
+  "examples": [
+   {
+    "title": "Old 100th",
+    "header": {
+     "composer": "Genevan Psalter 1551",
+     "mutopiacomposer": "BourgeoisL",
+     "date": "1612",
+     "source": "A Pilgrimes Solace",
+     "style": "Hymn",
+     "maintainer": "Peter Chubb"
+    },
+    "licence_note_of_the_piece": "CC0-1.0",
+    "tradition": "Genevan Psalter 1551",
+    "format": "LilyPond score",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/MutopiaProject__MutopiaProject.tar.gz",
+    "inside": "ftp/BourgeoisL/Old100/Old100.ly",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git-4.jsonl",
+    "licence": "mixed: each piece names its licence in its header (Public Domain, CC BY, CC BY-SA)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "New Britain",
+    "header": {
+     "composer": "Anonymous; Virginia Harmony, 1831",
+     "mutopiacomposer": "Anonymous",
+     "date": "1831",
+     "source": "www.cyberhymnal.org",
+     "style": "Hymn",
+     "maintainer": "Steve Dunlop"
+    },
+    "licence_note_of_the_piece": "CC0-1.0",
+    "tradition": "North American shape-note book (the header: \"Virginia Harmony, 1831\")",
+    "format": "LilyPond score",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/MutopiaProject__MutopiaProject.tar.gz",
+    "inside": "ftp/Anonymous/new_britain/new_britain.ly",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git-4.jsonl",
+    "licence": "mixed: each piece names its licence in its header (Public Domain, CC BY, CC BY-SA)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "St. Denio",
+    "header": {
+     "composer": "Traditional; Welsh melody arr. John Roberts (1822-1877), 1839",
+     "mutopiacomposer": "Traditional",
+     "date": "1839",
+     "source": "www.cyberhymnal.org",
+     "style": "Hymn",
+     "maintainer": "Steve Dunlop"
+    },
+    "licence_note_of_the_piece": "CC0-1.0",
+    "tradition": "Welsh",
+    "format": "LilyPond score",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/MutopiaProject__MutopiaProject.tar.gz",
+    "inside": "ftp/Traditional/st_denio/st_denio.ly",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git-4.jsonl",
+    "licence": "mixed: each piece names its licence in its header (Public Domain, CC BY, CC BY-SA)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "Veni Emmanuel",
+    "header": {
+     "composer": "Traditional; 15th century French, arr. Thomas Helmore, 1856",
+     "mutopiacomposer": "Traditional",
+     "date": "1856",
+     "source": "www.cyberhymnal.org",
+     "style": "Hymn",
+     "maintainer": "Steve Dunlop"
+    },
+    "licence_note_of_the_piece": "CC0-1.0",
+    "tradition": "15th century French melody, as the header says",
+    "format": "LilyPond score",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/MutopiaProject__MutopiaProject.tar.gz",
+    "inside": "ftp/Traditional/veniemma/veniemma.ly",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git-4.jsonl",
+    "licence": "mixed: each piece names its licence in its header (Public Domain, CC BY, CC BY-SA)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "Tryggare Kan Ingen Vara",
+    "header": {
+     "composer": "Traditional; arr. O. Ahnfelt (1813-1882) ",
+     "mutopiacomposer": "Traditional",
+     "source": "www.cyberhymnal.org",
+     "style": "Hymn",
+     "maintainer": "Steve Dunlop"
+    },
+    "licence_note_of_the_piece": "CC0-1.0",
+    "tradition": "not stated beyond \"Traditional\"; the title is Swedish",
+    "format": "LilyPond score",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/MutopiaProject__MutopiaProject.tar.gz",
+    "inside": "ftp/Traditional/tryggare_kan_ingen_vara/tryggare_kan_ingen_vara.ly",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git-4.jsonl",
+    "licence": "mixed: each piece names its licence in its header (Public Domain, CC BY, CC BY-SA)",
+    "licence_class": "mixed"
+   },
+   {
+    "title": "Leoni",
+    "header": {
+     "mutopiacomposer": "Anonymous",
+     "source": "Australian Hymn Book number 53",
+     "style": "Hymn",
+     "maintainer": "Peter Chubb"
+    },
+    "licence_note_of_the_piece": "CC0-1.0",
+    "tradition": "not stated in this file; the Open Hymnal calls the same tune \"Traditional Hebrew\"",
+    "format": "LilyPond score",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/MutopiaProject__MutopiaProject.tar.gz",
+    "inside": "ftp/Anonymous/Leoni/Leoni.ly",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git-4.jsonl",
+    "licence": "mixed: each piece names its licence in its header (Public Domain, CC BY, CC BY-SA)",
+    "licence_class": "mixed",
+    "note": "A tune shared with Jewish worship: show it with that origin."
+   }
+  ]
+ },
+ "texts_only": "typikon-chants (Zenodo) holds words of chants, and an index of 2,700 znamenny witnesses without the notation; that index says of the originals: \"No standard dataset license declared\"."
+}

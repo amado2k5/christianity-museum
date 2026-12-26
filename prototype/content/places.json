@@ -1,0 +1,2635 @@
+{
+ "coordinate_order": "In this file every point has named fields latitude and longitude (WGS 84, decimal degrees). The sources differ: OpenBible writes longitude first; Beta maṣāḥǝft and syriaca.org write latitude first; Pleiades has separate columns.",
+ "general_gap": "None of the ten cities is a harvested Wikidata item, so the drive has no Wikidata labels of the cities in all languages.",
+ "places": [
+  {
+   "place": "Addis Ababa",
+   "records": [
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC1216AddisA",
+     "names": [
+      {
+       "language": "am",
+       "name": "አዲስ፡ አበባ፡"
+      },
+      {
+       "language": "am",
+       "name": "ʾAddis ʾAbabā"
+      },
+      {
+       "language": "om",
+       "name": "Finfinnee"
+      },
+      {
+       "language": "not stated",
+       "name": "Bole"
+      },
+      {
+       "language": "not stated",
+       "name": "Yakka"
+      },
+      {
+       "language": "not stated",
+       "name": "Gǝfarsā"
+      },
+      {
+       "language": "not stated",
+       "name": "Makakkelanna"
+      },
+      {
+       "language": "not stated",
+       "name": "Gullallee"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "same_as_wikidata": "Q3624",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "1001-2000/LOC1216AddisA.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC0001IHA",
+     "names": [
+      {
+       "language": "not stated",
+       "name": "Addis Ababa"
+      }
+     ],
+     "coordinates": [
+      {
+       "latitude": 9.02497,
+       "longitude": 38.74689
+      }
+     ],
+     "order_in_file": "latitude longitude",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "IHA/places/LOC0001IHA.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 15 km from the point",
+    "centre": {
+     "latitude": 9.02497,
+     "longitude": 38.74689
+    },
+    "items": 4,
+    "by_P140": [
+     {
+      "id": "Q179829",
+      "label_en": "Ethiopian Orthodox Tewahedo Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q641447",
+        "name_en": "St. George's Cathedral",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00019.jsonl.gz"
+       },
+       {
+        "id": "Q2599114",
+        "name_en": "Holy Trinity Cathedral",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00037.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q1841",
+      "label_en": "Catholicism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q26756840",
+        "name_en": "The Nativity of the Blessed Virgin Mary",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00058.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q683724",
+      "label_en": "Armenian Apostolic Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q4505011",
+        "name_en": "St. Gevorg church",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00045.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive"
+  },
+  {
+   "place": "Antioch (Antakya)",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "658381",
+     "title": "Antiochia/Theoupolis",
+     "latitude": 36.2158868,
+     "longitude": 36.1768423667,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [
+      {
+       "attested": "ANTIOCHIA",
+       "transliterated": "Antiochia",
+       "language": "la",
+       "years": "-750.0,640.0"
+      },
+      {
+       "transliterated": "Theoupolis",
+       "years": "300.0,640.0"
+      },
+      {
+       "transliterated": "Iopolis"
+      },
+      {
+       "attested": "Ἀντιοχείᾳ τῇ ἐπὶ Δάφνῃ",
+       "transliterated": "Antiocheia epi Daphnē, Antiocheia on Daphne",
+       "language": "grc",
+       "years": "-330.0,-30.0"
+      },
+      {
+       "transliterated": "Anṭaqya",
+       "years": "1453.0,1683.0"
+      },
+      {
+       "transliterated": "Antiocheia",
+       "language": "grc",
+       "years": "-330.0,1307.0"
+      },
+      {
+       "attested": "Antakya",
+       "transliterated": "Antakya",
+       "language": "tr",
+       "years": "-1750.0,2000.0"
+      },
+      {
+       "transliterated": "Anṭākiya, Antakiya, Antakiyah, Antakiyya, Antakiyyah",
+       "language": "arb",
+       "years": "632.0,1500.0"
+      },
+      {
+       "transliterated": "Anṭaḳya, Antaqya",
+       "language": "ota",
+       "years": "1453.0,1683.0"
+      },
+      {
+       "transliterated": "Anṭākya",
+       "years": "1099.0,1291.0"
+      },
+      {
+       "transliterated": "Anṭakya, Antakya",
+       "language": "ota",
+       "years": "1453.0,1918.0"
+      },
+      {
+       "transliterated": "Antiochia",
+       "years": "1683.0,1918.0"
+      },
+      {
+       "transliterated": "Antiochia",
+       "language": "ka",
+       "years": "-1200.0,1291.0"
+      },
+      {
+       "transliterated": "Hatay",
+       "language": "tr",
+       "years": "1918.0,2000.0"
+      },
+      {
+       "transliterated": "III Gallica (Vesp.) garrison, III Gallica (Vespasian) garrison",
+       "language": "en",
+       "years": "-140.0,640.0"
+      },
+      {
+       "transliterated": "Antiocheia am Orontes",
+       "years": "-140.0,640.0"
+      },
+      {
+       "transliterated": "Antiocheia am Orontēs, Antiocheia epi Orontou, Antiocheia on the Orontes",
+       "language": "grc",
+       "years": "-330.0,640.0"
+      },
+      {
+       "attested": "انطاکیه",
+       "transliterated": "Anṭākiyye",
+       "language": "ota",
+       "years": "1300.0,1923.0"
+      },
+      {
+       "attested": "Antioch",
+       "transliterated": "Antioch",
+       "language": "en",
+       "years": "1700.0,1799.0"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/10",
+     "coordinates": [
+      {
+       "latitude": 36.2,
+       "longitude": 36.15
+      },
+      {
+       "latitude": 36.2006507,
+       "longitude": 36.164031
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Antioch"
+      },
+      {
+       "language": "en",
+       "name": "Antakya"
+      },
+      {
+       "language": "syr",
+       "name": "ܐܢܛܝܘܟܝܐ"
+      },
+      {
+       "language": "syr-Syrj",
+       "name": "ܐܰܢܛܝܘܟܝܰܐ"
+      },
+      {
+       "language": "ar",
+       "name": "انطاكية"
+      },
+      {
+       "language": "ar",
+       "name": "أَنطاكِيَة"
+      },
+      {
+       "language": "syr",
+       "name": "ܐܢܛܝܟܝܐ"
+      },
+      {
+       "language": "syr",
+       "name": "ܡܕܝܢܬܐ"
+      }
+     ],
+     "abstract": {
+      "quote": "City in the historical region of Syria (today in Turkey).",
+      "field": "abstract"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/10.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC1481Antioc",
+     "names": [
+      {
+       "language": "en",
+       "name": "Antioch"
+      },
+      {
+       "language": "en",
+       "name": "Antioch on the Orontes"
+      },
+      {
+       "language": "gez",
+       "name": "አንጾኪያ"
+      },
+      {
+       "language": "gez",
+       "name": "ʾAnṣokiyā"
+      },
+      {
+       "language": "grc",
+       "name": "Ἀντιόχεια ἡ ἐπὶ Ὀρόντου"
+      },
+      {
+       "language": "grc",
+       "name": "Antiókheia hē epì Oróntou"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "same_as_wikidata": "Q200441",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "1001-2000/LOC1481Antioc.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "OpenBible Bible Geocoding",
+     "id": "mbe432b",
+     "name": "Antioch on the Orontes",
+     "latitude": 36.226691,
+     "longitude": 36.171743,
+     "order_in_file": "LONGITUDE first, then latitude (field lonlat): turned round here",
+     "ancient_id": "ae41ab4",
+     "coordinates_taken_from": {
+      "id": "Q3677505",
+      "source_id": "s7cc8b2",
+      "type": "wikidata"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/openbibleinfo__Bible-Geocoding-Data.tar.gz",
+     "inside": "data/modern.jsonl, id mbe432b",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0 (OpenStreetMap parts ODbL 1.0; thumbnails licensed one by one)",
+     "licence_class": "mixed",
+     "licence_note": "data CC BY 4.0; OpenStreetMap geometry ODbL 1.0; each thumbnail has its own licence in the data"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 12 km from the point",
+    "centre": {
+     "latitude": 36.2,
+     "longitude": 36.15
+    },
+    "items": 2,
+    "by_P140": [
+     {
+      "id": "Q5043",
+      "label_en": "not_on_the_drive",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q516472",
+        "name_en": "Church of Saint Peter",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00016.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q9592",
+      "label_en": "Catholic Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q235030",
+        "name_en": "Principality of Antioch",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00008.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive",
+   "notes": [
+    "Several places have this name: use Pleiades 658381, syriaca place 10, OpenBible \"Antioch 1\" (not \"Antioch 2\", in Pisidia).",
+    "syriaca place 2740 (Antioch in Caria) has longitude before latitude in its file: an error of that record."
+   ]
+  },
+  {
+   "place": "Kodungallur (Cranganore) and Kottayam",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "50146",
+     "title": "Muziris",
+     "latitude": 10.153976,
+     "longitude": 76.213146,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [
+      {
+       "attested": "Muziris",
+       "transliterated": "Muziris",
+       "language": "la",
+       "years": "-30.0,640.0"
+      },
+      {
+       "transliterated": "Mouzeris",
+       "years": "-30.0,640.0"
+      },
+      {
+       "transliterated": "Zmiris",
+       "years": "-30.0,640.0"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/4499",
+     "coordinates": [
+      {
+       "latitude": 10.1573084,
+       "longitude": 76.2094975
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Muziris"
+      },
+      {
+       "language": "en",
+       "name": "Pattanam"
+      }
+     ],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/4499.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/4430",
+     "coordinates": [
+      {
+       "latitude": 10.2267902,
+       "longitude": 76.1985111
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Cranganore"
+      },
+      {
+       "language": "en",
+       "name": "Kodungallur"
+      }
+     ],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/4430.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Wikidata",
+     "id": "Q16134994",
+     "name_en": "Kodungallur St. Thomas Church",
+     "labels": {
+      "ml": "കൊടുങ്ങല്ലൂർ സെന്റ് തോമസ് പള്ളി",
+      "en": "Kodungallur St. Thomas Church",
+      "hi": "कोडुंगल्लूर सेंट थॉमस चर्च"
+     },
+     "coordinates": [
+      {
+       "latitude": 10.1912442537368,
+       "longitude": 76.17880256651306,
+       "precision": 1e-08
+      }
+     ],
+     "churches_P140": [],
+     "dioceses_P708": [],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low2/part-00003.jsonl.gz",
+     "inside": "item Q16134994",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata-low2.jsonl",
+     "licence": "CC0 1.0 (Wikidata)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "Pleiades",
+     "id": "50079",
+     "title": "Kottayam",
+     "latitude": 9.586011,
+     "longitude": 76.521245,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/1947",
+     "coordinates": [
+      {
+       "latitude": 9.586011,
+       "longitude": 76.521245
+      },
+      {
+       "latitude": 9.5924139,
+       "longitude": 76.5261483
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Kottayam"
+      }
+     ],
+     "abstract": {
+      "quote": "A city in Kerala in southern India .",
+      "field": "abstract"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/1947.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC4150Kottay",
+     "names": [
+      {
+       "language": "not stated",
+       "name": "Kottayam"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "4001-5000/LOC4150Kottay.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 12 km from the point",
+    "centre": {
+     "latitude": 10.2267902,
+     "longitude": 76.1985111
+    },
+    "items": 5,
+    "by_P140": [
+     {
+      "id": "Q1841",
+      "label_en": "Catholicism",
+      "items": 5,
+      "examples": [
+       {
+        "id": "Q4867363",
+        "name_en": "Basilica of Our Lady of Snow, Pallippuram",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low2/part-00001.jsonl.gz"
+       },
+       {
+        "id": "Q13114037",
+        "name_en": "Mala Forane Church",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low2/part-00002.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive",
+   "notes": [
+    "Muziris and Cranganore are separate records; whether they are the same town is not decided here."
+   ],
+   "churches_present_Kottayam": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 12 km from the point",
+    "centre": {
+     "latitude": 9.586011,
+     "longitude": 76.521245
+    },
+    "items": 3,
+    "by_P140": [
+     {
+      "id": "Q1841",
+      "label_en": "Catholicism",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q16797380",
+        "name_en": "Immaculate Heart of Mary Cathedral",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00055.jsonl.gz"
+       },
+       {
+        "id": "Q125246778",
+        "name_en": "Christ the King Cathedral",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00064.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q64871",
+      "label_en": "Syro-Malabar Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q1293380",
+        "name_en": "Syro-Malabar Catholic Archeparchy of Kottayam",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00028.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   }
+  },
+  {
+   "place": "Rome",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "423025",
+     "title": "Roma",
+     "latitude": 41.8898697465,
+     "longitude": 12.4916896601,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "related",
+     "names": [
+      {
+       "attested": "Roma",
+       "transliterated": "Roma, Rōma",
+       "language": "la",
+       "years": "-750.0,640.0"
+      },
+      {
+       "attested": "Rome",
+       "transliterated": "Rome",
+       "language": "en",
+       "years": "1700.0,2100.0"
+      },
+      {
+       "attested": "Ῥώμῃ",
+       "transliterated": "Rhome, Rhṓmē, Rome",
+       "language": "grc",
+       "years": "-30.0,300.0"
+      },
+      {
+       "attested": "ϩⲣⲱⲙⲏ",
+       "transliterated": "Romē",
+       "language": "cop"
+      },
+      {
+       "attested": "Rom",
+       "transliterated": "Rom",
+       "language": "de",
+       "years": "1700.0,2100.0"
+      },
+      {
+       "attested": "Roma",
+       "transliterated": "Roma",
+       "language": "it",
+       "years": "1700.0,2100.0"
+      },
+      {
+       "attested": "罗马市",
+       "transliterated": "Rome",
+       "language": "zh",
+       "years": "1700.0,2100.0"
+      },
+      {
+       "transliterated": "Rūme",
+       "language": "ota"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC5374Rome",
+     "names": [
+      {
+       "language": "it",
+       "name": "Roma"
+      },
+      {
+       "language": "en",
+       "name": "Rome"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "same_as_wikidata": "Q220",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "5001-6000/LOC5374Rome.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC0140IHA",
+     "names": [
+      {
+       "language": "not stated",
+       "name": "Roma"
+      }
+     ],
+     "coordinates": [
+      {
+       "latitude": 41.893056,
+       "longitude": 12.482778
+      }
+     ],
+     "order_in_file": "latitude longitude",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "IHA/places/LOC0140IHA.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "OpenBible Bible Geocoding",
+     "id": "mb083bc",
+     "name": "Rome",
+     "latitude": 41.8922,
+     "longitude": 12.4852,
+     "order_in_file": "LONGITUDE first, then latitude (field lonlat): turned round here",
+     "ancient_id": "afc8e7a",
+     "coordinates_taken_from": {
+      "id": "Q180212",
+      "source_id": "s7cc8b2",
+      "type": "wikidata"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/openbibleinfo__Bible-Geocoding-Data.tar.gz",
+     "inside": "data/modern.jsonl, id mb083bc",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0 (OpenStreetMap parts ODbL 1.0; thumbnails licensed one by one)",
+     "licence_class": "mixed",
+     "licence_note": "data CC BY 4.0; OpenStreetMap geometry ODbL 1.0; each thumbnail has its own licence in the data"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 10 km from the point",
+    "centre": {
+     "latitude": 41.89,
+     "longitude": 12.49
+    },
+    "items": 312,
+    "by_P140": [
+     {
+      "id": "Q1841",
+      "label_en": "Catholicism",
+      "items": 297,
+      "examples": [
+       {
+        "id": "Q2943",
+        "name_en": "Sistine Chapel",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00000.jsonl.gz"
+       },
+       {
+        "id": "Q12512",
+        "name_en": "St. Peter's Basilica",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00000.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q9592",
+      "label_en": "Catholic Church",
+      "items": 6,
+      "examples": [
+       {
+        "id": "Q138579",
+        "name_en": "Institute of the Brothers of the Christian Schools",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00005.jsonl.gz"
+       },
+       {
+        "id": "Q913972",
+        "name_en": "Order of Friars Minor",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00024.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q597526",
+      "label_en": "Latin Church",
+      "items": 3,
+      "examples": [
+       {
+        "id": "Q3585390",
+        "name_en": "Sant'Agata in Trastevere",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00042.jsonl.gz"
+       },
+       {
+        "id": "Q339332",
+        "name_en": "Premonstratensians",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00012.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q472189",
+      "label_en": "Ukrainian Greek Catholic Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q2308633",
+        "name_en": "Santi Sergio e Bacco",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00036.jsonl.gz"
+       },
+       {
+        "id": "Q19973641",
+        "name_en": "Santa Sofia a Via Boccea",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00056.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q64900",
+      "label_en": "Maronite Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q1627260",
+        "name_en": "Antonin Maronite Order",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00031.jsonl.gz"
+       },
+       {
+        "id": "Q3671015",
+        "name_en": "San Marone",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00043.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q3333484",
+      "label_en": "Eastern Orthodoxy",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q2313394",
+        "name_en": "Santi Vincenzo e Anastasio a Trevi",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00036.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q192173",
+      "label_en": "Georgian Orthodox Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q3585380",
+        "name_en": "Church of San Salvatore ai Monti",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00003.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q201620",
+      "label_en": "Waldensians",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q3674416",
+        "name_en": "Chiesa Evangelica Valdese in Rione Trevi",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00043.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q64842",
+      "label_en": "Armenian Catholic Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q137594890",
+        "name_en": "no English label",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00065.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q682443",
+      "label_en": "Episcopal Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q3585375",
+        "name_en": "St Paul's Within the Walls",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00042.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q75809",
+      "label_en": "Lutheranism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q763543",
+        "name_en": "Christuskirche",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00022.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q82708",
+      "label_en": "Church of England",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q3669448",
+        "name_en": "All Saints' Church, Rome",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00043.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q922480",
+      "label_en": "Church of Scotland",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q3945102",
+        "name_en": "St Andrew's Church, Rome",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00044.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive"
+  },
+  {
+   "place": "Wittenberg",
+   "records": [
+    {
+     "dataset": "Wikidata",
+     "id": "Q458821",
+     "name_en": "Stadtkirche Wittenberg",
+     "labels": {
+      "zh-hans": "城市教堂",
+      "zh-hant": "城市教堂",
+      "zh-hk": "城市教堂",
+      "zh-cn": "城市教堂",
+      "zh-sg": "城市教堂",
+      "zh-tw": "城市教堂",
+      "de": "Stadt- und Pfarrkirche St. Marien",
+      "pl": "Kościół Najświętszej Marii Panny w Wittenberdze",
+      "en": "Stadtkirche Wittenberg",
+      "nl": "Stadskerk",
+      "zh": "城市教堂",
+      "ja": "町の教会 (ヴィッテンベルク)",
+      "he": "הכנסייה העירונית של ויטנברג",
+      "es": "iglesia de Santa María",
+      "nb": "Stadtkirche Lutherstadt Wittenberg",
+      "arz": "كنيسه مدينه فيتنبرج",
+      "it": "chiesa di Santa Maria",
+      "ar": "كنيسه مدينه فيتنبرج",
+      "sl": "mestna cerkev v Wittenbergu",
+      "fy": "Stedstsjerke (Lutherstadt Wittenberg)",
+      "hi": "श्टाट्सकिर्के विटेनबर्ग"
+     },
+     "coordinates": [
+      {
+       "latitude": 51.8665,
+       "longitude": 12.6448,
+       "precision": 0.0001
+      }
+     ],
+     "churches_P140": [
+      {
+       "property": "P140",
+       "value": {
+        "id": "Q75809",
+        "label_en": "Lutheranism"
+       },
+       "rank": "normal",
+       "references": "none in the item"
+      }
+     ],
+     "dioceses_P708": [],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00015.jsonl.gz",
+     "inside": "item Q458821",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+     "licence": "CC0 1.0 (Wikidata)",
+     "licence_class": "cc0"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 10 km from the point",
+    "centre": {
+     "latitude": 51.8665,
+     "longitude": 12.6448
+    },
+    "items": 2,
+    "by_P140": [
+     {
+      "id": "Q23540",
+      "label_en": "Protestantism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q661752",
+        "name_en": "Castle Church",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00019.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q75809",
+      "label_en": "Lutheranism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q458821",
+        "name_en": "Stadtkirche Wittenberg",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00015.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive",
+   "notes": [
+    "No gazetteer record of the town; the point is the town church."
+   ]
+  },
+  {
+   "place": "Lagos (Nigeria)",
+   "records": [
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC4230Lagos",
+     "names": [
+      {
+       "language": "not stated",
+       "name": "Lagos"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "same_as_wikidata": "Q8673",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "4001-5000/LOC4230Lagos.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "Wikidata",
+     "id": "Q17003559",
+     "name_en": "Cathedral Church of Christ, Lagos",
+     "labels": {
+      "en": "Cathedral Church of Christ, Lagos",
+      "es": "iglesia Catedral de Cristo de Lagos",
+      "fr": "cathédrale du Christ de Lagos",
+      "ru": "Соборная церковь Христа (Лагос)",
+      "ha": "Cocin Cathedral na Christi, Lagos",
+      "eo": "Katedralo Eklezio de Kristo",
+      "ig": "Cathedral Church of Christ, Lagos",
+      "eu": "Kristoren katedrala (Lagos)",
+      "yo": "Cathedral Church of Christ, Lagos",
+      "az": "Məsihin Katedral Kilsəsi, Laqos",
+      "ff": "Cathedral Church of Christ, Lagos"
+     },
+     "coordinates": [
+      {
+       "latitude": 6.4508,
+       "longitude": 3.3902,
+       "precision": 0.0001
+      }
+     ],
+     "churches_P140": [
+      {
+       "property": "P140",
+       "value": {
+        "id": "Q6423963",
+        "label_en": "Anglicanism"
+       },
+       "rank": "normal",
+       "references": "none in the item"
+      }
+     ],
+     "dioceses_P708": [
+      {
+       "property": "P708",
+       "value": {
+        "id": "Q104879225",
+        "label_en": "not_on_the_drive"
+       },
+       "rank": "normal",
+       "references": "none in the item"
+      }
+     ],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00055.jsonl.gz",
+     "inside": "item Q17003559",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+     "licence": "CC0 1.0 (Wikidata)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "Wikidata",
+     "id": "Q22340604",
+     "name_en": "Cathedral of the Holy Cross, Lagos",
+     "labels": {
+      "es": "Catedral de la Santa Cruz (Lagos)",
+      "en": "Cathedral of the Holy Cross, Lagos",
+      "fr": "cathédrale de la Sainte-Croix de Lagos",
+      "arz": "كاتدرائيه الصليب المقدس",
+      "ha": "Cocin Holy Cross Cathedral, Lagos",
+      "ig": "Holy Cross Cathedral, Lagos",
+      "pl": "Archikatedra Świętego Krzyża w Lagos",
+      "id": "Katedral Lagos",
+      "eu": "Gurutze Santuaren katedrala (Lagos)",
+      "yo": "Kàtídírà Àgbélébùú Mímọ́, Èkó"
+     },
+     "coordinates": [
+      {
+       "latitude": 6.449932,
+       "longitude": 3.396573,
+       "precision": 1e-06
+      }
+     ],
+     "churches_P140": [
+      {
+       "property": "P140",
+       "value": {
+        "id": "Q1841",
+        "label_en": "Catholicism"
+       },
+       "rank": "normal",
+       "references": [
+        {
+         "Wikimedia import URL (P4656)": [
+          "https://en.wikipedia.org/wiki/Holy_Cross_Cathedral,_Lagos"
+         ]
+        }
+       ]
+      }
+     ],
+     "dioceses_P708": [
+      {
+       "property": "P708",
+       "value": {
+        "id": "Q1364788",
+        "label_en": "not_on_the_drive"
+       },
+       "rank": "normal",
+       "references": [
+        {
+         "Wikimedia import URL (P4656)": [
+          "https://en.wikipedia.org/wiki/Holy_Cross_Cathedral,_Lagos"
+         ]
+        }
+       ]
+      }
+     ],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00057.jsonl.gz",
+     "inside": "item Q22340604",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+     "licence": "CC0 1.0 (Wikidata)",
+     "licence_class": "cc0"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 25 km from the point",
+    "centre": {
+     "latitude": 6.4508,
+     "longitude": 3.3902
+    },
+    "items": 3,
+    "by_P140": [
+     {
+      "id": "Q1841",
+      "label_en": "Catholicism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q22340604",
+        "name_en": "Cathedral of the Holy Cross, Lagos",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00057.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q5043",
+      "label_en": "not_on_the_drive",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q21533935",
+        "name_en": "The Lord's Chosen Charismatic Revival Movement",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00021.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q324640",
+      "label_en": "Charismatic Movement",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q21533935",
+        "name_en": "The Lord's Chosen Charismatic Revival Movement",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00021.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q6423963",
+      "label_en": "Anglicanism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q17003559",
+        "name_en": "Cathedral Church of Christ, Lagos",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00055.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive",
+   "notes": [
+    "Pleiades 256255 \"Lagos\" is in Portugal: do not mix.",
+    "No gazetteer coordinates; the point is a cathedral."
+   ]
+  },
+  {
+   "place": "Lalibela",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "403627900",
+     "title": "Lalibela",
+     "latitude": 12.0355606,
+     "longitude": 39.0462032,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [
+      {
+       "attested": "Lalibela",
+       "transliterated": "Lalibela",
+       "language": "en",
+       "years": "1700.0,2100.0"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC4243Laliba",
+     "names": [
+      {
+       "language": "gez",
+       "name": "ላሊበላ፡"
+      },
+      {
+       "language": "gez",
+       "name": "Lālibalā (archaeological site)"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "4001-5000/LOC4243Laliba.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC4244Laliba",
+     "names": [
+      {
+       "language": "gez",
+       "name": "ላሊበላ፡"
+      },
+      {
+       "language": "gez",
+       "name": "Lālibalā (town)"
+      },
+      {
+       "language": "gez",
+       "name": "ሮሐ፡"
+      },
+      {
+       "language": "gez",
+       "name": "Roḥā"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "same_as_wikidata": "Q207590",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "4001-5000/LOC4244Laliba.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC1890BetaMa",
+     "names": [
+      {
+       "language": "gez",
+       "name": "ቤተ፡ ማርያም፡"
+      },
+      {
+       "language": "gez",
+       "name": "Beta Māryām"
+      },
+      {
+       "language": "not stated",
+       "name": "Lālibalā Māryām"
+      }
+     ],
+     "coordinates": [
+      {
+       "latitude": 12.033657,
+       "longitude": 39.04339
+      }
+     ],
+     "order_in_file": "latitude longitude",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "1001-2000/LOC1890BetaMa.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 5 km from the point",
+    "centre": {
+     "latitude": 12.0355606,
+     "longitude": 39.0462032
+    },
+    "items": 2,
+    "by_P140": [
+     {
+      "id": "Q179829",
+      "label_en": "Ethiopian Orthodox Tewahedo Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q2900053",
+        "name_en": "Bete Maryam",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00039.jsonl.gz"
+       },
+       {
+        "id": "Q7971367",
+        "name_en": "Church of Saint George",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00050.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive"
+  },
+  {
+   "place": "Etchmiadzin (Vagharshapat)",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "327730568",
+     "title": "Etchmiadzin Cathedral",
+     "latitude": 40.1618381598,
+     "longitude": 44.2911011436,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [
+      {
+       "attested": "Էջմիածնի Մայր Տաճար",
+       "transliterated": "Ejmiatsni Mayr Tacar",
+       "language": "hy",
+       "years": "1700.0,2100.0"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/4054",
+     "coordinates": [
+      {
+       "latitude": 40.1619194,
+       "longitude": 44.2909098
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Echmiadzin"
+      },
+      {
+       "language": "en",
+       "name": "Vagharshapat"
+      }
+     ],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/4054.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Wikidata",
+     "id": "Q1294648",
+     "name_en": "Etchmiadzin Cathedral",
+     "labels": {
+      "fr": "Sainte-Etchmiadzin",
+      "es": "Catedral de Ejmiatsin",
+      "de": "Kathedrale von Etschmiadsin",
+      "nl": "Kathedraal van Edzjmiatsin",
+      "eo": "Katedralo de Eĉmiadzin",
+      "hy": "Էջմիածնի Մայր Տաճար",
+      "en": "Etchmiadzin Cathedral",
+      "uk": "Ечміадзинський кафедральний собор",
+      "hr": "Katedrala i crkve Ečmijadzina i arheološki lokalitet Zvartnoc",
+      "da": "Ejmiatsin Katedral",
+      "sh": "Katedrala i crkve Ečmijadzina i arheološki lokalitet Zvartnoc",
+      "lt": "Ečmiadzino katedra",
+      "it": "cattedrale di Echmiadzin",
+      "az": "Üçkilsə kafedralı",
+      "ru": "Эчмиадзинский кафедральный собор",
+      "fi": "Etšmiadzinin katedraali",
+      "zh": "埃奇米阿津主教座堂",
+      "zh-hans": "埃奇米阿津主教座堂",
+      "zh-hant": "埃奇米阿津主教座堂",
+      "pl": "Katedra w Eczmiadzynie",
+      "pt": "Catedral de Echmiatsin",
+      "fa": "کلیسای جامع اچمیادزین",
+      "be": "Эчміядзінскі кафедральны сабор",
+      "ka": "ეჩმიაძინის მონასტერი",
+      "ne": "एचमियातसिन",
+      "ta": "எச்மியாட்சின் பேராலயம்",
+      "zh-cn": "埃奇米亚津",
+      "mk": "Ечмијаѕинска катедрала",
+      "ko": "에치미아진 대성당",
+      "bg": "Ечмиадзинска катедрала",
+      "ar": "كاتدرائية إتشميادزينه",
+      "tr": "Eçmiyazin Katedrali",
+      "mai": "एचमियातसिन",
+      "sw": "Etchmiadzin",
+      "ro": "Catedrala Ecimiadzin",
+      "eu": "Ejmiatsingo katedrala",
+      "lv": "Ečmiadzinas katedrāle",
+      "fy": "Katedraal fan Edzjmiatsin",
+      "sl": "ečmiadzinska stolnica",
+      "id": "Katedral Etchmiadzin",
+      "nb": "Ejmiatsin Katedral",
+      "arz": "كاتدرائيه اتشميادزينه",
+      "tl": "Katedral ng Etchmiadzin",
+      "sk": "Ečmiadzinská katedrála",
+      "et": "Etšhmiadzini katedraal",
+      "th": "อาสนวิหารแอจมียัตซิน",
+      "avk": "Surp Mayr Tajar (Echmiatsin)",
+      "war": "Katedral han Etchmiadzin",
+      "ja": "エチミアジン大聖堂",
+      "ml": "എച്ച്മിയാദ്സിൻ കത്തീഡ്രൽ",
+      "ca": "Catedral d'Edjmiatsín",
+      "gl": "Catedral de Etchmiadzin",
+      "cs": "Ečmiadzinská katedrála",
+      "el": "Καθεδρικός Ναός του Ετσμιαντζίν",
+      "hu": "Ecsmiadzini székesegyház",
+      "tt": "Эчмиадзин соборы",
+      "he": "קתדרלת אצ'מיאדזין",
+      "sv": "Katedralen i Edzjmiatsin",
+      "hi": "एचमियाडज़िन कैथेड्रल"
+     },
+     "coordinates": [
+      {
+       "latitude": 40.16186111111111,
+       "longitude": 44.291,
+       "precision": 2.777777777777778e-05
+      }
+     ],
+     "churches_P140": [
+      {
+       "property": "P140",
+       "value": {
+        "id": "Q683724",
+        "label_en": "Armenian Apostolic Church"
+       },
+       "rank": "normal",
+       "references": [
+        {
+         "imported from (P143)": [
+          {
+           "id": "Q1975217",
+           "label_en": "not_on_the_drive"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "dioceses_P708": [
+      {
+       "property": "P708",
+       "value": {
+        "id": "Q13052204",
+        "label_en": "Diocese of Armavir"
+       },
+       "rank": "normal",
+       "references": "none in the item"
+      },
+      {
+       "property": "P708",
+       "value": {
+        "id": "Q18195651",
+        "label_en": "Araratian Pontifical Diocese"
+       },
+       "rank": "normal",
+       "references": "none in the item"
+      }
+     ],
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00028.jsonl.gz",
+     "inside": "item Q1294648",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+     "licence": "CC0 1.0 (Wikidata)",
+     "licence_class": "cc0"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 6 km from the point",
+    "centre": {
+     "latitude": 40.1618381598,
+     "longitude": 44.2911011436
+    },
+    "items": 8,
+    "by_P140": [
+     {
+      "id": "Q683724",
+      "label_en": "Armenian Apostolic Church",
+      "items": 8,
+      "examples": [
+       {
+        "id": "Q548391",
+        "name_en": "Mother See of Holy Etchmiadzin",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00017.jsonl.gz"
+       },
+       {
+        "id": "Q1294648",
+        "name_en": "Etchmiadzin Cathedral",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00028.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive"
+  },
+  {
+   "place": "Edessa (Şanlıurfa)",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "658457",
+     "title": "Edessa/Antiochia ad Callirhoem",
+     "latitude": 37.148633,
+     "longitude": 38.786696,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [
+      {
+       "attested": "Edessa",
+       "transliterated": "Edessa",
+       "language": "la",
+       "years": "-330.0,640.0"
+      },
+      {
+       "transliterated": "Antiochia ad Callirhoem",
+       "years": "-30.0,640.0"
+      },
+      {
+       "transliterated": "Urhay",
+       "years": "-330.0,640.0"
+      },
+      {
+       "transliterated": "ar-Rūḥa",
+       "years": "1081.0,1204.0"
+      },
+      {
+       "transliterated": "Antiocheia",
+       "language": "grc",
+       "years": "-330.0,-140.0"
+      },
+      {
+       "transliterated": "ar-Ruha",
+       "years": "1099.0,1291.0"
+      },
+      {
+       "transliterated": "Ioustinianoupolis",
+       "language": "grc",
+       "years": "500.0,650.0"
+      },
+      {
+       "transliterated": "Col. Marcia Aur. Antoniniana",
+       "language": "la",
+       "years": "-30.0,226.0"
+      },
+      {
+       "transliterated": "ar-Ṛuhā",
+       "years": "600.0,1918.0"
+      },
+      {
+       "transliterated": "Orhay",
+       "years": "300.0,640.0"
+      },
+      {
+       "transliterated": "Urfa",
+       "language": "ota",
+       "years": "-2600000.0,2000.0"
+      },
+      {
+       "transliterated": "Urfa",
+       "language": "tr",
+       "years": "-2600000.0,2000.0"
+      },
+      {
+       "transliterated": "Urhay",
+       "language": "syr",
+       "years": "300.0,640.0"
+      },
+      {
+       "transliterated": "ar-Ruhā, ar-Ruha, al-Ruha, er-Ruha, el-Ruha",
+       "language": "arb",
+       "years": "-1200.0,2000.0"
+      },
+      {
+       "transliterated": "ar Ruhā",
+       "years": "650.0,850.0"
+      },
+      {
+       "transliterated": "ar-Ruḥā",
+       "years": "1258.0,1501.0"
+      },
+      {
+       "transliterated": "Ruḥa, Ruha",
+       "language": "ota",
+       "years": "1453.0,1683.0"
+      },
+      {
+       "transliterated": "Hadas",
+       "language": "grc"
+      },
+      {
+       "transliterated": "Colonia Marcia Aur. Ant. E., Colonia Marcia Aurelia Antoniniana Edessa, Col. Marcia Aur. Antoniniana",
+       "language": "la",
+       "years": "-140.0,640.0"
+      },
+      {
+       "transliterated": "Edesia",
+       "years": "300.0,640.0"
+      },
+      {
+       "attested": "Ἔδεσσα",
+       "transliterated": "Edessa",
+       "language": "grc",
+       "years": "-330.0,1918.0"
+      },
+      {
+       "attested": "Ἀντιόχεια ἡ ἐπὶ Καλλιρόῃ",
+       "transliterated": "Antiócheia hē epì Kallirhóē",
+       "language": "grc",
+       "years": "-330.0,-140.0"
+      },
+      {
+       "attested": "رها",
+       "transliterated": "Ruhā",
+       "language": "ota",
+       "years": "1500.0,1599.0"
+      },
+      {
+       "attested": "Şanlıurfa",
+       "transliterated": "Şanlıurfa",
+       "language": "tr",
+       "years": "1900.0,2099.0"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/78",
+     "coordinates": [
+      {
+       "latitude": 37.15,
+       "longitude": 38.8
+      },
+      {
+       "latitude": 37.1453862,
+       "longitude": 38.783884
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Edessa"
+      },
+      {
+       "language": "en",
+       "name": "Urfa"
+      },
+      {
+       "language": "syr",
+       "name": "ܐܘܪܗܝ"
+      },
+      {
+       "language": "syr-Syrj",
+       "name": "ܐܘܪܗܳܝ"
+      },
+      {
+       "language": "syr-Syrj",
+       "name": "ܐܘܪܦܰܗ̈"
+      },
+      {
+       "language": "ar",
+       "name": "الرها"
+      },
+      {
+       "language": "ar",
+       "name": "اورفه"
+      },
+      {
+       "language": "en",
+       "name": "Adme"
+      },
+      {
+       "language": "en",
+       "name": "Antiochia Kallirhoe"
+      },
+      {
+       "language": "en",
+       "name": "Urhay"
+      },
+      {
+       "language": "ar",
+       "name": "الرُّهاء"
+      },
+      {
+       "language": "ar",
+       "name": "أَذاسا"
+      },
+      {
+       "language": "syr",
+       "name": "ܡܕܝܢܬܐ"
+      }
+     ],
+     "abstract": {
+      "quote": "A city of Mesopotamia , the capital of the ancient kingdom of Osrhoene , modern Urfa.",
+      "field": "abstract"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/78.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC5387arRuha",
+     "names": [
+      {
+       "language": "not stated",
+       "name": "ar-Ruhāʾ"
+      },
+      {
+       "language": "not stated",
+       "name": "Urfa"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "5001-6000/LOC5387arRuha.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 12 km from the point",
+    "centre": {
+     "latitude": 37.15,
+     "longitude": 38.8
+    },
+    "items": 0,
+    "by_P140": [],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive",
+   "notes": [
+    "Pleiades 491585 is Edessa in Macedonia: do not mix."
+   ]
+  },
+  {
+   "place": "Jerusalem, with the Church of the Holy Sepulchre",
+   "records": [
+    {
+     "dataset": "Pleiades",
+     "id": "687928",
+     "title": "Ierusalem/Hierosolyma/Col. Aelia Capitolina",
+     "latitude": 31.7771895,
+     "longitude": 35.234978,
+     "fields": "reprLat, reprLong of pleiades-places",
+     "location_precision": "precise",
+     "names": [
+      {
+       "transliterated": "Ierusalem",
+       "years": "-330.0,640.0"
+      },
+      {
+       "attested": "Ἱεροσόλυμα",
+       "transliterated": "Hierosolyma",
+       "language": "grc",
+       "years": "-330.0,640.0"
+      },
+      {
+       "transliterated": "Col. Aelia Capitolina",
+       "language": "la",
+       "years": "-330.0,640.0"
+      },
+      {
+       "transliterated": "Colonia Aelia Capitolina",
+       "language": "la",
+       "years": "-30.0,300.0"
+      },
+      {
+       "attested": "Αἰλἴα",
+       "transliterated": "Ailia",
+       "language": "grc",
+       "years": "300.0,640.0"
+      },
+      {
+       "transliterated": "Aelia Capitolina",
+       "language": "la",
+       "years": "-330.0,640.0"
+      },
+      {
+       "transliterated": "Yǝrušalayim",
+       "years": "-720.0,-540.0"
+      },
+      {
+       "transliterated": "Yėrūšalayim",
+       "years": "1918.0,2000.0"
+      },
+      {
+       "transliterated": "Yǝrūšȧlayim",
+       "years": "1918.0,2000.0"
+      },
+      {
+       "transliterated": "Īliyāʾ, Iliya', Iliya, Iliya, Iliya",
+       "language": "hbo",
+       "years": "632.0,750.0"
+      },
+      {
+       "transliterated": "Īliyā, Īliyāʾ, Īlyāʾ, Ilya', Ilya, Iliya, Iliya'",
+       "language": "arb",
+       "years": "632.0,940.0"
+      },
+      {
+       "transliterated": "Quds-e Šerīf, Quds-e Sherif",
+       "years": "1683.0,1918.0"
+      },
+      {
+       "transliterated": "Quds-i Šerīf, Quds-i Sherif",
+       "language": "ota",
+       "years": "1683.0,1918.0"
+      },
+      {
+       "transliterated": "Bait al-Maqdis, Bayt al-Maqdis, Beit el-Maqdis, Beyt el-Maqdis, Bayt al-Muqaddas, Bait al-Muqaddas, Beyt el-Muqaddas, Beit el-Muqaddas",
+       "language": "arb",
+       "years": "632.0,1500.0"
+      },
+      {
+       "transliterated": "Ursalimmu",
+       "language": "akk",
+       "years": "-720.0,-540.0"
+      },
+      {
+       "transliterated": "Jerusalem",
+       "language": "de",
+       "years": "-2000.0,2000.0"
+      },
+      {
+       "transliterated": "Jerusalem",
+       "language": "en",
+       "years": "-2000.0,2000.0"
+      },
+      {
+       "transliterated": "Ierousalēm, Ierousalem, Jerousalem",
+       "language": "grc",
+       "years": "-330.0,640.0"
+      },
+      {
+       "transliterated": "yrwšlm",
+       "language": "cana",
+       "years": "-540.0,-330.0"
+      },
+      {
+       "transliterated": "al-Quds, el-Quds, al-Kuds",
+       "language": "arb",
+       "years": "-3300.0,2000.0"
+      },
+      {
+       "transliterated": "Quds-i Šarīf, Quds-i Sharif",
+       "years": "1683.0,1918.0"
+      },
+      {
+       "transliterated": "al Quds, el Quds",
+       "years": "1683.0,2000.0"
+      },
+      {
+       "transliterated": "Quds",
+       "years": "1453.0,1683.0"
+      },
+      {
+       "transliterated": "Urusalim",
+       "language": "akk",
+       "years": "-1344.0,-1212.0"
+      },
+      {
+       "transliterated": "Yǝrušȧlayim, Yerushalayim",
+       "language": "hbo",
+       "years": "-3300.0,2000.0"
+      },
+      {
+       "transliterated": "Yǝrušȧlayim, Yerushalayim",
+       "language": "heb",
+       "years": "-3300.0,2000.0"
+      },
+      {
+       "transliterated": "Orişalim",
+       "language": "ota",
+       "years": "1500.0,1599.0"
+      },
+      {
+       "attested": "قدس شريف",
+       "transliterated": "Ḳuds-ı Şerīf",
+       "language": "ota",
+       "years": "1500.0,1599.0"
+      },
+      {
+       "attested": "بیت المقدس",
+       "transliterated": "Beytü’l-maḳdis",
+       "language": "ota",
+       "years": "1500.0,1599.0"
+      },
+      {
+       "transliterated": "Īliyā",
+       "language": "ota",
+       "years": "1500.0,1599.0"
+      }
+     ],
+     "names_source": {
+      "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-names.csv.gz",
+      "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+      "licence": "CC BY 3.0 (Pleiades)",
+      "licence_class": "cc-by"
+     },
+     "source_path": "/Volumes/LaCie/religion-museums/datasets/places/pleiades-places.csv.gz",
+     "manifest_file": "/Volumes/LaCie/religion-museums/manifests/harvest_manifest-copies.jsonl",
+     "licence": "CC BY 3.0 (Pleiades)",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Syriac Gazetteer (syriaca.org)",
+     "id": "http://syriaca.org/place/104",
+     "coordinates": [
+      {
+       "latitude": 31.78333,
+       "longitude": 35.21667
+      },
+      {
+       "latitude": 31.7784529,
+       "longitude": 35.229764
+      }
+     ],
+     "order_in_file": "latitude longitude, one space",
+     "names": [
+      {
+       "language": "en",
+       "name": "Jerusalem"
+      },
+      {
+       "language": "syr",
+       "name": "ܐܘܪܫܠܡ"
+      },
+      {
+       "language": "syr-Syrj",
+       "name": "ܐܘܪܫܠܶܡ"
+      },
+      {
+       "language": "ar",
+       "name": "اورشليم"
+      },
+      {
+       "language": "ar",
+       "name": "أُوْرِيْشَلِم"
+      },
+      {
+       "language": "ar",
+       "name": "بيت المقدس"
+      },
+      {
+       "language": "syr-Syrn",
+       "name": "ܐܘܿܪܫܠܹܡ"
+      }
+     ],
+     "abstract": {
+      "quote": "As the birthplace of Christianity and the main destination of pilgrimage, Jerusalem played an important role for Christians of all Syr. traditions.",
+      "field": "abstract"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "inside": "data/places/tei/104.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "id": "LOC3957Jerusa",
+     "names": [
+      {
+       "language": "en",
+       "name": "Jerusalem"
+      },
+      {
+       "language": "gez",
+       "name": "ኢየሩሳሌም፡"
+      },
+      {
+       "language": "gez",
+       "name": "ʾIyarusālem"
+      }
+     ],
+     "coordinates": "not in the record",
+     "order_in_file": "latitude longitude",
+     "same_as_wikidata": "Q1218",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "inside": "3001-4000/LOC3957Jerusa.xml",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "OpenBible Bible Geocoding",
+     "id": "m66c5b8",
+     "name": "Jerusalem",
+     "latitude": 31.776667,
+     "longitude": 35.234167,
+     "order_in_file": "LONGITUDE first, then latitude (field lonlat): turned round here",
+     "ancient_id": "a15257a",
+     "coordinates_taken_from": {
+      "source_id": "sf42caf",
+      "type": "wikipedia_article",
+      "url": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)"
+     },
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/openbibleinfo__Bible-Geocoding-Data.tar.gz",
+     "inside": "data/modern.jsonl, id m66c5b8",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0 (OpenStreetMap parts ODbL 1.0; thumbnails licensed one by one)",
+     "licence_class": "mixed",
+     "licence_note": "data CC BY 4.0; OpenStreetMap geometry ODbL 1.0; each thumbnail has its own licence in the data"
+    }
+   ],
+   "churches_present_in_the_data": {
+    "method": "harvested Wikidata items with coordinates (P625) and a religion or denomination (P140) not more than 6 km from the point",
+    "centre": {
+     "latitude": 31.7785,
+     "longitude": 35.2298
+    },
+    "items": 55,
+    "by_P140": [
+     {
+      "id": "Q1841",
+      "label_en": "Catholicism",
+      "items": 26,
+      "examples": [
+       {
+        "id": "Q18620590",
+        "name_en": "Dormition Church",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00020.jsonl.gz"
+       },
+       {
+        "id": "Q28229508",
+        "name_en": "Chapel of Simon of Cyrene",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00022.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q683724",
+      "label_en": "Armenian Apostolic Church",
+      "items": 8,
+      "examples": [
+       {
+        "id": "Q187702",
+        "name_en": "Church of the Holy Sepulchre",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz"
+       },
+       {
+        "id": "Q968028",
+        "name_en": "Tomb of the Virgin Mary",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00025.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q3333484",
+      "label_en": "Eastern Orthodoxy",
+      "items": 5,
+      "examples": [
+       {
+        "id": "Q16715840",
+        "name_en": "St. Alexandra Chapel",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low2/part-00003.jsonl.gz"
+       },
+       {
+        "id": "Q333594",
+        "name_en": "Church of Mary Magdalene",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00011.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q5043",
+      "label_en": "not_on_the_drive",
+      "items": 4,
+      "examples": [
+       {
+        "id": "Q187702",
+        "name_en": "Church of the Holy Sepulchre",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz"
+       },
+       {
+        "id": "Q773726",
+        "name_en": "Chapel of the Ascension",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00022.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q179829",
+      "label_en": "Ethiopian Orthodox Tewahedo Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q43551566",
+        "name_en": "Dabra Gannat Kidāna Mehrat",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00025.jsonl.gz"
+       },
+       {
+        "id": "Q26866926",
+        "name_en": "Debre Gannet Church",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00058.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q35032",
+      "label_en": "Eastern Orthodox Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q187702",
+        "name_en": "Church of the Holy Sepulchre",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz"
+       },
+       {
+        "id": "Q3320239",
+        "name_en": "Saint Anne Orthodox Monastery",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00041.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q6423963",
+      "label_en": "Anglicanism",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q1087352",
+        "name_en": "Christ Church, Jerusalem",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00026.jsonl.gz"
+       },
+       {
+        "id": "Q2301947",
+        "name_en": "St. George's Cathedral",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00036.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q64842",
+      "label_en": "Armenian Catholic Church",
+      "items": 2,
+      "examples": [
+       {
+        "id": "Q999100",
+        "name_en": "Church of Our Lady of the Spasm, Jerusalem",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00025.jsonl.gz"
+       },
+       {
+        "id": "Q1602368",
+        "name_en": "Patriarchal Exarchate of Jerusalem and Amman",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00031.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q170111",
+      "label_en": "Protestant Church in Germany",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q1355780",
+        "name_en": "Lutheran Church of the Redeemer",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00029.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q75809",
+      "label_en": "Lutheranism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q1355780",
+        "name_en": "Lutheran Church of the Redeemer",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00029.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q178169",
+      "label_en": "Presbyterianism",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q501531",
+        "name_en": "St Andrew's Church, Jerusalem",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00016.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q60995",
+      "label_en": "Russian Orthodox Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q333594",
+        "name_en": "Church of Mary Magdalene",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00011.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q432",
+      "label_en": "not_on_the_drive",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q773726",
+        "name_en": "Chapel of the Ascension",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00022.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q597526",
+      "label_en": "Latin Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q530906",
+        "name_en": "Latin Patriarchate of Jerusalem",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00016.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q64900",
+      "label_en": "Maronite Church",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q65062500",
+        "name_en": "Maronite Convent",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00060.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q7970362",
+      "label_en": "Greek Orthodoxy",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q3320171",
+        "name_en": "Mar Elias Monastery",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00041.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q80292",
+      "label_en": "Syriac Christianity",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q1901918",
+        "name_en": "Monastery of Saint Mark",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00033.jsonl.gz"
+       }
+      ]
+     },
+     {
+      "id": "Q912932",
+      "label_en": "Russian Orthodox Church Outside of Russia",
+      "items": 1,
+      "examples": [
+       {
+        "id": "Q2909451",
+        "name_en": "Russian Convent of the Ascension",
+        "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00039.jsonl.gz"
+       }
+      ]
+     }
+    ],
+    "limit": "Counts what Wikidata has, not who lives there. A church missing here proves nothing."
+   },
+   "wikidata_city_item": "not_on_the_drive",
+   "notes": [
+    "The names in this list belong to several communities; show them together, none first by rule."
+   ],
+   "church_of_the_holy_sepulchre": {
+    "dataset": "Wikidata",
+    "id": "Q187702",
+    "name_en": "Church of the Holy Sepulchre",
+    "labels": {
+     "zh-hans": "圣墓教堂",
+     "zh-hant": "聖墓教堂",
+     "zh-hk": "聖墓教堂",
+     "zh-cn": "圣墓教堂",
+     "zh-sg": "圣墓教堂",
+     "zh-tw": "聖墓教堂",
+     "gsw": "Grabeskirche",
+     "pl": "Bazylika Grobu Świętego",
+     "fr": "église du Saint-Sépulcre",
+     "he": "כנסיית הקבר",
+     "ko": "성묘교회",
+     "arz": "كنيسة القيامه",
+     "es": "Basílica del Santo Sepulcro",
+     "ta": "திருக்கல்லறைத் தேவாலயம்",
+     "ms": "Gereja Makam Suci",
+     "it": "basilica del Santo Sepolcro",
+     "sw": "Kanisa la Kaburi na Ufufuo wa Yesu",
+     "de": "Grabeskirche",
+     "id": "Gereja Makam Kudus",
+     "ja": "聖墳墓教会",
+     "br": "Bez Santel",
+     "sh": "Bazilika Svetoga groba",
+     "pnb": "پاک قبر والا گرجا",
+     "nl": "Heilig Grafkerk",
+     "ar": "كنيسة القيامة",
+     "sv": "Heliga gravens kyrka",
+     "pt": "Santo Sepulcro",
+     "eo": "Baziliko de la Sankta Tombo",
+     "sk": "Bazilika Svätého hrobu",
+     "yi": "קבר-קירך",
+     "ru": "Храм Гроба Господня",
+     "en": "Church of the Holy Sepulchre",
+     "sr-el": "Hram Vaskrsenja Hristovog",
+     "sr-ec": "Храм Васкрсења Христовог",
+     "tr": "Kutsal Kabir Kilisesi",
+     "ro": "Biserica Sfântului Mormânt",
+     "ca": "basílica del Sant Sepulcre",
+     "mk": "Базилика на Светиот Гроб",
+     "fi": "Pyhän haudan kirkko",
+     "uk": "Храм Гробу Господнього",
+     "sl": "bazilika Božjega groba",
+     "cs": "Chrám Božího hrobu",
+     "fa": "کلیسای مقبره مقدس",
+     "bg": "Възкресение Христово",
+     "hr": "Bazilika svetoga groba",
+     "da": "Gravkirken",
+     "sr": "Храм Васкрсења Христовог",
+     "tl": "Simbahan ng Banal na Sepulkro",
+     "zh": "圣墓教堂",
+     "eu": "Hilobi Santuaren eliza",
+     "hu": "Szent Sír templom",
+     "nb": "Den hellige gravs kirke",
+     "el": "Ναός της Αναστάσεως",
+     "vi": "Nhà thờ Mộ Thánh",
+     "be": "Храм Магілы Гасподняй",
+     "be-tarask": "Храм Труны Гасподняй",
+     "ur": "کلیسائے مقبرہ مقدس",
+     "lv": "Svētā kapa baznīca",
+     "ce": "Делан килс",
+     "si": "ශුද්ධවූ සොහොන් ගැබෙහි දේවස්ථානය",
+     "en-ca": "Church of the Holy Sepulchre",
+     "la": "Ecclesia Sancti Sepulchri",
+     "bcl": "Simbahan nin Banal na Sepulkro",
+     "gl": "Santo Sepulcro",
+     "nn": "Gravkyrkja",
+     "hy": "Սուրբ Հարության տաճար",
+     "gd": "Eaglais an Tìodhlacaidh Naoimh",
+     "cy": "Eglwys y Beddrod Sanctaidd",
+     "hi": "पवित्र कब्र वाला चर्च",
+     "ka": "ქრისტეს საფლავის ტაძარი",
+     "th": "โบสถ์สุสานนักบุญ",
+     "et": "Püha Haua kirik",
+     "ga": "Teampall an Tuama Naofa",
+     "fy": "Hillich Grêftsjerke",
+     "arc": "ܥܕܬܐ ܕܩܝܡܬܐ",
+     "wuu": "圣墓教堂",
+     "az": "Müqəddəs məqbərə kilsəsi",
+     "ceb": "Simbahang Banal sa Sepulkro",
+     "war": "Singbahan han Baraan nga Sepulkro",
+     "mt": "Knisja tas-Sepulkru Mqaddes",
+     "en-gb": "Church of the Holy Sepulchre",
+     "yue": "聖墓大殿",
+     "sq": "Kisha e Varrit të Shenjtë",
+     "mg": "Fiangonan'ny Fasana Masina",
+     "lt": "Kristaus Kapo bazilika",
+     "en-us": "Church of the Holy Sepulchre",
+     "ckb": "کڵێسای گۆڕی پیرۆز"
+    },
+    "coordinates": [
+     {
+      "latitude": 31.778444444444,
+      "longitude": 35.22975,
+      "precision": 0.0002777777777777778
+     }
+    ],
+    "churches_P140": [
+     {
+      "property": "P140",
+      "value": {
+       "id": "Q5043",
+       "label_en": "not_on_the_drive"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "imported from (P143)": [
+         {
+          "id": "Q328",
+          "label_en": "not_on_the_drive"
+         }
+        ]
+       },
+       {
+        "imported from (P143)": [
+         {
+          "id": "Q1551807",
+          "label_en": "not_on_the_drive"
+         }
+        ],
+        "Wikimedia import URL (P4656)": [
+         "https://pl.wikipedia.org/w/index.php?title=Bazylika_Grobu_Świętego&oldid=65431044"
+        ]
+       }
+      ]
+     },
+     {
+      "property": "P140",
+      "value": {
+       "id": "Q35032",
+       "label_en": "Eastern Orthodox Church"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     },
+     {
+      "property": "P140",
+      "value": {
+       "id": "Q683724",
+       "label_en": "Armenian Apostolic Church"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     },
+     {
+      "property": "P140",
+      "value": {
+       "id": "Q1841",
+       "label_en": "Catholicism"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "dioceses_P708": [
+     {
+      "property": "P708",
+      "value": {
+       "id": "Q632602",
+       "label_en": "Greek Orthodox Patriarchate of Jerusalem"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "imported from (P143)": [
+         {
+          "id": "Q48183",
+          "label_en": "not_on_the_drive"
+         }
+        ]
+       },
+       {
+        "imported from (P143)": [
+         {
+          "id": "Q11920",
+          "label_en": "not_on_the_drive"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "property": "P708",
+      "value": {
+       "id": "Q530906",
+       "label_en": "Latin Patriarchate of Jerusalem"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+    "inside": "item Q187702",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+    "licence": "CC0 1.0 (Wikidata)",
+    "licence_class": "cc0",
+    "what_the_file_says_about_sharing": "Wikidata P140 lists Eastern Orthodox Church, Armenian Apostolic Church and Catholicism; P708 lists the Greek Orthodox and the Latin Patriarchate of Jerusalem. It does not say how the building is shared.",
+    "other_churches_in_the_building": "Whether other churches also have a part is not stated by any file opened: not_on_the_drive. Do not print a list of three as complete."
+   }
+  }
+ ]
+}

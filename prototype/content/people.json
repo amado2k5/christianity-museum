@@ -1,0 +1,1941 @@
+{
+ "about": "People with a source. A field is given only where the record states it; faith is never inferred.",
+ "counts": {
+  "people": 12,
+  "women": 10,
+  "not_clergy_monk_or_nun": 5
+ },
+ "not_used": [
+  {
+   "path": "/Volumes/LaCie/christianity-museum-raw/datasets/docsouth/",
+   "why": "The last manifest line of all three packs (a real account by a Black church woman may be inside) has license_class holder-statement. The task lists this class as not to be used, although it names DocSouth as a source. The strict rule was followed; the coordinator can decide."
+  }
+ ],
+ "people": [
+  {
+   "record_id": "Cult of Saints E01666 (figshare 13926299, doi 10.25446/oxford.13926299.v1); saint S00009",
+   "name_en": "Perpetua (Vibia Perpetua)",
+   "names": {
+    "la": "Vibia Perpetua"
+   },
+   "names_field": "description, Latin text: \"Inter hos et Vibia Perpetua\"",
+   "woman": true,
+   "not_clergy_monk_or_nun": true,
+   "role": "married laywoman and mother; the record files the protagonists under \"Unbaptized Christians\", \"Women\", \"Slaves/ servants\"; author of a diary (\"purportedly\", says the record)",
+   "church": "The record states no church family: it is North Africa before any later division. Do not assign one.",
+   "faith_stated_as": {
+    "field": "Cult Activities - Protagonists in Cult and Narratives",
+    "value": "Unbaptized Christians Women Slaves/ servants"
+   },
+   "died": {
+    "field": "Saint Name",
+    "value": "Perpetua, Felicitas and their companions, martyrs in Carthage, ob. 203 : S00009",
+    "precision": "year",
+    "calendar": "not stated"
+   },
+   "other_dates": {
+    "evidence_not_before": "200",
+    "evidence_not_after": "211"
+   },
+   "place": "Thuburbo Minus Carthage",
+   "region": "Latin North Africa Latin North Africa",
+   "quotations": [
+    {
+     "quote": "Inter hos et Vibia Perpetua, honeste nata, liberaliter instituta, matronaliter nupta",
+     "field": "description (Latin text)",
+     "words": 11
+    },
+    {
+     "quote": "A personal diary purportedly written by Perpetua in gaol, recounting the arrest, incarceration, and trial of the martyrs, and describing four dream visions she received before her martyrdom.",
+     "field": "custom field Source",
+     "words": 28
+    }
+   ],
+   "care": "quoted modern translations may keep their own rights: read the source line of each record",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+   "inside": "record id 13926299",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+   "licence": "CC0 1.0 (each record)",
+   "licence_class": "cc0"
+  },
+  {
+   "record_id": "http://syriaca.org/person/1251",
+   "name_en": "Golinduch",
+   "names": {
+    "en": "Golinduch",
+    "fr (Fiey)": "GOLINDOUCH"
+   },
+   "names_note": "The record gives no Syriac spelling: not_on_the_drive in this file.",
+   "woman": true,
+   "not_clergy_monk_or_nun": true,
+   "role": "Persian princess, convert (hagiography)",
+   "church": "Not stated beyond \"became a Christian\".",
+   "died": {
+    "field": "death/date",
+    "value": "591",
+    "when": "0591",
+    "precision": "year",
+    "calendar": "not stated"
+   },
+   "place": [
+    "Nisibis (http://syriaca.org/place/142)",
+    "Mabbug (http://syriaca.org/place/122)"
+   ],
+   "quotations": [
+    {
+     "quote": "Golinduch, the \"living martyr,\" was a Persian princess who became a Christian through the influence of Greek prisoners of war.",
+     "field": "note type=abstract",
+     "words": 20
+    },
+    {
+     "quote": "She was venerated as a living martyr. Her life was preserved in Georgian.",
+     "field": "note type=abstract",
+     "words": 13
+    }
+   ],
+   "care": [
+    "The abstract begins \"In hagiography:\": tell it as what the life says, not as established event."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+   "inside": "data/persons/tei/1251.xml",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  },
+  {
+   "record_id": "http://syriaca.org/person/779",
+   "name_en": "Theodora, Roman empress",
+   "names": {
+    "syr": "ܡܠܟܬܐ ܬܐܘܕܘܪܐ",
+    "syr-Syrj (vocalized)": "ܡܰܠܟܬܐ ܬܶܐܘܳܕܳܘܪܰܐ",
+    "ar": "القيصرة ثاودورة",
+    "en-x-gedsh": "Tēʾōḏōrā"
+   },
+   "names_note": "In the XML the title (addName) and the forename are separate elements, title first; joined here with a space.",
+   "woman": true,
+   "not_clergy_monk_or_nun": true,
+   "role": "Roman empress (roleName type=office)",
+   "church": "No church membership is stated. The record says only whom she protected.",
+   "dates": {
+    "field": "floruit/date",
+    "value": "527-548"
+   },
+   "died": [
+    {
+     "field": "death/date",
+     "value": "0548-06-28",
+     "precision": "day",
+     "calendar": "not stated"
+    },
+    {
+     "field": "death/date/@when",
+     "value": "0548",
+     "precision": "year",
+     "calendar": "not stated"
+    }
+   ],
+   "place": "Constantinople (abstract)",
+   "quotations": [
+    {
+     "quote": "she protected a large number of miaphysite monks and clerics in Constantinople until her death in 548.",
+     "field": "note type=abstract",
+     "words": 17
+    }
+   ],
+   "care": [
+    "The other abstract passes on rumours about her early life: leave them out or give them as rumour."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+   "inside": "data/persons/tei/779.xml",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  },
+  {
+   "record_id": "Beta maṣāḥǝft PRS9848Walatta",
+   "name_en": "Walatta Ṗeṭros",
+   "names": {
+    "gez": "ወለተ፡ ጴጥሮስ፡",
+    "gez, transcribed": "Walatta Ṗeṭros"
+   },
+   "woman": true,
+   "not_clergy_monk_or_nun": false,
+   "role": "religious figure, venerated as a saint; title in the record: ʾƎmmat. The record itself does not use the word nun.",
+   "church": {
+    "field": "faith type",
+    "value": "EOTC",
+    "meaning": "Ethiopian Orthodox Tewahedo Church, as the same record says in words: \"the Ethiopian Orthodox Church\""
+   },
+   "born": {
+    "field": "birth/@when",
+    "value": "1594",
+    "precision": "year",
+    "calendar": "not stated"
+   },
+   "died": {
+    "field": "death",
+    "value": "1644",
+    "precision": "year",
+    "calendar": "not stated",
+    "words": "at the age of 50"
+   },
+   "place": {
+    "field": "nationality type",
+    "value": "Ethiopia"
+   },
+   "quotations": [
+    {
+     "quote": "She was one of the most prominent female religious figures in the 17th century.",
+     "field": "floruit",
+     "words": 14
+    },
+    {
+     "quote": "She is largely known for her resistance to Catholicism and she is venerated as a saint by the Ethiopian Orthodox Church.",
+     "field": "floruit",
+     "words": 21
+    }
+   ],
+   "literature_in_the_record": [
+    "bm:ContiRossini1912ZaraBuruk",
+    "bm:Ricci1970WalattaPetros",
+    "bm:WendyundKleiner2015WalattaPetros",
+    "bm:Cohen2010WalattaPetros",
+    "bm:Papi1943WalattaPetros"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Persons.tar.gz",
+   "inside": "PRS9001-10000/PRS9848Walatta.xml",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "CC BY-SA 4.0",
+   "licence_class": "cc-by-sa"
+  },
+  {
+   "record_id": "Beta maṣāḥǝft PRS3708eleni",
+   "name_en": "ʾƎleni, daughter of Yoḥannǝs I",
+   "names": {
+    "gez": "እሌኒ፡",
+    "gez, transcribed": "ʾƎleni"
+   },
+   "woman": true,
+   "not_clergy_monk_or_nun": true,
+   "role": "royal lady; occupation in the record: political, \"governor\"",
+   "church": {
+    "field": "faith type",
+    "value": "EOTC"
+   },
+   "dates": {
+    "field": "floruit notBefore/notAfter",
+    "value": "1682-1708",
+    "calendar": "not stated"
+   },
+   "died": {
+    "field": "death/@when",
+    "value": "1708",
+    "precision": "year",
+    "calendar": "not stated"
+   },
+   "place": {
+    "field": "nationality type",
+    "value": "Ethiopia"
+   },
+   "quotations": [
+    {
+     "quote": "She was a remarkable figure in Ethiopian political life during the last quarter of the 17th century.",
+     "field": "floruit",
+     "words": 17
+    }
+   ],
+   "literature_in_the_record": [
+    "bm:Chernetsov2005Eleni"
+   ],
+   "care": [
+    "The record tells a conspiracy and an exile about a dispute of doctrine: read it whole before writing."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Persons.tar.gz",
+   "inside": "PRS3001-4000/PRS3708eleni.xml",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "CC BY-SA 4.0",
+   "licence_class": "cc-by-sa"
+  },
+  {
+   "record_id": "Wikidata Q6160129",
+   "name_en": "Jarena Lee",
+   "names": {
+    "en": "Jarena Lee",
+    "zh-hant": "雅華·李",
+    "es": "Jarena Lee",
+    "fr": "Jarena Lee",
+    "zh": "雅华·李"
+   },
+   "aliases_en": [],
+   "woman": true,
+   "not_clergy_monk_or_nun": false,
+   "role": "preacher and writer (description: American preacher)",
+   "church": [
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q33203",
+      "label_en": "Methodism"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "P1416": [
+       {
+        "id": "Q384121",
+        "label_en": "African Methodist Episcopal Church"
+       }
+      ]
+     },
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "born": [
+    {
+     "property": "P569",
+     "value": {
+      "time": "+1783-01-01T00:00:00Z",
+      "precision": "year",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q22811588",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P2533": [
+        "0836c153-9a15-47dd-8e4b-3c777c3d8634"
+       ],
+       "named as (P1810)": [
+        "Jarena Lee"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q60909659",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1871": [
+        "cnp00568364"
+       ],
+       "named as (P1810)": [
+        "Jarena Lee"
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P569",
+     "value": {
+      "time": "+1783-02-11T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "preferred",
+     "qualifiers": {
+      "P7452": [
+       {
+        "id": "Q71536040",
+        "label_en": "not_on_the_drive"
+       }
+      ]
+     },
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "died": [
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1850-01-01T00:00:00Z",
+      "precision": "year",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q22811588",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P2533": [
+        "0836c153-9a15-47dd-8e4b-3c777c3d8634"
+       ],
+       "named as (P1810)": [
+        "Jarena Lee"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1855-00-00T00:00:00Z",
+      "precision": "year",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q30049687",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P6723": [
+        "african-american-history/lee-jarena-1783"
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1857-00-00T00:00:00Z",
+      "precision": "year",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q30049687",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P6723": [
+        "african-american-history/lee-jarena-1783"
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1864-02-03T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "preferred",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q1476351",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P8101": [
+        "686405"
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "property": "P19",
+     "value": {
+      "id": "Q138548",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "reference URL (P854)": [
+        "https://wams.nyhistory.org/building-a-new-nation/american-woman/jarena-lee/"
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_death": [],
+   "quotations": [
+    {
+     "quote": "American preacher",
+     "field": "descriptions.en of item Q6160129",
+     "words": 2
+    }
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00048.jsonl.gz",
+   "inside": "item Q6160129",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0",
+   "note": "She has two different birth claims and four different death claims: show the dates only with this doubt. A woman who preached: not counted among the four who are not clergy. Her own account is in the DocSouth packs, but their last manifest line is class holder-statement, which this scout may not use."
+  },
+  {
+   "record_id": "Wikidata Q206466",
+   "name_en": "Mahalia Jackson",
+   "names": {
+    "fr": "Mahalia Jackson",
+    "ko": "마헬리아 잭슨",
+    "es": "Mahalia Jackson",
+    "en": "Mahalia Jackson",
+    "el": "Μαχάλια Τζάκσον",
+    "zh": "瑪哈莉雅·傑克森",
+    "zh-hant": "瑪哈莉雅·傑克森"
+   },
+   "aliases_en": [
+    "The Queen of Gospel"
+   ],
+   "woman": true,
+   "not_clergy_monk_or_nun": true,
+   "role": "gospel singer",
+   "church": [
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q93191",
+      "label_en": "Baptists"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q48183",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "born": [
+    {
+     "property": "P569",
+     "value": {
+      "time": "+1911-10-26T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P227": [
+        "118556266"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2015-10-13T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q19938912",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P268": [
+        "13895518g"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2015-10-10T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q5375741",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1417": [
+        "biography/Mahalia-Jackson"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q29861311",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P3430": [
+        "w6b573rd"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q31964",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1220": [
+        "83369"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q63056",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P535": [
+        "535"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q504063",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1953": [
+        "265667"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q61356138",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P6722": [
+        "14422"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q237227",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P5019": [
+        "jackson-mahalia"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q2664168",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1296": [
+        "0034225"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q1789619",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P7982": [
+        "28441"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q107343683",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "P1284": [
+        "00000009843"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q746368",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P4342": [
+        "Mahalia_Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-10-17T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q136450325",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P8313": [
+        "Mahalia_Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-12-23T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "died": [
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1972-01-27T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P227": [
+        "118556266"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2015-10-13T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q19938912",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P268": [
+        "13895518g"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2015-10-10T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q5375741",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1417": [
+        "biography/Mahalia-Jackson"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q29861311",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P3430": [
+        "w6b573rd"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q31964",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1220": [
+        "83369"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q63056",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P535": [
+        "535"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q504063",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P1953": [
+        "265667"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q61356138",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P6722": [
+        "14422"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q237227",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P5019": [
+        "jackson-mahalia"
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q107343683",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "named as (P1810)": [
+        "Mahalia Jackson"
+       ],
+       "P1284": [
+        "00000009843"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q746368",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P4342": [
+        "Mahalia_Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-10-17T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q136450325",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P8313": [
+        "Mahalia_Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-12-23T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "property": "P19",
+     "value": {
+      "id": "Q34404",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2015-06-24T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q51333926",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q746368",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P4342": [
+        "Mahalia_Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-10-17T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "property": "P20",
+     "value": {
+      "id": "Q391071",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q746368",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P4342": [
+        "Mahalia_Jackson"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-10-17T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quotations": [
+    {
+     "quote": "American gospel singer (1911–1972)",
+     "field": "descriptions.en of item Q206466",
+     "words": 4
+    }
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q206466",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "record_id": "Wikidata Q742357",
+   "name_en": "Simon Kimbangu",
+   "names": {
+    "en": "Simon Kimbangu",
+    "es": "Simon Kimbangu",
+    "fr": "Simon Kimbangu",
+    "kg": "Simoni Kimbangu",
+    "ko": "사이먼 킴방구",
+    "ln": "Simon Kimbangu",
+    "zh": "西蒙·金邦谷"
+   },
+   "aliases_en": [
+    "Simon Kimbangu Kiangani"
+   ],
+   "woman": false,
+   "not_clergy_monk_or_nun": false,
+   "role": "founder of the movement that became the Kimbanguist Church (item Q1549204, claim P112)",
+   "church": [
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q1549204",
+      "label_en": "Kimbanguist Church"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "named as (P1810)": [
+        "Simon Kimbangu"
+       ],
+       "reference URL (P854)": [
+        "https://www.oxfordreference.com/view/10.1093/oi/authority.20110803100036916"
+       ]
+      }
+     ]
+    }
+   ],
+   "born": [
+    {
+     "property": "P569",
+     "value": {
+      "time": "+1887-09-12T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q206855",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "died": [
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1951-10-12T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q19938912",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P268": [
+        "11962908t"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2015-10-10T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1951-10-10T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q746368",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P4342": [
+        "Simon_Kimbangu"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-11-26T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q136450325",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P8313": [
+        "Simon_Kimbangu"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-12-24T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "property": "P19",
+     "value": {
+      "id": "Q21079582",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "P17": [
+       {
+        "id": "Q76048",
+        "label_en": "not_on_the_drive"
+       }
+      ]
+     },
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q1340194",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P3219": [
+        "simon-kimbangu"
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "property": "P20",
+     "value": {
+      "id": "Q187593",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "P17": [
+       {
+        "id": "Q213510",
+        "label_en": "Belgian Congo"
+       }
+      ]
+     },
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q13219454",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P244": [
+        "n50045478"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2024-05-22T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quotations": [
+    {
+     "quote": "Congolese religious leader (1887–1951)",
+     "field": "descriptions.en of item Q742357",
+     "words": 4
+    }
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00021.jsonl.gz",
+   "inside": "item Q742357",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0",
+   "note": "Two death dates (10 and 12 October 1951), each with a reference. The Kimbanguist Church is a church by its own understanding; Wikidata calls it \"new religious movement\": do not copy that label."
+  },
+  {
+   "record_id": "Wikidata Q510312",
+   "name_en": "Li Tim-Oi",
+   "names": {
+    "zh-hant": "李添嬡",
+    "en": "Li Tim-Oi",
+    "es": "Li Tim-Oi",
+    "zh": "李添嬡",
+    "fr": "Li Tim-Oi"
+   },
+   "aliases_en": [
+    "Florence Li Tim-Oi",
+    "Tim Oi Li"
+   ],
+   "woman": true,
+   "not_clergy_monk_or_nun": false,
+   "role": "Anglican priest",
+   "church": [
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q6423963",
+      "label_en": "Anglicanism"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q1551807",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "born": [
+    {
+     "property": "P569",
+     "value": {
+      "time": "+1907-05-05T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "died": [
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1992-02-26T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "property": "P19",
+     "value": {
+      "id": "Q1054923",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "place_of_death": [
+    {
+     "property": "P20",
+     "value": {
+      "id": "Q172",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P227": [
+        "1047264471"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2026-11-07T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quotations": [
+    {
+     "quote": "Canadian priest (1907-1992)",
+     "field": "descriptions.en of item Q510312",
+     "words": 3
+    }
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00016.jsonl.gz",
+   "inside": "item Q510312",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "record_id": "Wikidata Q648527",
+   "name_en": "William J. Seymour",
+   "names": {
+    "en": "William J. Seymour",
+    "es": "William J. Seymour",
+    "fr": "William J. Seymour",
+    "ko": "윌리엄 시모어",
+    "zh": "威廉·西摩"
+   },
+   "aliases_en": [
+    "William Joseph Seymour"
+   ],
+   "woman": false,
+   "not_clergy_monk_or_nun": false,
+   "role": "minister",
+   "church": [
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q483978",
+      "label_en": "Pentecostalism"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q1551807",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q1050725",
+      "label_en": "Holiness movement"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q5043",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "born": [
+    {
+     "property": "P569",
+     "value": {
+      "time": "+1870-05-02T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2014-05-03T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q63056",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P535": [
+        "6548685"
+       ],
+       "named as (P1810)": [
+        "William J. Seymour"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "died": [
+    {
+     "property": "P570",
+     "value": {
+      "time": "+1922-09-28T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2014-05-03T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      },
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q63056",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "P535": [
+        "6548685"
+       ],
+       "named as (P1810)": [
+        "William J. Seymour"
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2017-10-09T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_birth": [
+    {
+     "property": "P19",
+     "value": {
+      "id": "Q337417",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q8447",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_death": [
+    {
+     "property": "P20",
+     "value": {
+      "id": "Q1870450",
+      "label_en": "Los Angeles California Temple"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q36578",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2014-12-31T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quotations": [
+    {
+     "quote": "American minister (1870–1922)",
+     "field": "descriptions.en of item Q648527",
+     "words": 3
+    }
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00019.jsonl.gz",
+   "inside": "item Q648527",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0",
+   "note": "Place of death in the item is a temple built for another church (Q1870450): an obvious error of the item. Do not use P20."
+  },
+  {
+   "record_id": "Wikidata Q275899",
+   "name_en": "Egeria",
+   "names": {
+    "fr": "Égérie",
+    "en": "Egeria",
+    "es": "Egeria",
+    "el": "Αιθερία",
+    "la": "Egeria",
+    "zh": "埃格里娅"
+   },
+   "aliases_en": [
+    "Aetheria",
+    "Etheria",
+    "Ætheria"
+   ],
+   "woman": true,
+   "not_clergy_monk_or_nun": false,
+   "role": "pilgrim and writer",
+   "church": [
+    {
+     "property": "P140",
+     "value": {
+      "id": "Q9592",
+      "label_en": "Catholic Church"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "born": [
+    {
+     "property": "P569",
+     "value": {
+      "time": "+0400-01-01T00:00:00Z",
+      "precision": "century",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "P31": [
+       {
+        "id": "Q26961029",
+        "label_en": "not_on_the_drive"
+       }
+      ]
+     },
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q206855",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "died": [
+    {
+     "property": "P570",
+     "value": "somevalue",
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "place_of_birth": [
+    {
+     "property": "P19",
+     "value": {
+      "id": "Q369692",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q11920",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "Wikimedia import URL (P4656)": [
+        "https://it.wikipedia.org/w/index.php?oldid=150286182"
+       ]
+      }
+     ]
+    }
+   ],
+   "place_of_death": [],
+   "quotations": [
+    {
+     "quote": "Western Roman Christian woman, widely regarded to be the author of a detailed account of a pilgrimage to the Holy Land about 381/2–384",
+     "field": "descriptions.en of item Q275899",
+     "words": 23
+    }
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00010.jsonl.gz",
+   "inside": "item Q275899",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0",
+   "note": "Whether she was a nun is disputed among the occupation claims: she is not counted as a lay person here. The item gives the Catholic Church, imported from Wikipedia: she lived long before the later divisions, so do not show that as a church membership."
+  },
+  {
+   "record_id": "China Historical Christian Database P_200325",
+   "name_en": "Guo Zhicheng (Sister Ignese)",
+   "names": {
+    "zh-hant": "郭志城",
+    "romanized": "Guo Zhicheng",
+    "alternative_chinese_name_hanzi": "依搦斯",
+    "given_name_western": "Ignese",
+    "alternative_name_western": "Katharina"
+   },
+   "woman": true,
+   "not_clergy_monk_or_nun": false,
+   "role": "religious sister (title \"Sr.\"), regional superior",
+   "church": {
+    "field": "christian_tradition",
+    "value": "Catholic"
+   },
+   "born": {
+    "fields": "birth_day, birth_month, birth_year",
+    "value": [
+     "18.0",
+     "1.0",
+     "1891.0"
+    ],
+    "precision": "day",
+    "calendar": "not stated"
+   },
+   "died": {
+    "fields": "death_day, death_month, death_year",
+    "value": [
+     "30",
+     "10.0",
+     "1957.0"
+    ],
+    "precision": "day",
+    "calendar": "not stated"
+   },
+   "place": "Shandong, Wenshang 汶上",
+   "source_codes_in_the_record": "LEEB_SISTERS-28; LICHT-27",
+   "quotations": [
+    {
+     "quote": "she was the first Chinese SSpS; she was talented and respected",
+     "field": "notes",
+     "words": 11
+    },
+    {
+     "quote": "she returned to the St. Anthony Hospital of Yanzhou, where she worked under Communist rule, when the sisters had to take off their veil",
+     "field": "notes",
+     "words": 24
+    }
+   ],
+   "full_record": {
+    ":ID": "959",
+    ":LABEL": "Person",
+    "chcd_id": "P_200325",
+    "alternative_chinese_name_hanzi": "依搦斯",
+    "alternative_chinese_name_romanized": "Kuo",
+    "alternative_name_western": "Katharina",
+    "birth_day": "18.0",
+    "birth_month": "1.0",
+    "birth_place": "Shandong, Wenshang 汶上",
+    "birth_year": "1891.0",
+    "chinese_family_name_hanzi": "郭",
+    "chinese_family_name_romanized": "Guo",
+    "chinese_given_name_hanzi": "志城",
+    "chinese_given_name_romanized": "Zhicheng",
+    "christian_tradition": "Catholic",
+    "death_day": "30",
+    "death_month": "10.0",
+    "death_year": "1957.0",
+    "family_name_western": "[Unknown]",
+    "gender": "Female",
+    "given_name_western": "Ignese",
+    "nationality": "China",
+    "notes": "She joined the oblates in Yanzhou in 1915 and later joined the SSpS in Daijia; she was the first Chinese SSpS; she was talented and respected; after her stay in Yizhou from 1929-1935, she had been to Yanzhou and fled also to Nanjing, but she returned to the St. Anthony Hospital of Yanzhou, where she worked under Communist rule, when the sisters had to take off their veil; she was respected even then as a “lady”; she was made regional superior of all Chinese sisters (in 1957?). ",
+    "source": "LEEB_SISTERS-28; LICHT-27",
+    "title": "Sr."
+   },
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/chcdatabase__data.tar.gz",
+   "inside": "CSV_V3/chcd_v3.0.1_nodes.csv, chcd_id P_200325",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  }
+ ]
+}
