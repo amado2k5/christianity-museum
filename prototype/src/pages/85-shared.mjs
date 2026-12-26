@@ -49,7 +49,7 @@ ${row(html`Further`, html`<p><a href="/atlas/#jerusalem">Jerusalem in the atlas<
 ${row(html`Shared`, html`<h1>Shared with the sister museums</h1>
 <p class="lede">Some places, people and books are holy to more than one faith. No faith is told here on behalf of another. Each museum tells its own account and links to the others.</p>`, 'first')}
 ${row(html`In this prototype<small>1 subject</small>`, html`<ul class="ways">
-<li class="e"><span class="k">A city</span><h3><a href="/shared/jerusalem/">Jerusalem</a></h3><p>Its names in the records, and the churches that the data finds there.</p></li>
+<li class="e"><span class="k">A city</span><h2 class="h3"><a href="/shared/jerusalem/">Jerusalem</a></h2><p>Its names in the records, and the churches that the data finds there.</p></li>
 <li><span class="k">To come</span><p>${ph('other shared subjects to come', 'the museums have a list; the pages are not written')}</p></li></ul>`)}
 ${row(html`The museums`, html`<ul class="plain">
 <li><a href="https://islam.museum/">islam.museum</a></li>

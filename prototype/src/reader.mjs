@@ -21,7 +21,7 @@ export function besideTable(passage, { shown, all = ORDER, label = 'The same ver
 <table class="beside">
 <caption>${passage.passage}. Each column keeps the verse limits of its own edition. Move sideways for more columns.</caption>
 <thead><tr><th scope="col"><span class="vh">Verse</span></th>${vs.map((v) => html`<th scope="col" data-in="${group}:${v.id}" data-version="${v.id}" data-cite="${v.edition}. ${v.licence}">${v.language}<cite>${v.edition} · ${v.licence}</cite></th>`)}</tr></thead>
-<tbody>${refs.map((n, i) => html`<tr><th scope="row" id="v${n}" data-seg="${chapter}:${n}"><a href="#at=${chapter}:${n}" data-ref><span class="vh">Verse </span>${n}</a></th>${vs.map((v) => html`<td data-in="${group}:${v.id}" data-seg="${chapter}:${n}" lang="${v.lang}" dir="${v.dir}">${v.verses[i] ? v.verses[i][1] : ''}</td>`)}</tr>`)}</tbody>
+<tbody>${refs.map((n, i) => html`<tr><th scope="row" id="v${n}" data-seg="${chapter}:${n}"><a href="#at=${chapter}:${n}" data-ref><span class="vh">Verse </span> ${n}</a></th>${vs.map((v) => html`<td data-in="${group}:${v.id}" data-seg="${chapter}:${n}" lang="${v.lang}" dir="${v.dir}">${v.verses[i] ? v.verses[i][1] : ''}</td>`)}</tr>`)}</tbody>
 </table></div>
 <p class="live" data-live></p>
 </div>`;

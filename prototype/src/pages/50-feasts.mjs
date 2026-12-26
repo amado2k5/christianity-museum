@@ -15,7 +15,7 @@ export default function (ctx) {
   const landing = html`
 ${row(html`Feasts`, html`<h1>Feasts</h1><p class="lede">A feast is shown with its names, its old witnesses, and the day in the calendars of the churches.</p>`, 'first')}
 ${row(html`In this prototype<small>1 feast</small>`, html`<ul class="ways">
-<li class="e"><span class="k">A day</span><h3><a href="/feasts/epiphany/">Epiphany, Theophany</a></h3><p>${tt(F.names.el, 'el')} · ${tt(F.names.ar, 'ar')} · ${tt(F.names.ka, 'ka')} · ${tt(F.names.ru, 'ru')}</p></li>
+<li class="e"><span class="k">A day</span><h2 class="h3"><a href="/feasts/epiphany/">Epiphany, Theophany</a></h2><p>${tt(F.names.el, 'el')} · ${tt(F.names.ar, 'ar')} · ${tt(F.names.ka, 'ka')} · ${tt(F.names.ru, 'ru')}</p></li>
 <li><span class="k">To come</span><p>${ph('Easter, Pascha to come', 'no table of its dates is on file')}</p></li>
 <li><span class="k">To come</span><p>${ph('the year of each church to come', 'no Coptic, Ethiopian or Armenian church calendar is harvested as data')}</p></li>
 </ul>`)}

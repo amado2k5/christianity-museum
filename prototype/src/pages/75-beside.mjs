@@ -60,8 +60,8 @@ ${row(html`Further`, html`<p><a href="/gatherings/">The councils as a table of s
   const landing = html`
 ${row(html`Set beside`, html`<h1>Set beside</h1><p class="lede">One subject, and the churches in columns. You see where they agree, and where one stands alone.</p>`, 'first')}
 ${row(html`In this prototype`, html`<ul class="ways">
-<li class="e"><span class="k">Councils</span><h3><a href="/beside/councils-received/">Which councils does each church receive?</a></h3><p>${cols.length} churches and bodies, in the words of records.</p></li>
-<li><span class="k">A text</span><h3><a href="/texts/mark-4-26-29/">Mark 4:26–29</a></h3><p>${passage.versions.length} editions, one column for each language.</p></li>
+<li class="e"><span class="k">Councils</span><h2 class="h3"><a href="/beside/councils-received/">Which councils does each church receive?</a></h2><p>${cols.length} churches and bodies, in the words of records.</p></li>
+<li><span class="k">A text</span><h2 class="h3"><a href="/texts/mark-4-26-29/">Mark 4:26–29</a></h2><p>${passage.versions.length} editions, one column for each language.</p></li>
 <li><span class="k">To come</span><p>${ph('other subjects to come', 'baptism, the calendar and more each need a statement from at least two churches; none is harvested')}</p></li></ul>`)}`;
 
   return {

@@ -8,7 +8,7 @@ export default function (ctx) {
     away: 'The search is away just now. Nothing is lost: the list by name below holds everything in this prototype.' };
 
   const byName = () => { const r = [...ctx.records].sort((a, b) => a.title.localeCompare(b.title, 'en'));
-    return html`<ul class="results">${r.map((x) => html`<li><span class="k">${x.kind}</span><span><a href="${x.url}">${x.title}</a>${x.desc ? html` · ${x.desc}` : ''}</span></li>`)}</ul>`; };
+    return html`<ul class="results">${r.map((x) => html`<li><span class="k">${x.kind}</span> <span><a href="${x.url}">${x.title}</a> ${x.desc ? html` · ${x.desc}` : ''}</span></li>`)}</ul>`; };
 
   const search = () => html`
 ${row(html`Search`, html`<h1>Find a church, a place or a name</h1>

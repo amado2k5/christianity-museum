@@ -26,7 +26,7 @@ ${p.not_on_the_drive.map((n) => html`<li><b>${n.what}</b>: ${n.reason}</li>`)}</
   const landing = html`
 ${row(html`Texts`, html`<h1>Texts</h1><p class="lede">A text is shown in its original and in translations, side by side. The edition, the translator and the licence are always in sight.</p>`, 'first')}
 ${row(html`In this prototype<small>1 passage</small>`, html`<ul class="ways">
-<li class="e"><span class="k">Gospel</span><h3><a href="/texts/mark-4-26-29/">Mark 4:26–29</a></h3><p>${p.versions.length} editions: ${[...new Set(p.versions.map((v) => v.language.replace(/,.*$/, '')))].join(', ')}.</p></li>
+<li class="e"><span class="k">Gospel</span><h2 class="h3"><a href="/texts/mark-4-26-29/">Mark 4:26–29</a></h2><p>${p.versions.length} editions: ${[...new Set(p.versions.map((v) => v.language.replace(/,.*$/, '')))].join(', ')}.</p></li>
 <li><span class="k">To come</span><p>${ph('creeds and confessions to come', 'the harvest lists them; which church receives which is not yet stated in a harvested file')}</p></li>
 <li><span class="k">To come</span><p>${ph('hymns and prayers to come', 'scores are harvested, each with its own licence; none is set as text yet')}</p></li>
 </ul>`)}`;

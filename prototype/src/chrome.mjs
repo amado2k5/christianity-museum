@@ -14,12 +14,12 @@ export const row = (m, w, cls = '') => html`<section class="row ${cls}"><div cla
 /** A sentence with its kind. kind: teaching (a church's own teaching), finding (what scholars find),
  *  view (one side's view), record (what a record or a report states). `who` says whose it is. */
 const KIND = { teaching: 'Teaching', finding: 'Finding', view: 'View', record: 'Record' };
-export const said = (kind, who, body) => html`<div class="said" data-kind="${kind}"><div class="k"><b>${KIND[kind]}</b>${who}</div><div class="t">${body}</div></div>`;
+export const said = (kind, who, body) => html`<div class="said" data-kind="${kind}"><div class="k"><b>${KIND[kind]}</b> ${who}</div><div class="t">${body}</div></div>`;
 
 /** A picture with everything that must stand beside it. p: { file, w, h, alt, title, kept, by, licence, source, note } */
 export function figure(p, { lazy = true } = {}) {
   return html`<figure><img src="/pictures/${p.file}" width="${p.w}" height="${p.h}" alt="${p.alt}"${raw(lazy ? ' loading="lazy" decoding="async"' : '')}>
-<figcaption><b>${p.title}</b>${p.kept ? html` · With ${p.kept}` : ''} · Picture: ${p.by}, ${p.licence}${p.note ? html` · ${p.note}` : ''}</figcaption></figure>`;
+<figcaption><b>${p.title}</b> ${p.kept ? html` · With ${p.kept}` : ''} · Picture: ${p.by}, ${p.licence}${p.note ? html` · ${p.note}` : ''}</figcaption></figure>`;
 }
 
 export function page({ path, title, desc, body, crumb = [], wide = false }) {
@@ -27,9 +27,9 @@ export function page({ path, title, desc, body, crumb = [], wide = false }) {
   return html`${head({ title, site: SITE, desc, css: ['/assets/fonts/fonts.css', '/assets/site.css'], path })}<body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="head">
-<a class="name" href="/"><b>Side by Side</b><span>a museum of Christianity</span></a>
+<a class="name" href="/"><b>Side by Side</b> <span>a museum of Christianity</span></a>
 <nav aria-label="Parts of the museum"><ul>${NAV.map(([u, w]) => html`<li><a href="${u}"${raw(cur && cur[0] === u ? ' aria-current="true"' : '')}>${w}</a></li>`)}<li class="s"><a href="/search/">Search</a></li></ul></nav>
-<form class="find" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label class="vh" for="q">Find a church, a place or a name</label><input id="q" name="q" type="search" placeholder="Find a church, a place or a name" autocomplete="off"><button type="submit">Find</button></form>
+<form class="find" role="search" action="/search/" data-ui="search" data-index="/search-index.json"><label class="vh" for="q">Find a church, a place or a name</label> <input id="q" name="q" type="search" placeholder="Find a church, a place or a name" autocomplete="off"><button type="submit">Find</button></form>
 <button class="theme" type="button" data-ui="theme" hidden>Theme</button>
 </header>
 <main id="main"${raw(wide ? ' class="wide"' : '')}>

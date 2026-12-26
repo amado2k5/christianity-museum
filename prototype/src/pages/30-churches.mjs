@@ -83,8 +83,8 @@ ${src({ title: 'Article on African churches, Religions', licence: 'CC BY 4.0', c
 ${row(html`People`, html`
 <p>One research project, Beta maṣāḥǝft, holds ${n(beta.count)} records of persons whose faith is given as this church. ${women} of them are women.</p>
 <ul class="ways">
-<li class="e"><span class="k">A life</span><h3><a href="/lives/eleni/">${eleni.name_en}</a></h3><p>${tt(eleni.names.gez, 'gez')}</p><p>A king’s daughter who held office as governor.</p></li>
-<li><span class="k">Also in the list</span><h3><a href="/lives/#${slug(walatta.name_en)}">${walatta.name_en}</a></h3><p>${tt(walatta.names.gez, 'gez')}</p><p>Venerated as a saint, as her record says.</p></li>
+<li class="e"><span class="k">A life</span><h2 class="h3"><a href="/lives/eleni/">${eleni.name_en}</a></h2><p>${tt(eleni.names.gez, 'gez')}</p><p>A king’s daughter who held office as governor.</p></li>
+<li><span class="k">Also in the list</span><h2 class="h3"><a href="/lives/#${slug(walatta.name_en)}">${walatta.name_en}</a></h2><p>${tt(walatta.names.gez, 'gez')}</p><p>Venerated as a saint, as her record says.</p></li>
 </ul>${src({ title: beta.dataset, licence: beta.licence, checked: false })}`)}
 ${row(html`Places`, html`<p><a href="/atlas/lalibela/">Lalibela</a> ${tt('ላሊበላ፡', 'gez')}. The data names two churches there: ${found.examples.map((x) => x.name_en).join(' and ')}.</p>
 <p>Our copy of Wikidata holds ${E.related_items.places_with_coordinates} places with a point on the map that are tied to this church. The five with names in the most languages:</p>

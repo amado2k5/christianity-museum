@@ -56,7 +56,7 @@ ${row(html`To come`, html`<ul class="plain">
 ${row(html`Hard histories`, html`<h1>Hard histories</h1>
 <p class="lede">What Christians and churches did, and what was done to them. Where a court or a commission has established what happened, it stands here as fact. Where people differ about causes and meaning, each side is named.</p>`, 'first')}
 ${row(html`In this prototype<small>1 page</small>`, html`<ul class="ways">
-<li class="e"><span class="k">Canada, United States</span><h3><a href="/histories/residential-schools/">The residential schools of Canada</a></h3><p>About children taken from their families, and children who died. It opens with a note. It names no child and has no picture.</p></li>
+<li class="e"><span class="k">Canada, United States</span><h2 class="h3"><a href="/histories/residential-schools/">The residential schools of Canada</a></h2><p>About children taken from their families, and children who died. It opens with a note. It names no child and has no picture.</p></li>
 <li><span class="k">To come</span><p>${ph('other hard histories to come', 'each needs its own sources from every side; none is ready')}</p></li></ul>`)}`;
 
   return {

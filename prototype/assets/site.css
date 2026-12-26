@@ -41,7 +41,7 @@ a:hover { text-decoration-thickness: 0.14em; }
 h1, h2, h3 { font-weight: 500; line-height: 1.15; margin: 0; text-wrap: balance; }
 h1 { font-size: var(--s4); letter-spacing: -0.01em; }
 h2 { font-size: var(--s2); }
-h3 { font-size: var(--s1); }
+h3, h2.h3 { font-size: var(--s1); margin-block: 0; }
 p, ul, ol, dl { margin: 0 0 0.75rem; }
 p { max-width: var(--measure); }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -189,8 +189,8 @@ blockquote { margin: 0 0 0.5rem; font-size: var(--s1); line-height: 1.45; max-wi
 .ways > li { border-inline-end: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 0.8rem 0.9rem 1rem; }
 .ways > li:first-child, .ways > li.e { padding-inline-start: 0; }
 .ways .k { font-size: var(--s-1); color: var(--accent); display: block; margin-bottom: 0.3rem; }
-.ways h3 { font-size: var(--s1); margin-bottom: 0.3rem; }
-.ways h3 a { color: var(--ink); }
+.ways :is(h3, h2.h3) { font-size: var(--s1); margin-bottom: 0.3rem; }
+.ways :is(h3, h2.h3) a { color: var(--ink); }
 .ways p { font-size: var(--base); margin-bottom: 0.4rem; }
 .ways figure { margin: 0 0 0.6rem; }
 dl.facts { display: grid; grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); column-gap: var(--gap); max-width: 80ch; }
@@ -233,7 +233,7 @@ details.care summary { font-weight: 500; cursor: pointer; min-height: 2.5rem; di
 @media (max-width: 46rem) { .results li { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---- the foot: what this museum is, said plainly ---- */
-.foot { border-top: 2px solid var(--ink); margin-top: 2rem; padding: 1rem var(--edge) 2rem; font-size: var(--s-1); color: var(--ink2); display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.5rem 2rem; }
+.foot { border-top: 2px solid var(--ink); margin-top: 2rem; padding: 1rem var(--edge) 2rem; font-size: var(--s-1); color: var(--ink2); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 0.5rem 2rem; }
 .foot p { margin: 0 0 0.4rem; }
 .foot a { color: var(--ink); }
 
@@ -284,3 +284,8 @@ p.ui { font-size: var(--s-1); margin-bottom: 0.25rem; }
   .atlas .tools { position: static; padding: 0.5rem 0; background: var(--ground); }
 }
 .wraps td { position: relative; }
+
+/* the browser draws the ring on a button inside its player; the player itself shows it too */
+audio:focus, audio:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+h1, h2, h3 { overflow-wrap: break-word; }
