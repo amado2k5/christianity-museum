@@ -20,7 +20,7 @@ export function home(ctx: Ctx): { title: string; main: Raw } {
   const way = (k: string, r: R | undefined): Raw | '' => {
     if (!r) return '';
     const x = recordView(store, r);
-    return h`<li><span class="k">${k}</span>${x.pictures.lead ? figure(store, x.pictures.lead, { of: r, sizes: '20rem' }) : ''}<h2 class="h3"><a href="${r.url}">${r.label}</a></h2>${forms(x)}<p>${x.desc || x.kept || x.kind}</p></li>`;
+    return h`<li><span class="k">${k}</span>${x.pictures.lead ? figure(store, x.pictures.lead, { of: r, sizes: '20rem' }) : ''}<h2 class="h3"><a href="${r.url}">${r.label}</a></h2>${forms({ forms: x.forms.map((n) => ({ ...n, note: undefined })) })}<p>${x.desc || x.kept || x.kind}</p></li>`;
   };
   const named = (r: R) => Boolean(r.names?.length);
   const main = h`${v ? h`${row(v.title, h`<h1>The same words, in ${COUNT[langs] ?? num(langs)} languages in which Christians read them</h1><p class="lede">This museum sets the churches beside each other. Each keeps its own words. You see where they agree, and where one stands alone.</p>`, { cls: 'first', small: v.kind })}
