@@ -10,7 +10,7 @@
  "source": "source/world-english-bible",
  "url": "https://ebible.org/details.php?id=eng-web",
  "from": {
-  "file": "mark-4-26-29.json",
+  "file": "texts/mark-4-26-29.json",
   "version": 4
  },
  "hash": "fe981de8ddc4f372f31c824fc688cea3d662674da91507dd0d2f640c05f12384",

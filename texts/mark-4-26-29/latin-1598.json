@@ -10,7 +10,7 @@
  "source": "source/clementine-vulgate",
  "url": "https://ebible.org/details.php?id=latVUC",
  "from": {
-  "file": "mark-4-26-29.json",
+  "file": "texts/mark-4-26-29.json",
   "version": 1
  },
  "hash": "18dbca9cf5e6e166ab55d8004a65fbca4884818cf68d15fd9f6aa57c90dd83f3",

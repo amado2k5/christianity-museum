@@ -10,7 +10,7 @@
  "source": "source/van-dyck",
  "url": "https://ebible.org/details.php?id=arb-vd",
  "from": {
-  "file": "mark-4-26-29.json",
+  "file": "texts/mark-4-26-29.json",
   "version": 3
  },
  "hash": "e704474ed552593399c194698dd2ff137f8ac2457b9bd205099b24c0abe5b4df",

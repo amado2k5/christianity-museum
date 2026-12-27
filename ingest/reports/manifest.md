@@ -30,3 +30,38 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - public domain without a reason: 130, such as `datasets/ebible/usfm/arb-vd_usfm.zip`, `datasets/ebible/usfm/arp_usfm.zip`, `datasets/ebible/usfm/awk_usfm.zip`, `datasets/ebible/usfm/bea_usfm.zip`, `datasets/ebible/usfm/bla_usfm.zip`, `datasets/ebible/usfm/breBRG_usfm.zip`, `datasets/ebible/usfm/cekak_usfm.zip`, `datasets/ebible/usfm/ces1613_usfm.zip`, `datasets/ebible/usfm/cha_usfm.zip`, `datasets/ebible/usfm/cmn-cu89s_usfm.zip`
 - a class that the engine does not know: 47, such as `datasets/census/england-wales-2021-religion-fig1.xlsx`, `datasets/census/england-wales-2021-religion-fig2.xlsx`, `datasets/census/england-wales-2021-ts030.zip`, `datasets/census/england-wales-2021-ts031.zip`, `datasets/census/scotland-2022-religion-charts.xlsx`, `datasets/docsouth/church-southern-black-community.zip`, `datasets/docsouth/first-person-narratives-american-south.zip`, `datasets/docsouth/na-slave-narratives.zip`, `datasets/ebible/translations.csv`, `datasets/git/MutopiaProject__MutopiaProject.README.md`
 - the class and the statement disagree: 27, such as `datasets/git/openbibleinfo__Bible-Geocoding-Data.files.tsv`, `datasets/git/openbibleinfo__Bible-Geocoding-Data.license.txt`, `datasets/git/openbibleinfo__Bible-Geocoding-Data.readme.md`, `datasets/git/seven1m__open-bibles.README.md`, `datasets/git/seven1m__open-bibles.files.tsv`, `datasets/zenodo/typikon-temples/typikon-temples-2026-12-14.zip`, `texts/bedrosian-armenian-historians/al.zip`, `texts/bedrosian-armenian-historians/chet.zip`, `texts/bedrosian-armenian-historians/css.zip`, `texts/bedrosian-armenian-historians/euseb.zip`
+
+## The manifests (own-manifest.jsonl)
+
+- 1 files, 1 lines, 1 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- 0 paths wait: their file is not finished
+- 1 paths are left to import
+- 0 lines cannot be read
+
+## Not copied, by the class of the ground work (own-manifest.jsonl)
+
+- mixed: 1, such as `texts/mark-4-26-29.json`
+
+## For a person to decide (own-manifest.jsonl)
+
+- a class that the engine does not know: 1, such as `texts/mark-4-26-29.json`
+
+## The manifests (shared)
+
+- 4 files, 24 lines, 22 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- 0 paths wait: their file is not finished
+- 22 paths are left to import
+- 0 lines cannot be read
+
+## Not copied, by the class of the ground work (shared)
+
+- pd: 10, such as `datasets/git/openscriptures__morphhb.LICENSE.md`, `datasets/git/openscriptures__morphhb.README.md`, `datasets/git/openscriptures__morphhb.files.tsv`, `datasets/git/openscriptures__morphhb.tar.gz`, `datasets/places/natural-earth/ne_110m_admin_0_countries.geojson`, `datasets/places/natural-earth/ne_110m_land.geojson`, `datasets/places/natural-earth/ne_50m_admin_0_countries.geojson`, `datasets/places/natural-earth/ne_50m_lakes.geojson`, `datasets/places/natural-earth/ne_50m_land.geojson`, `datasets/places/natural-earth/ne_50m_rivers_lake_centerlines.geojson`
+- mixed: 2, such as `datasets/museums/artic-api-data.tar.bz2`, `datasets/texts/coptic-scriptorium-corpora.tar.gz`
+
+## For a person to decide (shared)
+
+- public domain without a reason: 6, such as `datasets/places/natural-earth/ne_110m_admin_0_countries.geojson`, `datasets/places/natural-earth/ne_110m_land.geojson`, `datasets/places/natural-earth/ne_50m_admin_0_countries.geojson`, `datasets/places/natural-earth/ne_50m_lakes.geojson`, `datasets/places/natural-earth/ne_50m_land.geojson`, `datasets/places/natural-earth/ne_50m_rivers_lake_centerlines.geojson`
+- the class and the statement disagree: 4, such as `datasets/git/openscriptures__morphhb.LICENSE.md`, `datasets/git/openscriptures__morphhb.README.md`, `datasets/git/openscriptures__morphhb.files.tsv`, `datasets/git/openscriptures__morphhb.tar.gz`
+- a class that the engine does not know: 2, such as `datasets/museums/artic-api-data.tar.bz2`, `datasets/texts/coptic-scriptorium-corpora.tar.gz`
