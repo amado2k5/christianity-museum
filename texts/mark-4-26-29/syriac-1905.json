@@ -10,7 +10,7 @@
  "source": "source/peshitta-1905",
  "url": "https://github.com/srophe/syriac-corpus",
  "from": {
-  "file": "mark-4-26-29.json",
+  "file": "texts/mark-4-26-29.json",
   "version": 2
  },
  "hash": "da8895a14302bf993886ddede36c3e7792643e0219a3507c197185be6ac26653",

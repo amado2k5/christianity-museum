@@ -2,37 +2,42 @@
  "passages": [
   {
    "passage": "passage/mark-4-26-29",
-   "file": "mark-4-26-29.json",
+   "file": "texts/mark-4-26-29.json",
    "versions": [
     {
      "id": "greek-sbl",
      "version": 0,
      "lic": "cc-by",
-     "source": "source/sblgnt"
+     "source": "source/sblgnt",
+     "note": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License"
     },
     {
      "id": "latin-1598",
      "version": 1,
      "lic": "pd",
-     "source": "source/clementine-vulgate"
+     "source": "source/clementine-vulgate",
+     "note": "la: Public domain (statement of eBible.org)"
     },
     {
      "id": "syriac-1905",
      "version": 2,
      "lic": "cc-by",
-     "source": "source/peshitta-1905"
+     "source": "source/peshitta-1905",
+     "note": "released under a Creative Commons Attribution 4.0 International Public License (CC BY 4.0)"
     },
     {
      "id": "arabic-van-dyck",
      "version": 3,
      "lic": "pd",
-     "source": "source/van-dyck"
+     "source": "source/van-dyck",
+     "note": "ar: Public domain (statement of eBible.org)"
     },
     {
      "id": "english-web",
      "version": 4,
      "lic": "pd",
-     "source": "source/world-english-bible"
+     "source": "source/world-english-bible",
+     "note": "en: Public domain (statement of eBible.org)"
     }
    ],
    "aligned": [
