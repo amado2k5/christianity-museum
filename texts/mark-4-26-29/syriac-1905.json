@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "syriac-1905",
+ "lang": "syc",
+ "dir": "rtl",
+ "edition": "Peshitta, British and Foreign Bible Society, 1905 (via Digital Syriac Corpus)",
+ "translator": "G. H. Gwilliam, J. Pinkerton, John Gwynn (editors); transcription George A. Kiraz; TEI James E. Walters",
+ "lic": "cc-by",
+ "terms": "File header: \"The Syriac base text is in the public domain. The TEI XML edition is copyrighted by James E. Walters and is released under a Creative Commons Attribution 4.0 International Public License (CC BY 4.0).\"",
+ "source": "source/peshitta-1905",
+ "url": "https://github.com/srophe/syriac-corpus",
+ "from": {
+  "file": "mark-4-26-29.json",
+  "version": 2
+ },
+ "hash": "da8895a14302bf993886ddede36c3e7792643e0219a3507c197185be6ac26653",
+ "lines": [
+  [
+   "4:26",
+   "ܘܶܐܡܰܪ ܗ̱ܘܳܐ ܂ ܗܳܟ݂ܰܢܳܐ ܗ̱ܝ ܡܰܠܟ݁ܽܘܬ݂ܳܐ ܕ݁ܰܐܠܳܗܳܐ ܆ ܐܰܝܟ݂ ܐ̱ܢܳܫ ܕ݁ܢܰܪܡܶܐ ܙܰܪܥܳܐ ܒ݁ܰܐܪܥܳܐ ܇"
+  ],
+  [
+   "4:27",
+   "ܘܢܶܕ݂ܡܰܟ݂ ܘܰܢܩܽܘܡ ܒ݁ܠܺܠܝܳܐ ܘܒ݂ܺܐܝܡܳܡܳܐ ܇ ܘܙܰܪܥܳܐ ܢܶܪܒ݁ܶܐ ܘܢܺܐܪܰܟ݂ ܂ ܟ݁ܰܕ݂ ܗܽܘ ܠܳܐ ܝܳܕ݂ܰܥ ."
+  ],
+  [
+   "4:28",
+   "ܐܰܪܥܳܐ ܓ݁ܶܝܪ ܡܰܝܬ݁ܝܳܐ ܠܶܗ ܠܦ݂ܺܐܪܳܐ . ܘܠܽܘܩܕ݂ܰܡ ܗܳܘܶܐ ܥܶܣܒ݁ܳܐ . ܘܒ݂ܳܬ݂ܪܶܗ ܫܶܒ݁ܠܳܐ . ܐ̱ܚܪܳܝܰܬ݂ ܕ݁ܶܝܢ ܚܶܛܬ݂ܳܐ ܡܫܰܡܠܰܝܬ݁ܳܐ ܂ ܒ݁ܫܶܒ݁ܠܳܐ ."
+  ],
+  [
+   "4:29",
+   "ܡܳܐ ܕ݁ܰܫܡܶܢ ܕ݁ܶܝܢ ܦ݁ܺܐܪܳܐ ܆ ܡܶܚܕ݂ܳܐ ܐܳܬ݂ܝܳܐ ܡܰܓ݁ܠܳܐ ܂ ܕ݁ܡܰܛܺܝ ܚܨܳܕ݂ܳܐ ܀"
+  ]
+ ]
+}

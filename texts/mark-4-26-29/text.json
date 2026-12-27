@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "passage": "passage/mark-4-26-29",
+ "title": "Mark 4:26–29",
+ "system": "chapter and verse",
+ "versions": [
+  "greek-sbl",
+  "latin-1598",
+  "syriac-1905",
+  "arabic-van-dyck",
+  "english-web"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "greek-sbl",
+    "latin-1598",
+    "syriac-1905",
+    "arabic-van-dyck",
+    "english-web"
+   ],
+   "why": "Each of the five editions prints the numbers 26 to 29 of chapter 4 beside these words. They are matched by verse, never word by word.",
+   "source": "source/world-english-bible"
+  }
+ ],
+ "notes": [
+  "Copied by a program. No reader of these languages has checked a text.",
+  "The Greek is shown without the signs that point to the notes of its edition."
+ ]
+}

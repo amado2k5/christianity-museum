@@ -1,0 +1,178 @@
+{
+ "v": 1,
+ "about": "The first small piece of the museum, copied by a program from files of the harvest.",
+ "by": "The session religions-build, an AI. No person has checked it.",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "tradition/christianity",
+   "kind": "family",
+   "label": "Christianity",
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q5043",
+     "url": "https://www.wikidata.org/wiki/Q5043"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ethiopian-orthodox-tewahedo-church",
+   "kind": "church",
+   "label": "Ethiopian Orthodox Tewahedo Church",
+   "names": [
+    {
+     "t": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን",
+     "lang": "am"
+    }
+   ],
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q179829",
+     "url": "https://www.wikidata.org/wiki/Q179829"
+    }
+   ]
+  },
+  {
+   "id": "work/gospel-of-mark",
+   "kind": "text",
+   "label": "The Gospel according to Mark",
+   "src": [
+    {
+     "id": "source/world-english-bible",
+     "loc": "the book Mark"
+    }
+   ],
+   "tie": "The World English Bible prints it in the New Testament."
+  },
+  {
+   "id": "passage/mark-4-26-29",
+   "kind": "section",
+   "label": "Mark 4:26–29",
+   "rel": [
+    [
+     "passage_of",
+     "work/gospel-of-mark"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/world-english-bible",
+     "loc": "Mark 4:26–29"
+    }
+   ]
+  },
+  {
+   "id": "feast/easter",
+   "kind": "feast",
+   "label": "Easter",
+   "src": [
+    {
+     "id": "source/church-years-table",
+     "loc": "the columns easter_gregorian and easter_julian"
+    }
+   ]
+  },
+  {
+   "id": "place/lalibela",
+   "kind": "town",
+   "label": "Lalibela",
+   "geo": [
+    12.035561,
+    39.046203
+   ],
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "403627900",
+     "url": "https://pleiades.stoa.org/places/403627900"
+    }
+   ]
+  },
+  {
+   "id": "place/edessa",
+   "kind": "ancient-city",
+   "label": "Edessa",
+   "geo": [
+    37.148633,
+    38.786696
+   ],
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "658457",
+     "url": "https://pleiades.stoa.org/places/658457"
+    }
+   ]
+  },
+  {
+   "id": "place/antioch",
+   "kind": "ancient-city",
+   "label": "Antioch",
+   "geo": [
+    36.215887,
+    36.176842
+   ],
+   "src": [
+    {
+     "id": "source/pleiades",
+     "loc": "658381",
+     "url": "https://pleiades.stoa.org/places/658381"
+    }
+   ]
+  },
+  {
+   "id": "object/processional-cross-walters-54-2894",
+   "kind": "ritual-object",
+   "label": "Processional cross",
+   "start": {
+    "y": 1450,
+    "p": "century"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "54.2894"
+    },
+    {
+     "k": "material",
+     "v": "copper alloy"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 10 1/4 × 6 1/4 × 13/16 in. (26 × 15.9 × 2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Christian Highland Ethiopian"
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "54.2894",
+     "url": "https://purl.thewalters.org/art/54.2894"
+    }
+   ],
+   "tie": "The Walters Art Museum gives its culture as Christian Highland Ethiopian."
+  },
+  {
+   "id": "holder/walters-art-museum",
+   "kind": "museum",
+   "label": "The Walters Art Museum",
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "the name of the museum in its open data"
+    }
+   ]
+  }
+ ]
+}

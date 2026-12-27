@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "id": "easter-gregorian",
+ "calendar": "gregorian",
+ "title": "Easter by the Gregorian rule",
+ "rule": "Computed by the Gregorian rule for Easter.",
+ "source": "source/church-years-table",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "ICU (Node Intl)",
+  "convertdate",
+  "python-dateutil"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day.",
+  "It was not compared with a printed church calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/easter",
+   "on": "2027-03-28"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2028-04-16"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2029-04-01"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2030-04-21"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2031-04-13"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2032-03-28"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2033-04-17"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2034-04-09"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2035-03-25"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2036-04-13"
+  }
+ ]
+}

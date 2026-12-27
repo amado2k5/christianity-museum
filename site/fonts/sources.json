@@ -1,0 +1,127 @@
+{
+ "about": "The typefaces of the museum, from Google Fonts, each under the SIL Open Font License.",
+ "faces": [
+  {
+   "family": "Vollkorn",
+   "file": "Vollkorn[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-vollkorn.txt"
+  },
+  {
+   "family": "Vollkorn",
+   "file": "Vollkorn-Italic[wght].ttf",
+   "weight": "400 700",
+   "style": "italic",
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-vollkorn.txt"
+  },
+  {
+   "family": "Fira Sans",
+   "file": "FiraSans-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ],
+   "licence": "OFL-firasans.txt"
+  },
+  {
+   "family": "Fira Sans",
+   "file": "FiraSans-Bold.ttf",
+   "weight": "700",
+   "style": "normal",
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ],
+   "licence": "OFL-firasans.txt"
+  },
+  {
+   "family": "GFS Didot",
+   "file": "GFSDidot-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "OFL-gfsdidot.txt"
+  },
+  {
+   "family": "Noto Sans Syriac",
+   "file": "NotoSansSyriac[wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "subsets": [
+    "syrc"
+   ],
+   "axes": {
+    "wght": [
+     400,
+     700
+    ]
+   },
+   "regular": {
+    "wght": 400
+   },
+   "licence": "OFL-notosanssyriac.txt"
+  },
+  {
+   "family": "Mirza",
+   "file": "Mirza-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "OFL-mirza.txt"
+  },
+  {
+   "family": "Noto Serif Ethiopic",
+   "file": "NotoSerifEthiopic[wdth,wght].ttf",
+   "weight": "400 700",
+   "style": "normal",
+   "subsets": [
+    "ethi"
+   ],
+   "axes": {
+    "wght": [
+     400,
+     700
+    ],
+    "wdth": 100
+   },
+   "regular": {
+    "wght": 400,
+    "wdth": 100
+   },
+   "licence": "OFL-notoserifethiopic.txt"
+  }
+ ]
+}
