@@ -449,82 +449,212 @@
   {
    "id": "axis/regions/west-asia",
    "under": "Regions",
-   "name": "West Asia"
+   "name": "West Asia",
+   "has": [
+    "place/antioch",
+    "place/edessa",
+    "place/jerusalem",
+    "place/bethlehem",
+    "place/nazareth",
+    "place/dura-europos",
+    "place/nisibis",
+    "place/ctesiphon",
+    "place/dayr-al-zafaran",
+    "place/alqosh",
+    "place/urmia"
+   ]
   },
   {
    "id": "axis/regions/egypt-nubia-the-horn",
    "under": "Regions",
-   "name": "Egypt, Nubia, the Horn"
+   "name": "Egypt, Nubia, the Horn",
+   "has": [
+    "place/lalibela",
+    "place/alexandria",
+    "place/saint-catherines-monastery-sinai",
+    "place/wadi-al-natrun",
+    "place/aksum",
+    "place/faras",
+    "place/old-dongola",
+    "place/asmara"
+   ]
   },
   {
    "id": "axis/regions/north-africa",
    "under": "Regions",
-   "name": "North Africa"
+   "name": "North Africa",
+   "has": [
+    "place/carthage",
+    "place/hippo-regius",
+    "place/timgad"
+   ]
   },
   {
    "id": "axis/regions/the-caucasus",
    "under": "Regions",
-   "name": "the Caucasus"
+   "name": "the Caucasus",
+   "has": [
+    "place/etchmiadzin",
+    "place/ani",
+    "place/dvin"
+   ]
   },
   {
    "id": "axis/regions/byzantium-and-the-balkans",
    "under": "Regions",
-   "name": "Byzantium and the Balkans"
+   "name": "Byzantium and the Balkans",
+   "has": [
+    "place/constantinople",
+    "place/nicaea",
+    "place/ephesus",
+    "place/chalcedon",
+    "place/thessalonica",
+    "place/mount-athos",
+    "place/ohrid"
+   ]
   },
   {
    "id": "axis/regions/the-slavic-world",
    "under": "Regions",
-   "name": "the Slavic world"
+   "name": "the Slavic world",
+   "has": [
+    "place/kyiv",
+    "place/moscow",
+    "place/novgorod",
+    "place/prague",
+    "place/kunvald",
+    "place/bila-krynytsia",
+    "place/lviv"
+   ]
   },
   {
    "id": "axis/regions/western-and-northern-europe",
    "under": "Regions",
-   "name": "Western and Northern Europe"
+   "name": "Western and Northern Europe",
+   "has": [
+    "place/rome",
+    "place/monte-cassino",
+    "place/canterbury",
+    "place/iona",
+    "place/santiago-de-compostela",
+    "place/toledo",
+    "place/wittenberg",
+    "place/geneva",
+    "place/trent",
+    "place/torre-pellice",
+    "place/herrnhut"
+   ]
   },
   {
    "id": "axis/regions/central-asia-and-china",
    "under": "Regions",
-   "name": "Central Asia and China"
+   "name": "Central Asia and China",
+   "has": [
+    "place/merv",
+    "place/kara-djigach",
+    "place/xian",
+    "place/beijing",
+    "place/dunhuang"
+   ]
   },
   {
    "id": "axis/regions/india-and-sri-lanka",
    "under": "Regions",
-   "name": "India and Sri Lanka"
+   "name": "India and Sri Lanka",
+   "has": [
+    "place/mylapore",
+    "place/kottayam",
+    "place/udayamperoor",
+    "place/goa",
+    "place/serampore",
+    "place/tharangambadi",
+    "place/cuttack"
+   ]
   },
   {
    "id": "axis/regions/japan-and-korea",
    "under": "Regions",
-   "name": "Japan and Korea"
+   "name": "Japan and Korea",
+   "has": [
+    "place/kagoshima",
+    "place/nagasaki",
+    "place/seoul",
+    "place/pyongyang"
+   ]
   },
   {
    "id": "axis/regions/southeast-asia",
    "under": "Regions",
-   "name": "Southeast Asia"
+   "name": "Southeast Asia",
+   "has": [
+    "place/cebu",
+    "place/manila",
+    "place/tarutung",
+    "place/malacca"
+   ]
   },
   {
    "id": "axis/regions/latin-america-and-the-caribbean",
    "under": "Regions",
-   "name": "Latin America and the Caribbean"
+   "name": "Latin America and the Caribbean",
+   "has": [
+    "place/guadalupe-tepeyac",
+    "place/santo-domingo",
+    "place/valparaiso",
+    "place/watt-town"
+   ]
   },
   {
    "id": "axis/regions/north-america-with-indigenous-and-black-churches",
    "under": "Regions",
-   "name": "North America with Indigenous and Black churches"
+   "name": "North America with Indigenous and Black churches",
+   "has": [
+    "place/philadelphia",
+    "place/savannah",
+    "place/los-angeles",
+    "place/salt-lake-city",
+    "place/sitka",
+    "place/bethlehem-pennsylvania"
+   ]
   },
   {
    "id": "axis/regions/sub-saharan-africa",
    "under": "Regions",
-   "name": "sub-Saharan Africa"
+   "name": "sub-Saharan Africa",
+   "has": [
+    "place/nkamba",
+    "place/abeokuta",
+    "place/ilesa",
+    "place/namirembe",
+    "place/akropong",
+    "place/lovedale",
+    "place/bethelsdorp",
+    "place/moria-limpopo",
+    "place/ekuphakameni"
+   ]
   },
   {
    "id": "axis/regions/oceania",
    "under": "Regions",
-   "name": "Oceania"
+   "name": "Oceania",
+   "has": [
+    "place/norfolk-island",
+    "place/nukualofa",
+    "place/tahiti",
+    "place/new-norcia",
+    "place/malua",
+    "place/kwato"
+   ]
   },
   {
    "id": "axis/regions/diasporas",
    "under": "Regions",
-   "name": "diasporas"
+   "name": "diasporas",
+   "has": [
+    "place/san-lazzaro-degli-armeni",
+    "place/berlin",
+    "place/athens"
+   ]
   },
   {
    "id": "axis/texts/the-bible-and-its-canons-hebrew-greek",
