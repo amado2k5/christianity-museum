@@ -1,0 +1,57 @@
+{
+ "passages": [
+  {
+   "passage": "passage/mark-4-26-29",
+   "file": "mark-4-26-29.json",
+   "versions": [
+    {
+     "id": "greek-sbl",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/sblgnt"
+    },
+    {
+     "id": "latin-1598",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/clementine-vulgate"
+    },
+    {
+     "id": "syriac-1905",
+     "version": 2,
+     "lic": "cc-by",
+     "source": "source/peshitta-1905"
+    },
+    {
+     "id": "arabic-van-dyck",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/van-dyck"
+    },
+    {
+     "id": "english-web",
+     "version": 4,
+     "lic": "pd",
+     "source": "source/world-english-bible"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "greek-sbl",
+      "latin-1598",
+      "syriac-1905",
+      "arabic-van-dyck",
+      "english-web"
+     ],
+     "why": "Each of the five editions prints the numbers 26 to 29 of chapter 4 beside these words. They are matched by verse, never word by word.",
+     "source": "source/world-english-bible"
+    }
+   ],
+   "notes": [
+    "Copied by a program. No reader of these languages has checked a text.",
+    "The Greek is shown without the signs that point to the notes of its edition."
+   ]
+  }
+ ]
+}

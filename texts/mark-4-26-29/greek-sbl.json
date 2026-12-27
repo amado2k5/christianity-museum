@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "greek-sbl",
+ "lang": "grc",
+ "dir": "ltr",
+ "edition": "SBL Greek New Testament, ed. Michael W. Holmes, 2010",
+ "translator": null,
+ "lic": "cc-by",
+ "terms": "README.md in the pack: \"The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License\"; \"Copyright 2010 by the Society of Biblical Literature and Logos Bible Software.\"",
+ "source": "source/sblgnt",
+ "url": "https://github.com/Faithlife/SBLGNT",
+ "from": {
+  "file": "mark-4-26-29.json",
+  "version": 0
+ },
+ "hash": "1ae6c1c8e4cb916712b147f79791a41ea82b3036b3bf24a2746b9e7a1bbe5643",
+ "lines": [
+  [
+   "4:26",
+   "Καὶ ἔλεγεν· Οὕτως ἐστὶν ἡ βασιλεία τοῦ θεοῦ ὡς ἄνθρωπος βάλῃ τὸν σπόρον ἐπὶ τῆς γῆς"
+  ],
+  [
+   "4:27",
+   "καὶ καθεύδῃ καὶ ἐγείρηται νύκτα καὶ ἡμέραν, καὶ ὁ σπόρος βλαστᾷ καὶ μηκύνηται ὡς οὐκ οἶδεν αὐτός."
+  ],
+  [
+   "4:28",
+   "αὐτομάτη ἡ γῆ καρποφορεῖ, πρῶτον χόρτον, εἶτα στάχυν, εἶτα πλήρης σῖτον ἐν τῷ στάχυϊ."
+  ],
+  [
+   "4:29",
+   "ὅταν δὲ παραδοῖ ὁ καρπός, εὐθὺς ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός."
+  ]
+ ]
+}

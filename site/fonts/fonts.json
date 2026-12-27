@@ -1,0 +1,209 @@
+[
+ {
+  "family": "Vollkorn",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/vollkorn-var-latin-58c84eb942.woff2",
+  "bytes": 34124,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013, U+2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "a285a28a83409282",
+  "licence": "text/OFL-vollkorn.txt",
+  "copyright": "Copyright 2017 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+ },
+ {
+  "family": "Vollkorn",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin",
+  "file": "text/vollkorn-var-italic-latin-ac31bcb020.woff2",
+  "bytes": 26940,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013, U+2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "dd936d62aed41307",
+  "licence": "text/OFL-vollkorn.txt",
+  "copyright": "Copyright 2017 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+ },
+ {
+  "family": "Fira Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/fira-sans-regular-latin-529fef6d47.woff2",
+  "bytes": 16808,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013, U+2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "b4bed695c54a6bce",
+  "licence": "text/OFL-firasans.txt",
+  "copyright": "Copyright (c) 2012-2015, The Mozilla Foundation and Telefonica S.A."
+ },
+ {
+  "family": "Fira Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/fira-sans-bold-latin-b5e0da745d.woff2",
+  "bytes": 17856,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+2013, U+2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "63a5f704c51a88af",
+  "licence": "text/OFL-firasans.txt",
+  "copyright": "Copyright (c) 2012-2015, The Mozilla Foundation and Telefonica S.A."
+ },
+ {
+  "family": "Side by Side Greek",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/side-by-side-greek-regular-latin-e7ec5e38b9.woff2",
+  "bytes": 2696,
+  "range": "U+0020, U+002C, U+002E, U+00B7",
+  "scripts": [
+   "grek"
+  ],
+  "source": "b9a3a325b12797b1",
+  "cutFrom": "GFS Didot",
+  "licence": "text/OFL-gfsdidot.txt",
+  "copyright": "Copyright (c) <17/12/07>, <GREEK FONT SOCIETY> (<http://www.greekfontsociety.org|gfs@greekfontsociety.org>), with Reserved Font Name <GFS Didot>."
+ },
+ {
+  "family": "Side by Side Greek",
+  "weight": "400",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/side-by-side-greek-regular-grek-5896e9b22c.woff2",
+  "bytes": 7616,
+  "range": "U+039A, U+039F, U+03AC-03AF, U+03B1-03B5, U+03B7-03BD, U+03BF-03C7, U+03C9-03CA, U+03CC-03CD, U+1F00, U+1F04, U+1F10, U+1F14, U+1F21, U+1F36, U+1F41, U+1F45, U+1F50, U+1F55, U+1F61, U+1F72, U+1F76, U+1F78, U+1F7A, U+1FB7, U+1FC3, U+1FC6, U+1FD6, U+1FE6, U+1FF6-1FF7",
+  "script": "grek",
+  "scripts": [
+   "grek"
+  ],
+  "source": "b9a3a325b12797b1",
+  "cutFrom": "GFS Didot",
+  "licence": "text/OFL-gfsdidot.txt",
+  "copyright": "Copyright (c) <17/12/07>, <GREEK FONT SOCIETY> (<http://www.greekfontsociety.org|gfs@greekfontsociety.org>), with Reserved Font Name <GFS Didot>."
+ },
+ {
+  "family": "Noto Sans Syriac",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-sans-syriac-var-latin-79962d07ca.woff2",
+  "bytes": 1152,
+  "range": "U+0020, U+002E, U+003A, U+00AB, U+00BB",
+  "scripts": [
+   "arab",
+   "syrc"
+  ],
+  "source": "649ee623c7c50c90",
+  "licence": "text/OFL-notosanssyriac.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)"
+ },
+ {
+  "family": "Noto Sans Syriac",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/noto-sans-syriac-var-arab-5739bb3752.woff2",
+  "bytes": 1812,
+  "range": "U+060C, U+064B, U+064D-0652, U+200C-200F",
+  "script": "arab",
+  "scripts": [
+   "arab",
+   "syrc"
+  ],
+  "source": "649ee623c7c50c90",
+  "licence": "text/OFL-notosanssyriac.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)"
+ },
+ {
+  "family": "Noto Sans Syriac",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "syrc",
+  "file": "text/noto-sans-syriac-var-syrc-7cd9ddec35.woff2",
+  "bytes": 15904,
+  "range": "U+0331, U+0700, U+0702, U+0706-0707, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+0730, U+0733, U+0736, U+073A, U+073D, U+0741-0742",
+  "script": "syrc",
+  "scripts": [
+   "arab",
+   "syrc"
+  ],
+  "source": "649ee623c7c50c90",
+  "licence": "text/OFL-notosanssyriac.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)"
+ },
+ {
+  "family": "Mirza",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/mirza-regular-latin-753082300b.woff2",
+  "bytes": 912,
+  "range": "U+0020, U+002E, U+003A, U+00AB, U+00BB",
+  "scripts": [
+   "arab"
+  ],
+  "source": "c61158eb8cf80f98",
+  "licence": "text/OFL-mirza.txt",
+  "copyright": "Copyright 2015 The Mirza Project Authors (https://github.com/Tarobish/Mirza)"
+ },
+ {
+  "family": "Mirza",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/mirza-regular-arab-9d6cdc7a90.woff2",
+  "bytes": 18024,
+  "range": "U+060C, U+0622-0623, U+0625, U+0627-0628, U+062A-062D, U+062F-0631, U+0633, U+0635-0637, U+0639, U+0641-064B, U+064D-0652, U+0671, U+200C-200F",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "c61158eb8cf80f98",
+  "licence": "text/OFL-mirza.txt",
+  "copyright": "Copyright 2015 The Mirza Project Authors (https://github.com/Tarobish/Mirza)"
+ },
+ {
+  "family": "Noto Serif Ethiopic",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-serif-ethiopic-var-latin-9a6eb37362.woff2",
+  "bytes": 1248,
+  "range": "U+0020, U+002E, U+003A, U+00AB, U+00BB",
+  "scripts": [
+   "arab",
+   "ethi"
+  ],
+  "source": "4b8781113a75eb0c",
+  "licence": "text/OFL-notoserifethiopic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)"
+ },
+ {
+  "family": "Noto Serif Ethiopic",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "ethi",
+  "file": "text/noto-serif-ethiopic-var-ethi-ceb42d63b5.woff2",
+  "bytes": 5092,
+  "range": "U+1215, U+122D, U+1235, U+1264, U+1270, U+1272, U+1275-1276, U+1295, U+12A2, U+12A6, U+12AD, U+12CB, U+12E8, U+12EB, U+12EE, U+12F6, U+1335",
+  "script": "ethi",
+  "scripts": [
+   "arab",
+   "ethi"
+  ],
+  "source": "4b8781113a75eb0c",
+  "licence": "text/OFL-notoserifethiopic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)"
+ }
+]

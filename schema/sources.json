@@ -1,0 +1,101 @@
+{
+ "about": "The sources of the first small piece.",
+ "sources": [
+  {
+   "id": "source/christianity-museum",
+   "kind": "reference",
+   "label": "Side by Side",
+   "desc": "The choices of this museum itself",
+   "lic": "cc0",
+   "url": "https://christianity.islam.museum/",
+   "publisher": "Side by Side"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "database",
+   "label": "Wikidata",
+   "desc": "The free knowledge base. Anyone can edit it; the museum takes names from it and no more",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://pleiades.stoa.org/downloads",
+   "publisher": "Pleiades"
+  },
+  {
+   "id": "source/walters-open-access",
+   "kind": "museum-collection",
+   "label": "The Walters Art Museum, open data",
+   "lic": "cc0",
+   "url": "https://art.thewalters.org/",
+   "publisher": "The Walters Art Museum"
+  },
+  {
+   "id": "source/sblgnt",
+   "kind": "scripture",
+   "label": "SBL Greek New Testament, edited by Michael W. Holmes",
+   "lic": "cc-by",
+   "url": "https://github.com/Faithlife/SBLGNT",
+   "publisher": "Society of Biblical Literature and Logos Bible Software"
+  },
+  {
+   "id": "source/clementine-vulgate",
+   "kind": "scripture",
+   "label": "Clementine Vulgate, 1598",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=latVUC",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/peshitta-1905",
+   "kind": "scripture",
+   "label": "The New Testament in Syriac, British and Foreign Bible Society, 1905",
+   "lic": "cc-by",
+   "url": "https://github.com/srophe/syriac-corpus",
+   "publisher": "Digital Syriac Corpus",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/van-dyck",
+   "kind": "scripture",
+   "label": "The Bible in Arabic, Van Dyck translation",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=arb-vd",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/world-english-bible",
+   "kind": "scripture",
+   "label": "World English Bible Classic",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=eng-web",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/church-years-table",
+   "kind": "dataset",
+   "label": "Table of church years, 2027 to 2036",
+   "desc": "Computed by a program of this museum and compared with three others; not taken from a church",
+   "lic": "cc0",
+   "url": "https://github.com/amado2k5/christianity-museum",
+   "publisher": "Side by Side"
+  }
+ ]
+}

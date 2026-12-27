@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "latin-1598",
+ "lang": "la",
+ "dir": "ltr",
+ "edition": "Clementine Vulgate, 1598",
+ "translator": "Jerome (as stated: \"Translation by: Jerome\")",
+ "lic": "pd",
+ "terms": "public domain",
+ "source": "source/clementine-vulgate",
+ "url": "https://ebible.org/details.php?id=latVUC",
+ "from": {
+  "file": "mark-4-26-29.json",
+  "version": 1
+ },
+ "hash": "18dbca9cf5e6e166ab55d8004a65fbca4884818cf68d15fd9f6aa57c90dd83f3",
+ "lines": [
+  [
+   "4:26",
+   "Et dicebat: Sic est regnum Dei, quemadmodum si homo jaciat sementem in terram,"
+  ],
+  [
+   "4:27",
+   "et dormiat, et exsurgat nocte et die, et semen germinet, et increscat dum nescit ille."
+  ],
+  [
+   "4:28",
+   "Ultro enim terra fructificat, primum herbam, deinde spicam, deinde plenum frumentum in spica."
+  ],
+  [
+   "4:29",
+   "Et cum produxerit fructus, statim mittit falcem, quoniam adest messis."
+  ]
+ ]
+}

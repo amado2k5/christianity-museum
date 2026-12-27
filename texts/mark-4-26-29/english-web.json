@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "id": "english-web",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "World English Bible Classic",
+ "translator": "not named in the file",
+ "lic": "pd",
+ "terms": "public domain",
+ "source": "source/world-english-bible",
+ "url": "https://ebible.org/details.php?id=eng-web",
+ "from": {
+  "file": "mark-4-26-29.json",
+  "version": 4
+ },
+ "hash": "fe981de8ddc4f372f31c824fc688cea3d662674da91507dd0d2f640c05f12384",
+ "lines": [
+  [
+   "4:26",
+   "He said, “God’s Kingdom is as if a man should cast seed on the earth,"
+  ],
+  [
+   "4:27",
+   "and should sleep and rise night and day, and the seed should spring up and grow, though he doesn’t know how."
+  ],
+  [
+   "4:28",
+   "For the earth bears fruit by itself: first the blade, then the ear, then the full grain in the ear."
+  ],
+  [
+   "4:29",
+   "But when the fruit is ripe, immediately he puts in the sickle, because the harvest has come.”"
+  ]
+ ]
+}

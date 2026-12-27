@@ -1,0 +1,64 @@
+{
+ "country": {
+  "slug": "christianity",
+  "name": "Christianity",
+  "wikidata": "Q5043"
+ },
+ "engine": {
+  "ref": "e220443afaac31f5a539d1da43826cf0fe82b90b",
+  "sha": "e220443afaac31f5a539d1da43826cf0fe82b90b"
+ },
+ "lang": "en",
+ "title": "Side by Side",
+ "short_title": "Christianity",
+ "tagline": "A museum of Christianity: its churches side by side, from east and west.",
+ "themes": {
+  "dark": "Night",
+  "light": "Day"
+ },
+ "scripts": [
+  {
+   "id": "grek",
+   "lang": "grc"
+  },
+  {
+   "id": "syrc",
+   "lang": "syc"
+  },
+  {
+   "id": "arab",
+   "lang": "ar"
+  },
+  {
+   "id": "ethi",
+   "lang": "am"
+  }
+ ],
+ "map": {
+  "frame": [
+   5,
+   0,
+   60,
+   60
+  ],
+  "known": {
+   "north_of": [
+    "place/edessa",
+    "place/lalibela"
+   ],
+   "east_of": [
+    "place/edessa",
+    "place/antioch"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 1,
+  "same_point": 1,
+  "min_nodes": 5
+ },
+ "budgets": {
+  "scripts": 50000,
+  "fonts": 330000
+ }
+}

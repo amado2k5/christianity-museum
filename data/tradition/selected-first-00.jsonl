@@ -1,0 +1,2 @@
+{"id":"tradition/christianity","kind":"family","label":"Christianity","src":[{"id":"source/wikidata","loc":"Q5043","url":"https://www.wikidata.org/wiki/Q5043"}],"prov":{"by":"ingest/selected-first","v":2,"model":"claude-opus-5-6"}}
+{"id":"tradition/ethiopian-orthodox-tewahedo-church","kind":"church","label":"Ethiopian Orthodox Tewahedo Church","names":[{"t":"የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን","lang":"am"}],"src":[{"id":"source/wikidata","loc":"Q179829","url":"https://www.wikidata.org/wiki/Q179829"}],"prov":{"by":"ingest/selected-first","v":2,"model":"claude-opus-5-6"}}

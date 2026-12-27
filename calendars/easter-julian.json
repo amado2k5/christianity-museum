@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "id": "easter-julian",
+ "calendar": "julian",
+ "title": "Easter by the Julian rule",
+ "rule": "Computed by the Julian rule for Easter, and written here with the date of the common calendar.",
+ "source": "source/church-years-table",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "ICU (Node Intl)",
+  "convertdate",
+  "python-dateutil"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day.",
+  "It was not compared with a printed church calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/easter",
+   "on": "2027-05-02"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2028-04-16"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2029-04-08"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2030-04-28"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2031-04-13"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2032-05-02"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2033-04-24"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2034-04-09"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2035-04-29"
+  },
+  {
+   "feast": "feast/easter",
+   "on": "2036-04-20"
+  }
+ ]
+}
