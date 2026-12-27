@@ -4,9 +4,24 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/vollkorn-var-latin-a3b699200c.woff2",
-  "bytes": 34660,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00F6, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/vollkorn-var-latin-36e285c940.woff2",
+  "bytes": 35708,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E3, U+00E7, U+00ED, U+00F3, U+00F6, U+00F8, U+00FA, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "scripts": [
+   "latn"
+  ],
+  "source": "a285a28a83409282",
+  "licence": "text/OFL-vollkorn.txt",
+  "copyright": "Copyright 2017 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+ },
+ {
+  "family": "Vollkorn",
+  "weight": "400 700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/vollkorn-var-latin-ext-9dc6b5a288.woff2",
+  "bytes": 3352,
+  "range": "U+0101, U+012B, U+016B",
   "scripts": [
    "latn"
   ],
@@ -19,9 +34,24 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/vollkorn-var-italic-latin-b33e27f685.woff2",
-  "bytes": 27488,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00F6, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/vollkorn-var-italic-latin-800da9ac2c.woff2",
+  "bytes": 28324,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E3, U+00E7, U+00ED, U+00F3, U+00F6, U+00F8, U+00FA, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "scripts": [
+   "latn"
+  ],
+  "source": "dd936d62aed41307",
+  "licence": "text/OFL-vollkorn.txt",
+  "copyright": "Copyright 2017 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)"
+ },
+ {
+  "family": "Vollkorn",
+  "weight": "400 700",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/vollkorn-var-italic-latin-ext-65c60ca2bd.woff2",
+  "bytes": 2688,
+  "range": "U+0101, U+012B, U+016B",
   "scripts": [
    "latn"
   ],
@@ -34,9 +64,24 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/fira-sans-regular-latin-a05d1930d9.woff2",
-  "bytes": 17072,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00F6, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/fira-sans-regular-latin-e6e585a2c6.woff2",
+  "bytes": 17964,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E3, U+00E7, U+00ED, U+00F3, U+00F6, U+00F8, U+00FA, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "scripts": [
+   "latn"
+  ],
+  "source": "b4bed695c54a6bce",
+  "licence": "text/OFL-firasans.txt",
+  "copyright": "Copyright (c) 2012-2015, The Mozilla Foundation and Telefonica S.A."
+ },
+ {
+  "family": "Fira Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/fira-sans-regular-latin-ext-8aa27448c0.woff2",
+  "bytes": 3080,
+  "range": "U+0101, U+012B, U+016B",
   "scripts": [
    "latn"
   ],
@@ -49,9 +94,24 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/fira-sans-bold-latin-8123ac99d6.woff2",
-  "bytes": 18116,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00F6, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/fira-sans-bold-latin-eb03ae3445.woff2",
+  "bytes": 18972,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E3, U+00E7, U+00ED, U+00F3, U+00F6, U+00F8, U+00FA, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2039-203A, U+2212",
+  "scripts": [
+   "latn"
+  ],
+  "source": "63a5f704c51a88af",
+  "licence": "text/OFL-firasans.txt",
+  "copyright": "Copyright (c) 2012-2015, The Mozilla Foundation and Telefonica S.A."
+ },
+ {
+  "family": "Fira Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/fira-sans-bold-latin-ext-db0ef0da4d.woff2",
+  "bytes": 3140,
+  "range": "U+0101, U+012B, U+016B",
   "scripts": [
    "latn"
   ],
@@ -80,9 +140,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/side-by-side-greek-regular-grek-5896e9b22c.woff2",
-  "bytes": 7616,
-  "range": "U+039A, U+039F, U+03AC-03AF, U+03B1-03B5, U+03B7-03BD, U+03BF-03C7, U+03C9-03CA, U+03CC-03CD, U+1F00, U+1F04, U+1F10, U+1F14, U+1F21, U+1F36, U+1F41, U+1F45, U+1F50, U+1F55, U+1F61, U+1F72, U+1F76, U+1F78, U+1F7A, U+1FB7, U+1FC3, U+1FC6, U+1FD6, U+1FE6, U+1FF6-1FF7",
+  "file": "text/side-by-side-greek-regular-grek-de0ffb905b.woff2",
+  "bytes": 8220,
+  "range": "U+0386, U+038C, U+039A, U+039D, U+039F, U+03A7, U+03AC-03AF, U+03B1-03B5, U+03B7-03BD, U+03BF-03C7, U+03C9-03CA, U+03CC-03CE, U+1F00, U+1F04, U+1F08, U+1F10, U+1F14, U+1F1C, U+1F21, U+1F36, U+1F39, U+1F41, U+1F45, U+1F50, U+1F55, U+1F61, U+1F72, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1FB7, U+1FC3, U+1FC6, U+1FD6, U+1FE6, U+1FF6-1FF7",
   "script": "grek",
   "scripts": [
    "grek"
@@ -162,9 +222,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/mirza-regular-arab-9d6cdc7a90.woff2",
-  "bytes": 18024,
-  "range": "U+060C, U+0622-0623, U+0625, U+0627-0628, U+062A-062D, U+062F-0631, U+0633, U+0635-0637, U+0639, U+0641-064B, U+064D-0652, U+0671, U+200C-200F",
+  "file": "text/mirza-regular-arab-de427eb844.woff2",
+  "bytes": 18096,
+  "range": "U+060C, U+0622-0623, U+0625, U+0627-0628, U+062A-062D, U+062F-0633, U+0635-0637, U+0639, U+0641-064B, U+064D-0652, U+0671, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab"

@@ -494,6 +494,9 @@
   "friar"
  ],
  "records": [
-  ["Q179829", "Ethiopian Orthodox Tewahedo Church", "tradition/ethiopian-orthodox-tewahedo-church"]
+  ["Q179829", "Ethiopian Orthodox Tewahedo Church", "tradition/ethiopian-orthodox-tewahedo-church"],
+  ["Q185362", "Saint Catherine Monastery", "place/saint-catherines-monastery-sinai"],
+  ["Q334051", "Abbey of Monte Cassino", "place/monte-cassino"],
+  ["Q858024", "Hippo Regius", "place/hippo-regius"]
  ]
 }
