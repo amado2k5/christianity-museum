@@ -1,22 +1,26 @@
 {
- "about": "One address of every page family of the first piece, and the parts that a script fills.",
+ "about": "One address of every page family, and the parts that a script fills.",
  "families": {
   "home": "/",
-  "record": "/passage/mark-4-26-29/",
-  "timeline": "/time/",
-  "index": "/all/place/",
-  "letter": "/all/place/a/",
-  "kind": "/all/source/kind/gazetteer/",
-  "stories": "/stories/",
+  "tradition": "/churches/ethiopian-orthodox-tewahedo-church/",
+  "feast": "/feasts/easter/",
+  "passage": "/texts/mark-4-26-29/",
+  "place": "/atlas/lalibela/",
+  "object": "/objects/processional-cross-walters-54-2894/",
+  "record": "/work/gospel-of-mark/",
+  "list-tradition": "/churches/",
+  "list-feast": "/feasts/",
+  "list-passage": "/texts/",
+  "list-place": "/atlas/",
+  "list-object": "/objects/",
+  "names": "/concordance/",
+  "letter": "/concordance/a/",
+  "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
   "search": "/search/"
  },
  "also": [
-  "/tradition/christianity/",
-  "/tradition/ethiopian-orthodox-tewahedo-church/",
-  "/feast/easter/",
-  "/object/processional-cross-walters-54-2894/",
   "/about/support/"
  ],
  "scripted": [
