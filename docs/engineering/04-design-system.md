@@ -48,12 +48,21 @@ display. All faces are under open licences, with the licence file beside each fo
 - Corners: 1 px on controls, none elsewhere. No shadow, no card, no gradient.
 - Space comes from the table: a margin column, a body, one hairline between rows.
 - No texture. No drawn ornament: no window, scroll, quill, dove or cross as decoration.
+- On a phone the six parts stand in a table of three by two, with the search field under it. Two columns of a text fit beside each other,
+  the second one English.
+- The atlas draws the land under a net of meridians and parallels.
+- The foot of the page is a table too: three rows, each with its word in the margin.
 - No motion carries meaning. With "reduce motion" set, smooth scrolling is off as well.
 
 ## Kinds of sentence
 
 A word in the margin and the shape of the line beside the paragraph: **teaching** (two lines), **finding** (thin line),
-**view** (broken line), **record** (heavy line). Each names whose it is. Never by colour.
+**view** (dotted line), **record** (heavy line), **witness** (very heavy line). Each names whose it is. Never by colour.
+Words from a record are never set larger than a church's own words.
+
+**A gap** is named in one short phrase, after the word "Blank:". The reasons stand once, at the end of the page. A person who lived through something has a kind of their
+own (**Witness**), so that nobody who was harmed stands under "One view".
+An empty cell of a table is a dash, and a screen reader hears the words.
 
 ## Signature interactions
 

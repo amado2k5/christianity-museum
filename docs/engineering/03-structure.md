@@ -47,7 +47,7 @@ A page with no church of its own (a place, an object) offers "Set beside" with t
 ## Time
 
 The museum has no single time line. `/gatherings/` is a table: events in rows, churches in columns. Read down a column for
-one church's story. Where the harvest does not say whether a church received a council, the cell says "not stated". A
+one church's story. Where no source says whether a church received a council, the cell holds a dash. A
 tree with a trunk is never drawn.
 
 ## The world

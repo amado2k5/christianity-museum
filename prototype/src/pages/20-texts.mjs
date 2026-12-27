@@ -14,21 +14,21 @@ ${row(html`Mark 4:26–29<small>${p.versions.length} editions</small>`, html`<h1
 <p class="lede">Four verses of ${p.book}, one column for each language. Choose the columns; touch a verse number to light that verse in every column.</p>`, 'first')}
 ${row(html`The text`, html`${besideTable(p, { shown: ['grc', 'syc', 'cop', 'la', 'en-web'], group: 'columns' })}`, 'full')}
 ${row(html`How to read this page`, html`
-${said('record', 'this museum, about its own page', html`<p>${p.made_by}</p><p>The verse numbers are those of each file. Where editions divide a verse differently, the columns still stand in the same row; nothing was moved to make them fit.</p>`)}
-<p>${ph('section numbers to come', 'the numbers of the old canon tables, which set this passage beside the other gospels, were not found on the drive')}</p>
-<p>${ph('who reads which edition', 'no harvested record states which church reads which of these editions in worship; the columns are named by language, not by church')}</p>`)}
+${said('record', 'this museum, about its own page', html`<p>An AI agent copied every verse by program from our files. No reader of these languages has checked a text.</p><p>One thing was taken out: at the end of verse 29 the Hindi file prints a reference to another book, Joel 3:13. It is a note of the edition and not a part of the verse.</p><p>The verse numbers are those of each file. Where editions divide a verse differently, the columns still stand in the same row; nothing was moved to make them fit.</p>`)}
+<p>${ph('section numbers', 'the numbers of the old canon tables, which set this passage beside the other gospels, are not on file')}</p>
+<p>${ph('which church reads which edition in worship', 'no source we have says so; the columns are named by language, not by church')}</p>`)}
 ${row(html`The editions`, editions)}
 ${row(html`Held back<small>${p.held_back.length + p.not_on_the_drive.length} texts</small>`, html`
 <p>These languages belong beside the others. They are not shown, and this is why.</p>
-<ul class="plain">${p.held_back.map((h) => html`<li><b>${h.language}</b>: ${h.why}. ${ph('text to come', 'the rights must be settled first')}</li>`)}
+<ul class="plain">${p.held_back.map((h) => html`<li><b>${h.language}</b>: ${h.why}. ${ph('the text', 'the rights must be settled first')}</li>`)}
 ${p.not_on_the_drive.map((n) => html`<li><b>${n.what}</b>: ${n.reason}</li>`)}</ul>`)}`;
 
   const landing = html`
 ${row(html`Texts`, html`<h1>Texts</h1><p class="lede">A text is shown in its original and in translations, side by side. The edition, the translator and the licence are always in sight.</p>`, 'first')}
 ${row(html`In this prototype<small>1 passage</small>`, html`<ul class="ways">
 <li class="e"><span class="k">Gospel</span><h2 class="h3"><a href="/texts/mark-4-26-29/">Mark 4:26–29</a></h2><p>${p.versions.length} editions: ${[...new Set(p.versions.map((v) => v.language.replace(/,.*$/, '')))].join(', ')}.</p></li>
-<li><span class="k">To come</span><p>${ph('creeds and confessions to come', 'the harvest lists them; which church receives which is not yet stated in a harvested file')}</p></li>
-<li><span class="k">To come</span><p>${ph('hymns and prayers to come', 'scores are harvested, each with its own licence; none is set as text yet')}</p></li>
+<li><span class="k">To come</span><p>${ph('creeds and confessions', 'no source we have says yet which church receives which')}</p></li>
+<li><span class="k">To come</span><p>${ph('hymns and prayers', 'we have music scores, but none is written out as text yet')}</p></li>
 </ul>`)}`;
 
   return {

@@ -66,10 +66,10 @@ p { max-width: var(--measure); }
 .head nav a { display: flex; align-items: center; height: 100%; min-height: 2.75rem; padding: 0.25rem 0.9rem; color: var(--ink); text-decoration: none; }
 .head nav a:hover, .head nav a[aria-current] { box-shadow: inset 0 -3px 0 var(--accent); }
 .head .find { display: flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.75rem; flex: 0 1 19rem; }
-.head .find input { flex: 1; min-width: 6rem; }
+.head .find { flex-wrap: wrap; }
+.head .find input { flex: 1 1 8rem; min-width: 0; }
 .head .theme { border: 0; border-inline-end: 0; }
-.head nav li.s { display: none; }
-@media (max-width: 46rem) { .head nav li.s { display: block; } }
+input::placeholder { color: var(--ink2); opacity: 1; }
 input[type="search"], input[type="text"], input[type="date"], select {
   font-size: 1rem; color: var(--ink); background: var(--ground); border: 1px solid var(--rule); border-radius: 1px; padding: 0.35rem 0.5rem; min-height: 2.5rem; }
 .btn, button { font: 500 var(--s-1) var(--ui); color: var(--ink); background: transparent; border: 1px solid var(--ink); border-radius: 1px;
@@ -90,7 +90,11 @@ main { display: block; padding: 0 var(--edge) 3rem; }
 .row > .w > :last-child { margin-bottom: 0; }
 .lede { font-size: var(--s1); line-height: 1.4; max-width: 46ch; }
 @media (max-width: 46rem) {
-  .head .find { display: none; }
+  .head .find { order: 2; flex: 1 1 100%; border-top: 1px solid var(--hair); border-inline-end: 0; padding: 0.5rem var(--edge); }
+  .head nav ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .head nav a { justify-content: center; text-align: center; padding-inline: 0.3rem; }
+  .head nav li:nth-child(3n) { border-inline-end: 0; }
+  .head nav li:nth-child(-n+3) { border-bottom: 1px solid var(--hair); }
   .head .name { flex: 1 1 auto; border-inline-end: 0; }
   .head .theme { order: 0; font-weight: 400; padding-inline: var(--edge); }
   .head nav { order: 1; flex: 1 1 100%; border-top: 1px solid var(--hair); border-inline-end: 0; }
@@ -134,7 +138,8 @@ td[data-state="later"]::before { content: "◐ received later"; }
 @media (max-width: 46rem) {
   .row.full .in { margin-inline-start: 0; }
   .beside thead th:first-child, .beside tbody th { width: 2.6rem; min-width: 2.6rem; }
-  .beside thead th + th, .beside td { min-width: 72vw; }
+  .beside thead th + th, .beside td { min-width: calc((100vw - 2 * var(--edge) - 2.6rem) / 2); padding-inline: 0.5rem; }
+  .beside td { font-size: 1.02rem; line-height: 1.5; }
   .beside tbody th { position: sticky; inset-inline-start: 0; background: var(--ground); font-size: var(--s1); }
   .beside tbody th[data-on] { background: var(--mark); }
 }
@@ -173,6 +178,8 @@ details.pick[open] summary { margin-bottom: 0.5rem; }
 .said[data-kind="finding"] > .t { border-inline-start: 1px solid var(--ink); }
 .said[data-kind="view"] > .t { border-inline-start: 2px dotted var(--ink); }
 .said[data-kind="record"] > .t { border-inline-start: 3px solid var(--ink); }
+.said[data-kind="witness"] > .t { border-inline-start: 8px solid var(--ink); }
+.said[data-kind="record"] blockquote { font-size: 1em; }
 @media (max-width: 46rem) {
   .said { grid-template-columns: minmax(0, 1fr); margin-inline-start: 0; }
   .said > .k { text-align: start; padding: 0 0 0.2rem 0.9rem; }
@@ -181,13 +188,16 @@ details.pick[open] summary { margin-bottom: 0.5rem; }
 blockquote { margin: 0 0 0.5rem; font-size: var(--s1); line-height: 1.45; max-width: var(--measure); }
 .src { display: block; font-style: normal; font-size: var(--s-1); line-height: 1.35; color: var(--ink2); max-width: 70ch; }
 .src::before { content: "Source: "; }
-.src[data-unchecked]::after { content: " · not yet checked by a person"; }
-.ph { font: var(--s-1)/1.35 var(--ui); color: var(--ink2); border: 1px dashed var(--rule); padding: 0.05em 0.35em; border-radius: 1px; }
+.ph { font: var(--s-1)/1.4 var(--ui); color: var(--ink2); }
+.ph-w { text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.86em; border: 1px solid var(--rule); padding: 0 0.35em; }
+.blank { font-size: 1rem; position: relative; display: inline-block; }
+ul.gaps { font: var(--s-1)/1.45 var(--ui); color: var(--ink2); padding: 0; margin: 0; list-style: none; }
 
 /* ---- lists that are tables of ways in ---- */
 .ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
 .ways > li { border-inline-end: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 0.8rem 0.9rem 1rem; }
 .ways > li:first-child, .ways > li.e { padding-inline-start: 0; }
+@media (max-width: 46rem) { .ways > li { padding-inline: 0; border-inline-end: 0; } }
 .ways .k { font-size: var(--s-1); color: var(--accent); display: block; margin-bottom: 0.3rem; }
 .ways :is(h3, h2.h3) { font-size: var(--s1); margin-bottom: 0.3rem; }
 .ways :is(h3, h2.h3) a { color: var(--ink); }
@@ -212,10 +222,10 @@ details.care summary { font-weight: 500; cursor: pointer; min-height: 2.5rem; di
 .warn b { display: block; }
 
 /* ---- the atlas ---- */
-.atlas { position: relative; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--hair); background: var(--ground2); overflow: hidden; touch-action: pan-y; }
+.atlas { position: relative; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--hair); overflow: hidden; touch-action: pan-y; }
 .atlas svg { display: block; width: 100%; height: auto; }
-.atlas .land { fill: var(--ground); stroke: var(--rule); stroke-width: 0.5; vector-effect: non-scaling-stroke; }
-.atlas .grat { fill: none; stroke: var(--hair); stroke-width: 0.4; vector-effect: non-scaling-stroke; }
+.atlas .land { fill: var(--ground2); stroke: var(--rule); stroke-width: 0.5; vector-effect: non-scaling-stroke; }
+.atlas .grat { fill: none; stroke: var(--rule); stroke-width: 0.6; vector-effect: non-scaling-stroke; }
 .atlas .pl circle { fill: var(--accent); stroke: var(--ground); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .atlas .pl text { font: 500 11px var(--ui); fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 3px; }
 .atlas a:focus-visible circle, .atlas .pl[data-on] circle { stroke: var(--focus); stroke-width: 4; }
@@ -233,8 +243,10 @@ details.care summary { font-weight: 500; cursor: pointer; min-height: 2.5rem; di
 @media (max-width: 46rem) { .results li { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---- the foot: what this museum is, said plainly ---- */
-.foot { border-top: 2px solid var(--ink); margin-top: 2rem; padding: 1rem var(--edge) 2rem; font-size: var(--s-1); color: var(--ink2); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 0.5rem 2rem; }
-.foot p { margin: 0 0 0.4rem; }
+.foot { border-top: 2px solid var(--ink); margin-top: 2rem; padding: 0.4rem var(--edge) 2rem; font-size: var(--s-1); color: var(--ink2); }
+.foot .row { padding: 0.5rem 0; }
+.foot .row:first-child { border-top: 0; }
+.foot p { margin: 0; }
 .foot a { color: var(--ink); }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -288,4 +300,6 @@ p.ui { font-size: var(--s-1); margin-bottom: 0.25rem; }
 /* the browser draws the ring on a button inside its player; the player itself shows it too */
 audio:focus, audio:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
 
-h1, h2, h3 { overflow-wrap: break-word; }
+h1, h2, h3 { overflow-wrap: anywhere; }
+
+@media (max-width: 46rem) { dl.facts { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }

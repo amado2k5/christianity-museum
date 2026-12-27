@@ -369,7 +369,7 @@
    "pack": "datasets/ebible/usfm/hin2017_usfm.zip",
    "file_in_pack": "47-MRKhin2017.usfm",
    "manifest": "harvest_manifest-ebible.jsonl",
-   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. At the end of verse 29 the cross-reference (Joel 3:13) was taken out: it is apparatus, not verse.",
    "verses": [
     [
      "26",
@@ -385,7 +385,7 @@
     ],
     [
      "29",
-     "परन्तु जब दाना पक जाता है, तब वह तुरन्त हँसिया लगाता है, क्योंकि कटनी आ पहुँची है।” (योए. 3:13)"
+     "परन्तु जब दाना पक जाता है, तब वह तुरन्त हँसिया लगाता है, क्योंकि कटनी आ पहुँची है।”"
     ]
    ]
   },

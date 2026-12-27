@@ -3,7 +3,7 @@
 // a verse is lit across the columns (ui/reader.js).
 import { html, raw, t } from './chrome.mjs';
 
-export const ORDER = ['grc', 'syc', 'cop', 'la', 'en-web', 'ar', 'ml', 'yo', 'ig', 'sw', 'ta', 'hi', 'zh', 'ko', 'tl', 'es', 'en-kjv'];
+export const ORDER = ['grc', 'en-web', 'syc', 'cop', 'la', 'ar', 'ml', 'yo', 'ig', 'sw', 'ta', 'hi', 'zh', 'ko', 'tl', 'es', 'en-kjv'];
 
 export function besideTable(passage, { shown, all = ORDER, label = 'The same verses, one column for each language', group = 'columns' }) {
   const by = Object.fromEntries(passage.versions.map((v) => [v.id, v]));

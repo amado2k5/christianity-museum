@@ -34,8 +34,8 @@ ${figure(P.lalibela, { lazy: false })}
 <h2 class="h3"><a href="/feasts/epiphany/">Epiphany, Theophany</a></h2>
 <p>${t(feast.names.el, 'el')} · ${t(feast.names.ar, 'ar')} · ${t(feast.names.ka, 'ka')} · ${t(feast.names.ru, 'ru')}</p>
 <p>6 January 2027 in the calendars of the churches:</p>
-<p data-ui="calendars" data-cals="gregorian,julian,coptic,ethiopic" data-date="2027-01-06" data-as="dl" data-names='{"gregorian":"Gregorian","julian":"Julian","coptic":"Coptic","ethiopic":"Ethiopian"}'>${ph('dates to come', 'this page computes them in your browser; without scripts it shows none, and no date here is yet compared with a printed calendar')}</p>
-<p>${ph('Armenian calendar to come', 'no tested rule is harvested yet')}</p>
+<p data-ui="calendars" data-cals="gregorian,julian,coptic,ethiopic" data-date="2027-01-06" data-as="dl" data-names='{"gregorian":"Gregorian","julian":"Julian","coptic":"Coptic","ethiopic":"Ethiopian"}'>${ph('the dates of this feast', 'this page computes them in your browser; without scripts it shows none, and no date here is yet compared with a printed calendar')}</p>
+<p>${ph('Armenian calendar', 'no tested rule is collected yet')}</p>
 <a class="btn" href="/feasts/">Feasts</a></li>
 <li><span class="k">A text</span>
 <h2 class="h3"><a href="/texts/mark-4-26-29/">Mark 4:26–29, all columns</a></h2>

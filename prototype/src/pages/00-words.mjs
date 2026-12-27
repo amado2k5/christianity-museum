@@ -29,7 +29,7 @@ export const otherScript = (s) => /[^\u0000-\u024f\u02b0-\u036f\u1e00-\u1eff\u20
 export const missing = (v) => v == null || v === 'not_on_the_drive' || v === '';
 export const licence = (s) => String(s || '').replace(/ \(.*$/, '').replace(/^cc-by-4\.0$/, 'CC BY 4.0');
 /** The source line of a Wikidata item. */
-export const wd = (id, name) => src({ title: `Wikidata, item ${id}${name ? ` (${name})` : ''}`, licence: 'CC0 1.0', checked: false });
+export const wd = (id, name) => src({ title: `Wikidata${name ? `: ${name}` : ''}`, where: `number ${id}`, licence: 'CC0 1.0', checked: false });
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 /** A date value of a record, no more exact than the record says. */
@@ -53,7 +53,7 @@ export function bodies(found) {
   return found.by_P140.map((b) => ({ ...b, name: missing(b.label_en) ? null : b.label_en }))
     .sort((a, b) => (a.name ? 0 : 1) - (b.name ? 0 : 1) || (a.name || '').localeCompare(b.name || '', 'en'));
 }
-export const bodyName = (b) => b.name || ph('name to come', `our files hold only a number for this entry, ${b.id}`);
+export const bodyName = (b) => b.name || ph('the name of one body', `our files give this body only a number, ${b.id}, and no name`);
 /** Every distinct name of a place in the records. */
 export function placeNames(place) {
   const out = [];

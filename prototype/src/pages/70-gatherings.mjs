@@ -1,6 +1,6 @@
 // Gatherings and partings: councils and a creed as rows, the seven churches as columns. A cell has a state only where
 // a harvested statement supports it; the statement stands under the table with its number.
-import { html, row, page, said, ph, src } from '../chrome.mjs';
+import { html, row, page, said, ph, src, blank } from '../chrome.mjs';
 import { wd, quote, scroll, az, yearOf } from './00-words.mjs';
 
 export default function (ctx) {
@@ -10,7 +10,7 @@ export default function (ctx) {
   const cen = (part) => C.statements_1916_census.find((s) => s.quote.includes(part));
   const wiki = (item) => C.wikidata_statements.find((s) => s.item === item);
   const census = (s) => src({ title: 'Religious Bodies 1916, Part II, United States Bureau of the Census', where: `page ${s.printed_page}`, licence: 'public domain', checked: false });
-  const own = html`<p>${ph('the church’s own statement to come', 'none is harvested')}</p>`;
+  const own = html`<p>${ph('the churches’ own statements', 'we have none yet')}</p>`;
 
   const three = cen('first three General Councils'), notAdopted = cen('not adopted the formulae'), synod = cen('491 A. D.'), creed = cen('founded on the Nicene Creed');
   const two = wiki('Q3562325'), ori = wiki('Q49377');
@@ -19,12 +19,13 @@ export default function (ctx) {
     ['record', WHO, html`<p>On the Armenian Church:</p>${quote(three.quote)}${census(three)}`],
     ['record', WHO, html`<p>On the Armenian Church and the Council of Chalcedon:</p>${quote(notAdopted.quote)}${census(notAdopted)}`],
     ['record', WHO, html`<p>On the Armenian Church and the Council of Chalcedon:</p>${quote(synod.quote)}${census(synod)}`],
-    ['record', 'Wikidata', html`<p>On the Assyrian Church of the East and the Ancient Church of the East:</p>${quote(two.quote)}<p>The word “only” is why the later councils stand here as not received. The record gives no document for it.</p>${wd(two.item, two.name_en)}`],
-    ['record', 'Wikidata', html`<p>On the Oriental Orthodox churches together. The record counts the Armenian, Ethiopian and Malankara churches among them. The words are Spanish. They say that these churches accept the first three ecumenical councils:</p>${quote(ori.quote, 'es')}<p>This is said of the whole family, not of one church alone.</p>${wd(ori.item, ori.name_en)}`],
+    ['record', 'Wikidata', html`<p>On the Assyrian Church of the East and the Ancient Church of the East:</p>${quote(two.quote)}<p>The word “only” is why later councils stand here as not received. Chalcedon is left open, because accounts differ (note 7). Wikidata gives no document for its words.</p>${wd(two.item, two.name_en)}`],
+    ['record', 'Wikidata', html`<p>On the Oriental Orthodox churches together. Wikidata counts the Armenian, Ethiopian and Malankara churches among them. The words are Spanish. They say that these churches accept the first three ecumenical councils:</p>${quote(ori.quote, 'es')}<p>This is said of the whole family, not of one church alone.</p>${wd(ori.item, ori.name_en)}`],
     ['record', WHO, html`<p>On the Armenian Church and the Nicene Creed:</p>${quote(creed.quote)}${census(creed)}`],
+    ['finding', 'Sebastian Brock, scholar of Syriac', html`<p>On the Church of the East and the Council of Chalcedon:</p><p>This church rejected the Council of Ephesus of 431. About Chalcedon it was less clear. Its profession of faith of the year 554 comes close to what Chalcedon said. Yet Patriarch Ishoʿyahb II, who led it from 628 to 646, wrote that the bishops at Chalcedon meant to restore the faith and still slipped away from it, because their words were weak.</p>${src({ title: 'The Christology of the Church of the East in the Synods of the Fifth to Early Seventh Centuries', by: 'S. Brock, in Aksum–Thyateira, London 1985', where: 'https://www.gospelstudies.org.uk/biblicalstudies/pdf/aksum-thyatiera/aksum-thyateira_02-brock.pdf', licence: 'told in our own words', checked: false })}${src({ title: 'The Christology of the Church of the East', by: 'S. P. Brock, Religions 15 (2024), 457', where: 'https://www.mdpi.com/2077-1444/15/4/457', licence: 'CC BY', checked: false })}`],
   ];
 
-  const R = 'received', N = 'not-received';
+  const R = 'received', N = 'not-received', OPEN = 'open';
   // rows: [Wikidata item, { church: [state, notes…] }]
   const first3 = { Armenian: [R, 1, 5], Ethiopian: [R, 5], Malankara: [R, 5] };
   const later = { Assyrian: [N, 4] };
@@ -33,7 +34,7 @@ export default function (ctx) {
     ['Q179826', { ...first3, Assyrian: [R, 4] }],
     ['Q184332', { ...first3, ...later }],
     ['Q1258045', {}],
-    ['Q170531', { ...later, Armenian: [N, 2, 3] }],
+    ['Q170531', { Assyrian: [OPEN, 4, 7], Armenian: [N, 2, 3] }],
     ['Q2991988', {}],
     ['Q205227', later], ['Q208037', later], ['Q187201', later],
   ];
@@ -45,10 +46,10 @@ export default function (ctx) {
   };
   const refs = (ns) => html` <small class="ui">${ns.map((n, i) => html`${i ? ', ' : ''}<a href="#note-${n}">note ${n}</a>`)}</small>`;
   const cell = (c, map) => { const k = Object.keys(map).find((n) => c.name_to_use.startsWith(n));
-    return k ? html`<td data-state="${map[k][0]}">${refs(map[k].slice(1))}</td>` : html`<td>${ph('not stated in a harvested file')}</td>`; };
+    return k && map[k][0] === OPEN ? html`<td>Accounts differ${refs(map[k].slice(1))}</td>` : k ? html`<td data-state="${map[k][0]}">${refs(map[k].slice(1))}</td>` : html`<td>${blank('we have no statement yet', 'no source we have says whether this church receives this council')}</td>`; };
 
   const main = html`${scroll('Councils and one creed, by church', html`<table class="wraps">
-<caption>Read down a column for one church. A sign stands only where a harvested record says so; the note gives its words. A dashed cell does not mean that a church refuses a council. It means that we hold no statement.</caption>
+<caption>Read down a column for one church. A sign stands only where a source says so; the note gives its words. “Accounts differ” means that sources do not agree. A dashed cell does not mean that a church refuses a council. It means that we have no statement.</caption>
 <thead><tr><th scope="col">Gathering</th>${churches.map((c) => html`<th scope="col">${c.name_to_use}</th>`)}</tr></thead>
 <tbody>${rows.map(([id, map]) => { const c = council(id); return html`<tr><th scope="row">${c.name_en}<br>${years(c)}</th>${churches.map((x) => cell(x, map))}</tr>`; })}
 <tr><th scope="row">Nicene Creed<br>381, as two files say</th>${churches.map((x) => cell(x, { Armenian: [R, 6] }))}</tr></tbody></table>`)}`;
@@ -65,7 +66,7 @@ ${said('record', 'Wikidata', html`<p>On the ${nic2.name_en}:</p>${quote(nic2.quo
   const rest = C.councils.filter((c) => !shown.has(c.id) && c.id !== 'Q17012765').sort((a, b) => parseInt(years(a), 10) - parseInt(years(b), 10));
   const TWO = { // the years in the description of a record and in its date field differ
     Q321032: 'One field says 1431–1445, another 1431–1449', Q1076411: 'One field says 1341–1368, another 1341–1351', Q190857: 'One field says 1869–1870, another gives 1871 as a second end' };
-  const restTable = scroll('Other councils in the records', html`<table class="wraps"><caption>Years as one record states them. No harvested file says which of the seven churches receive these.</caption>
+  const restTable = scroll('Other councils in the records', html`<table class="wraps"><caption>Years as one record states them. No file we hold says which of the seven churches receive these.</caption>
 <thead><tr><th scope="col">Gathering</th><th scope="col">Years, as stated</th><th scope="col">What the record calls it</th></tr></thead>
 <tbody>${rest.map((c) => html`<tr><th scope="row">${c.name_en}</th><td>${TWO[c.id] || years(c)}</td><td>${c.description_en}</td></tr>`)}</tbody></table>`);
 
@@ -78,19 +79,21 @@ ${said('record', 'Wikidata', html`<p>On the ${nic2.name_en}:</p>${quote(nic2.quo
     ['Westminster Confession of Faith', 'westminster_confession_of_faith.json', 'wcf-1646.json'], ['Westminster Larger Catechism', 'westminster_larger_catechism.json', 'wlc-1648.json'],
     ['Westminster Shorter Catechism', 'westminster_shorter_catechism.json', 'wsc-1648.json'], ['Keach’s Catechism', 'keachs_catechism.json', 'keach-1677.json'], ['1689 London Baptist Confession', 'london_baptist_1689.json', 'lbcf-1689.json'],
   ].sort((a, b) => a[0].localeCompare(b[0], 'en'));
-  const yr = ([, a, b]) => !a ? ph('year to come', 'two files differ by centuries; a scholar must decide') : String(Y(a)) === String(Y(b)) ? `${Y(a)}, in both files` : `One file says ${Y(a)}, another says ${Y(b)}`;
+  const yr = ([, a, b]) => !a ? ph('the year', 'two files differ by centuries; a scholar must decide') : String(Y(a)) === String(Y(b)) ? `${Y(a)}, in both files` : `One file says ${Y(a)}, another says ${Y(b)}`;
   const creeds = html`${scroll('Creeds and confessions', html`<table class="wraps"><caption>Creeds and confessions that stand in two collections of texts, with the year that each collection gives.</caption>
 <thead><tr><th scope="col">Text</th><th scope="col">Year</th><th scope="col">Churches that receive it</th></tr></thead>
-<tbody>${both.map((x) => html`<tr><th scope="row">${x[0]}</th><td>${yr(x)}</td><td>${x[0] === 'Nicene Creed' ? html`Armenian Apostolic Church, as a record of 1916 says (<a href="#note-6">note 6</a>). ` : ''}${ph(x[0] === 'Nicene Creed' ? 'others to come' : 'to come', 'not stated in a harvested file')}</td></tr>`)}</tbody></table>`)}
+<tbody>${both.map((x) => html`<tr><th scope="row">${x[0]}</th><td>${yr(x)}</td><td>${x[0] === 'Nicene Creed' ? html`Armenian Apostolic Church, as a record of 1916 says (<a href="#note-6">note 6</a>). ` : ''}${ph(x[0] === 'Nicene Creed' ? 'the other churches' : 'the churches', 'no source we have says which church receives this text')}</td></tr>`)}</tbody></table>`)}
 ${src({ title: 'Creeds.json and christian-standards, two collections of creeds as data', licence: 'mixed, stated text by text', checked: false })}
-<p>${ph('the texts to come', 'the Nicene Creed is said with and without one added word, the “Filioque”; which form a file holds must be checked first')}</p>`;
+<p>${ph('the texts', 'the Nicene Creed is said with and without one added word, the “Filioque”; which form a file holds must be checked first')}</p>`;
 
   const body = html`
 ${row(html`Gatherings<small>and partings</small>`, html`<h1>Gatherings and partings</h1>
-<p class="lede">Churches met in councils. Some received what a council said, and some did not. Read across for one council, and down for one church.</p>`, 'first')}
+<p class="lede">Churches met in councils. Some received what a council said, and some did not. Read across for one council, and down for one church.</p>
+<p>This question matters more to some churches than to others. A Kimbanguist or a Pentecostal reader might ask first about healing, baptism, the Spirit, or who may preach.</p>
+<p>${ph('a table like this one for healing, baptism, the Spirit, and who may preach', 'we have no statements of the churches on these questions yet')}</p>`, 'first')}
 ${row(html`Set beside<small>${rows.length} councils, 1 creed, ${churches.length} churches</small>`, main, 'full')}
 ${row(html`Notes<small>the words behind the signs</small>`, html`${notes.map((n, i) => html`<div id="note-${i + 1}"><p class="rub ui">Note ${i + 1}</p>${said(...n)}</div>`)}
-<p>All six are words about a church from outside it.</p>${own}`)}
+<p>All seven are words about a church from outside it.</p>${own}`)}
 ${row(html`Two rows without a sign`, html`
 <p>For the Second Council of Ephesus, one record marks a line as supported by the Oriental Orthodox churches and disputed by “Chalcedonian Christianity”. It does not say plainly that they receive the council, so no cell is filled.</p>${wd('Q170531', 'Council of Chalcedon')}
 <p>The Synod of Beth Lapat was a “council of the Church of the East”. That historical church is the common past of several churches, so the row is not given to one of them.</p>${wd('Q2991988', 'Synod of Beth Lapat')}`)}

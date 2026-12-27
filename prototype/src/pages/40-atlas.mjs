@@ -3,7 +3,7 @@ import { html, raw, row, page, said, figure, ph, src } from '../chrome.mjs';
 import { mapper, landPath } from '../../../../religions-engine/prototype-kit/map.mjs';
 import { tt, langName, wd, scroll, slug, otherScript, bodies, bodyName, placeNames, licence, az } from './00-words.mjs';
 
-const LAND = '/Volumes/LaCie/religion-museums/datasets/places/natural-earth/ne_110m_land.geojson';
+const LAND = new URL('../../content/land-110m.json', import.meta.url); // Natural Earth, public domain
 // Which side of its mark a name stands on, so that names near each other do not touch.
 const SIDE = { antioch: ['end', -8, -1], edessa: ['start', 8, 7], etchmiadzin: ['start', 8, -3], jerusalem: ['end', -8, 7], lalibela: ['start', 8, -2], 'addis-ababa': ['start', 8, 10], rome: ['end', -8, 4], lagos: ['end', -8, 4] };
 const SHORT = { 'Kodungallur (Cranganore) and Kottayam': 'Kodungallur, Kottayam', 'Jerusalem, with the Church of the Holy Sepulchre': 'Jerusalem', 'Antioch (Antakya)': 'Antioch', 'Edessa (Şanlıurfa)': 'Edessa', 'Etchmiadzin (Vagharshapat)': 'Etchmiadzin', 'Lagos (Nigeria)': 'Lagos' };
@@ -39,11 +39,11 @@ export default function (ctx) {
 </figure>`;
 
   const scripts = (p) => { const seen = new Set(); return placeNames(p).filter((n) => n.lang && n.lang !== 'ota' && n.r.id !== 'LOC1890BetaMa' && otherScript(n.text) && !/^(ܡܕܝܢܬܐ)$/.test(n.text) && !seen.has(n.text) && seen.add(n.text)); };
-  const counted = (f) => f.by_P140.length ? html`${bodies(f).map((b, i) => html`${i ? '; ' : ''}${bodyName(b)} ${b.items}`)}.` : html`none in our copy. That is a gap in the data, not a statement about the place.`;
+  const counted = (f) => f.by_P140.length ? html`${bodies(f).map((b, i) => html`${i ? '; ' : ''}${bodyName(b)} ${b.items}`)}.` : html`none on file. That is a gap in the data, not a statement about the place.`;
   const entry = (x) => html`<li id="${x.id}" data-place="${x.id}"><h2>${x.link ? html`<a href="${x.link}">${x.name}</a>` : x.name}</h2>
 ${scripts(x.p).length ? html`<p>${scripts(x.p).slice(0, 6).map((n, i) => html`${i ? ' · ' : ''}${tt(n.text, n.lang)}`)}</p>` : ''}
 ${x.name === 'Etchmiadzin' ? html`<p>The mark and the Armenian name are those of the cathedral.</p>` : ''}
-${x.at.church ? html`<p>The mark stands at one church: ${x.at.church}. ${ph('point of the town to come', 'no record of the town itself on file gives one')}</p>` : ''}
+${x.at.church ? html`<p>The mark stands at one church: ${x.at.church}. ${ph('the point of the town itself', 'no source we have gives one')}</p>` : ''}
 <p class="ui">Latitude ${x.at.lat.toFixed(2)}, longitude ${x.at.lon.toFixed(2)}</p>${recSrc(x.at.r)}
 <p>Churches in the data nearby: ${counted(x.p.churches_present_in_the_data)}</p>
 ${x.p.churches_present_Kottayam ? html`<p>Near Kottayam: ${counted(x.p.churches_present_Kottayam)} The mark on the map stands at Kodungallur; at this size the two would cover each other.</p>` : ''}
@@ -56,10 +56,10 @@ ${row(html`Atlas<small>${places.length} places</small>`, html`<h1>Atlas</h1>
 ${row(html`The map`, html`${drawing}
 <p class="note in">Choose a mark to go to its entry. With scripts you can come closer, and drag the map. The list below holds the same places. ${src({ title: 'Land: Natural Earth, 1:110 million', licence: 'public domain' })}</p>`, 'full')}
 ${row(html`The same places<small>A to Z</small>`, html`
-<p>The numbers count entries in our copy of Wikidata near each point: churches, but also some orders, dioceses and institutions. They do not count people. A church that is missing here proves nothing.</p>
+<p>The numbers count entries in Wikidata near each point: churches, but also some orders, dioceses and institutions. They do not count people. If a church is missing here, the data is not complete. It does not mean that the church is not there.</p>
 <ol class="plain places">${places.map(entry)}</ol>${src({ title: 'Counts of churches: Wikidata', licence: 'CC0 1.0', checked: false })}`)}
 </div>
-${row(html`Not here yet`, html`<p>${ph('more places to come', 'ten stand here to show the pattern; the Americas and Oceania have none yet')}</p>`)}`;
+${row(html`Not here yet`, html`<p>${ph('more places', 'ten stand here to show the pattern; the Americas and Oceania have none yet')}</p>`)}`;
 
   // ---------- Lalibela ----------
   const L = data.find((p) => p.place === 'Lalibela');
@@ -78,24 +78,24 @@ ${row(html`Not here yet`, html`<p>${ph('more places to come', 'ten stand here to
 ${row(html`Place<small>Ethiopia</small>`, html`<h1>Lalibela</h1><p class="lede">${tt('ላሊበላ፡', 'gez')}</p>`, 'first')}
 ${row(html`Seen`, figure(ctx.pictures.lalibela, { lazy: false }))}
 ${row(html`Churches there<small>as the data finds them</small>`, html`
-${scroll('Churches that the data finds at Lalibela', html`<table class="wraps"><caption>Every church that our copy of Wikidata names within 5 kilometres. ${found.by_P140.length === 1 ? 'It names one.' : ''} A church that is missing here proves nothing.</caption>
+${scroll('Churches that the data finds at Lalibela', html`<table class="wraps"><caption>Every church that Wikidata names within 5 kilometres. ${found.by_P140.length === 1 ? 'It names one.' : ''} If a church is missing here, the data is not complete.</caption>
 <thead><tr><th scope="col">Church</th><th scope="col">Buildings named</th><th scope="col">Point, latitude and longitude</th><th scope="col">Source</th></tr></thead>
 <tbody>${found.by_P140.map((b) => html`<tr><th scope="row"><a href="/churches/ethiopian-orthodox-tewahedo/">${b.label_en}</a></th><td>${b.examples.map((x) => html`<p>${x.name_en}</p>`)}</td>
 <td><p>Beta Māryām: ${mary.coordinates[0].latitude.toFixed(4)}, ${mary.coordinates[0].longitude.toFixed(4)}</p><p>Church of Saint George: ${george.coordinates.latitude.toFixed(4)}, ${george.coordinates.longitude.toFixed(4)}</p></td>
 <td>${b.examples.map((x) => wd(x.id))}${recSrc(mary)}</td></tr>`)}</tbody></table>`)}
-<p>${ph('other communities to come', 'the data names a church for a building; it does not say who lives and prays in the town')}</p>`)}
-${row(html`Names`, scroll('Names of Lalibela', html`<table class="wraps"><caption>The names in the records, each in the script of the record.</caption>
+<p>${ph('other communities', 'the data names a church for a building; it does not say who lives and prays in the town')}</p>`)}
+${row(html`Names`, scroll('Names of Lalibela', html`<table class="wraps"><caption>The names as our sources give them, each in the script of its source.</caption>
 <thead><tr><th scope="col">What is named</th><th scope="col">Name</th><th scope="col">In Latin letters</th><th scope="col">Language, as stated</th><th scope="col">Source</th></tr></thead>
 <tbody>${pairs.map((x) => html`<tr><th scope="row">${x.what}</th><td>${x.lang ? tt(x.text, x.lang) : x.text}</td><td>${x.roman || '–'}</td><td>${x.lang ? langName(x.lang) : 'not stated'}</td><td>${recSrc(x.r)}</td></tr>`)}</tbody></table>`))}
 ${row(html`Where`, html`<p>Latitude ${at.lat.toFixed(4)}, longitude ${at.lon.toFixed(4)}.</p>${recSrc(at.r)}<p><a href="/atlas/#lalibela">In the list of places</a></p>`)}
 ${row(html`To come`, html`<ul class="plain">
-<li>${ph('when the churches were cut, and by whom, to come', 'no content file states it; 69 article titles are listed and not yet read')}</li>
-<li>${ph('pilgrimage and worship today to come', 'no source from the church is harvested')}</li></ul>`)}`;
+<li>${ph('when the churches were cut, and by whom', 'we have the titles of 69 articles, and none is read yet')}</li>
+<li>${ph('pilgrimage and worship today', 'we have no source from the church yet')}</li></ul>`)}`;
 
   return {
     pages: {
       '/atlas/': () => page({ path: '/atlas/', title: 'Atlas', desc: 'Ten places on an equal-area map and in a list, with the churches that the data finds there.', body: landing }),
-      '/atlas/lalibela/': () => page({ path: '/atlas/lalibela/', title: 'Lalibela', desc: 'Lalibela in Ethiopia: its names in the records and the churches that the data finds there.', body: lalibela, crumb: [['/atlas/', 'Atlas']] }),
+      '/atlas/lalibela/': () => page({ path: '/atlas/lalibela/', title: 'Lalibela', desc: 'Lalibela in Ethiopia: its names and the churches that the data finds there.', body: lalibela, crumb: [['/atlas/', 'Atlas']] }),
     },
     records: places.filter((x) => x.name !== 'Jerusalem').map((x) => ({ url: x.link || `/atlas/#${x.id}`, title: x.name, kind: 'Place', desc: x.link ? '' : 'an entry in the atlas',
       names: [x.p.place, ...placeNames(x.p).flatMap((n) => [n.text, n.roman]).filter(Boolean)] })),
