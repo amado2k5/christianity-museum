@@ -1,0 +1,21 @@
+{
+ "about": "Statements and names of the stored Wikidata that this museum does not take, each with its reason (tools/ingest/lib/fixes.ts of the engine).",
+ "leftOut": [
+  ["Q128538", "Luke the Evangelist", "name", "የሉቃስ ወንጌል", "the Amharic label is the name of the Gospel of Luke, not of the person"],
+  ["Q334303", "St Augustine's Abbey", "P825", "Q8018", "the abbey in Canterbury is that of Augustine of Canterbury, not of Augustine of Hippo"],
+  ["Q334303", "St Augustine's Abbey", "P138", "Q8018", "the abbey in Canterbury is that of Augustine of Canterbury, not of Augustine of Hippo"]
+ ],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}

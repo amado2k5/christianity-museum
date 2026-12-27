@@ -1,0 +1,37 @@
+{
+ "about": "The offices and occupations that this museum adds to schema/values.json of the engine. Each is a name of the harvest of Wikidata. An occupation that names a church is printed as the plain work: the church of a person needs a statement of its own with a source.",
+ "office": {
+  "known": [
+   "Archbishop of Uppsala",
+   "Armenian Patriarch of Constantinople",
+   "Armenian Patriarch of Jerusalem",
+   "Bishop of London",
+   "Catholicos",
+   "Catholicos of All Armenians",
+   "Catholicos-Patriarch of All Georgia",
+   "Chaldean Catholic Patriarch of Babylon",
+   "Ecumenical Patriarch of Constantinople",
+   "Greek Orthodox Patriarch of Antioch",
+   "Moderator of the General Assembly of the Church of Scotland",
+   "Patriarch and Catholicos of Ethiopia",
+   "Patriarch of the Eritrean Tewahedo Orthodox Church",
+   "Pope",
+   "Pope of the Coptic Orthodox Church",
+   "Supreme Bishop",
+   "Syriac Patriarch of Antioch"
+  ]
+ },
+ "occupation": {
+  "known": [
+   "pastor"
+  ],
+  "as": {
+   "Pope of the Coptic Orthodox Church": "patriarch",
+   "bishop of the Old Catholic Church": "bishop",
+   "Basilian monks": "monk"
+  },
+  "out": {
+   "Pope": "an office, not an occupation"
+  }
+ }
+}

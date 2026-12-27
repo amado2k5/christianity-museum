@@ -1,0 +1,5217 @@
+{
+ "v": 1,
+ "about": "What tools/ingest/wikidata-choose.ts asks for each row of the must-have list (`wanted` of schema/gaps.json). All conditions of a row must hold: a church that the item names (with a source or without: the choice is no statement), a type, an order, an occupation, an office, a country, the years. \"take\" names items that the row is known by; they come first. The names were read as those of ingest/wikidata.json were; those of the countries are the names of Natural Earth.",
+ "targets": {
+  "person": 500,
+  "monument": 200,
+  "event": 100
+ },
+ "woman": "Q6581072",
+ "man": "Q6581097",
+ "work": [
+  [
+   "Q250867",
+   "Catholic priest"
+  ],
+  [
+   "Q611644",
+   "Catholic bishop"
+  ],
+  [
+   "Q1234713",
+   "theologian"
+  ],
+  [
+   "Q49476",
+   "archbishop"
+  ],
+  [
+   "Q29182",
+   "bishop"
+  ],
+  [
+   "Q831474",
+   "presbyter"
+  ],
+  [
+   "Q19340487",
+   "Eastern Orthodox priest"
+  ],
+  [
+   "Q98833890",
+   "Catholic theologian"
+  ],
+  [
+   "Q219477",
+   "missionary"
+  ],
+  [
+   "Q1423891",
+   "Christian minister"
+  ],
+  [
+   "Q191808",
+   "nun"
+  ],
+  [
+   "Q42603",
+   "priest"
+  ],
+  [
+   "Q25393460",
+   "Catholic deacon"
+  ],
+  [
+   "Q171692",
+   "patriarch"
+  ],
+  [
+   "Q733786",
+   "monk"
+  ],
+  [
+   "Q432386",
+   "preacher"
+  ],
+  [
+   "Q152002",
+   "pastor"
+  ],
+  [
+   "Q2259532",
+   "cleric"
+  ],
+  [
+   "Q3409375",
+   "Anglican priest"
+  ],
+  [
+   "Q98833883",
+   "Protestant theologian"
+  ],
+  [
+   "Q161944",
+   "deacon"
+  ],
+  [
+   "Q28146366",
+   "Christian nun"
+  ],
+  [
+   "Q12328016",
+   "mystic"
+  ],
+  [
+   "Q1743122",
+   "church historian"
+  ],
+  [
+   "Q24262584",
+   "Bible translator"
+  ],
+  [
+   "Q548320",
+   "friar"
+  ],
+  [
+   "Q189854",
+   "metropolitan"
+  ],
+  [
+   "Q189829",
+   "hermit"
+  ],
+  [
+   "Q619896",
+   "Catholicos"
+  ]
+ ],
+ "leave": [
+  [
+   "Q3498880",
+   "Sixth Buddhist council",
+   "a council of Buddhists with the type of a church council"
+  ],
+  [
+   "Q67934586",
+   "2017 New Power Party Schism",
+   "a split of a party"
+  ],
+  [
+   "Q3508860",
+   "Synod of Chanforan",
+   "a meeting; the item is typed as a monument too"
+  ],
+  [
+   "Q104419518",
+   "Romanian Orthodox church building",
+   "a type of building"
+  ],
+  [
+   "Q10299959",
+   "Christian Congregational Church of Samoa",
+   "a church of many congregations"
+  ],
+  [
+   "Q16178058",
+   "Pasundan Christian Church",
+   "a church of many congregations"
+  ],
+  [
+   "Q2285800",
+   "Indonesia Christian Church",
+   "a church of many congregations"
+  ],
+  [
+   "Q5879",
+   "Johann Wolfgang von Goethe",
+   "a poet; the item counts theology among fourteen kinds of work"
+  ],
+  [
+   "Q238261",
+   "Saint Sarah",
+   "a figure of legend; the item gives a century for the life"
+  ]
+ ],
+ "regions": [
+  [
+   "west-asia",
+   [
+    [
+     "Q43",
+     "Turkey"
+    ],
+    [
+     "Q858",
+     "Syria"
+    ],
+    [
+     "Q822",
+     "Lebanon"
+    ],
+    [
+     "Q810",
+     "Jordan"
+    ],
+    [
+     "Q801",
+     "Israel"
+    ],
+    [
+     "Q23792",
+     "Palestine"
+    ],
+    [
+     "Q796",
+     "Iraq"
+    ],
+    [
+     "Q794",
+     "Iran"
+    ],
+    [
+     "Q851",
+     "Saudi Arabia"
+    ],
+    [
+     "Q805",
+     "Yemen"
+    ],
+    [
+     "Q817",
+     "Kuwait"
+    ],
+    [
+     "Q846",
+     "Qatar"
+    ],
+    [
+     "Q878",
+     "United Arab Emirates"
+    ],
+    [
+     "Q842",
+     "Oman"
+    ],
+    [
+     "Q398",
+     "Bahrain"
+    ],
+    [
+     "Q219060",
+     "Palestine (state)"
+    ],
+    [
+     "Q12560",
+     "Ottoman Empire"
+    ]
+   ]
+  ],
+  [
+   "egypt-nubia-the-horn",
+   [
+    [
+     "Q79",
+     "Egypt"
+    ],
+    [
+     "Q1049",
+     "Sudan"
+    ],
+    [
+     "Q115",
+     "Ethiopia"
+    ],
+    [
+     "Q986",
+     "Eritrea"
+    ],
+    [
+     "Q977",
+     "Djibouti"
+    ],
+    [
+     "Q1045",
+     "Somalia"
+    ]
+   ]
+  ],
+  [
+   "north-africa",
+   [
+    [
+     "Q948",
+     "Tunisia"
+    ],
+    [
+     "Q262",
+     "Algeria"
+    ],
+    [
+     "Q1028",
+     "Morocco"
+    ],
+    [
+     "Q1016",
+     "Libya"
+    ]
+   ]
+  ],
+  [
+   "the-caucasus",
+   [
+    [
+     "Q399",
+     "Armenia"
+    ],
+    [
+     "Q230",
+     "Georgia"
+    ],
+    [
+     "Q227",
+     "Azerbaijan"
+    ]
+   ]
+  ],
+  [
+   "byzantium-and-the-balkans",
+   [
+    [
+     "Q41",
+     "Greece"
+    ],
+    [
+     "Q229",
+     "Cyprus"
+    ],
+    [
+     "Q222",
+     "Albania"
+    ],
+    [
+     "Q221",
+     "North Macedonia"
+    ],
+    [
+     "Q403",
+     "Serbia"
+    ],
+    [
+     "Q236",
+     "Montenegro"
+    ],
+    [
+     "Q1246",
+     "Kosovo"
+    ],
+    [
+     "Q225",
+     "Bosnia and Herzegovina"
+    ],
+    [
+     "Q219",
+     "Bulgaria"
+    ],
+    [
+     "Q218",
+     "Romania"
+    ],
+    [
+     "Q12544",
+     "Byzantine Empire"
+    ]
+   ]
+  ],
+  [
+   "the-slavic-world",
+   [
+    [
+     "Q159",
+     "Russia"
+    ],
+    [
+     "Q212",
+     "Ukraine"
+    ],
+    [
+     "Q184",
+     "Belarus"
+    ],
+    [
+     "Q36",
+     "Poland"
+    ],
+    [
+     "Q213",
+     "Czech Republic"
+    ],
+    [
+     "Q214",
+     "Slovakia"
+    ],
+    [
+     "Q215",
+     "Slovenia"
+    ],
+    [
+     "Q224",
+     "Croatia"
+    ],
+    [
+     "Q34266",
+     "Russian Empire"
+    ],
+    [
+     "Q186096",
+     "Tsardom of Russia"
+    ],
+    [
+     "Q15180",
+     "Soviet Union"
+    ]
+   ]
+  ],
+  [
+   "western-and-northern-europe",
+   [
+    [
+     "Q40",
+     "Austria"
+    ],
+    [
+     "Q31",
+     "Belgium"
+    ],
+    [
+     "Q142",
+     "France"
+    ],
+    [
+     "Q183",
+     "Germany"
+    ],
+    [
+     "Q347",
+     "Liechtenstein"
+    ],
+    [
+     "Q32",
+     "Luxembourg"
+    ],
+    [
+     "Q235",
+     "Monaco"
+    ],
+    [
+     "Q55",
+     "Netherlands"
+    ],
+    [
+     "Q39",
+     "Switzerland"
+    ],
+    [
+     "Q35",
+     "Denmark"
+    ],
+    [
+     "Q191",
+     "Estonia"
+    ],
+    [
+     "Q4628",
+     "Faroe Islands"
+    ],
+    [
+     "Q33",
+     "Finland"
+    ],
+    [
+     "Q25230",
+     "Guernsey"
+    ],
+    [
+     "Q189",
+     "Iceland"
+    ],
+    [
+     "Q27",
+     "Ireland"
+    ],
+    [
+     "Q9676",
+     "Isle of Man"
+    ],
+    [
+     "Q785",
+     "Jersey"
+    ],
+    [
+     "Q211",
+     "Latvia"
+    ],
+    [
+     "Q37",
+     "Lithuania"
+    ],
+    [
+     "Q20",
+     "Norway"
+    ],
+    [
+     "Q34",
+     "Sweden"
+    ],
+    [
+     "Q145",
+     "United Kingdom"
+    ],
+    [
+     "Q5689",
+     "Åland"
+    ],
+    [
+     "Q38",
+     "Italy"
+    ],
+    [
+     "Q29",
+     "Spain"
+    ],
+    [
+     "Q45",
+     "Portugal"
+    ],
+    [
+     "Q28",
+     "Hungary"
+    ],
+    [
+     "Q233",
+     "Malta"
+    ],
+    [
+     "Q237",
+     "Vatican City"
+    ],
+    [
+     "Q217",
+     "Moldova"
+    ]
+   ]
+  ],
+  [
+   "central-asia-and-china",
+   [
+    [
+     "Q232",
+     "Kazakhstan"
+    ],
+    [
+     "Q813",
+     "Kyrgyzstan"
+    ],
+    [
+     "Q863",
+     "Tajikistan"
+    ],
+    [
+     "Q874",
+     "Turkmenistan"
+    ],
+    [
+     "Q265",
+     "Uzbekistan"
+    ],
+    [
+     "Q148",
+     "People's Republic of China"
+    ],
+    [
+     "Q711",
+     "Mongolia"
+    ],
+    [
+     "Q865",
+     "Taiwan"
+    ],
+    [
+     "Q8646",
+     "Hong Kong"
+    ],
+    [
+     "Q14773",
+     "Macau"
+    ]
+   ]
+  ],
+  [
+   "india-and-sri-lanka",
+   [
+    [
+     "Q668",
+     "India"
+    ],
+    [
+     "Q854",
+     "Sri Lanka"
+    ],
+    [
+     "Q843",
+     "Pakistan"
+    ],
+    [
+     "Q902",
+     "Bangladesh"
+    ],
+    [
+     "Q837",
+     "Nepal"
+    ]
+   ]
+  ],
+  [
+   "japan-and-korea",
+   [
+    [
+     "Q17",
+     "Japan"
+    ],
+    [
+     "Q884",
+     "South Korea"
+    ],
+    [
+     "Q423",
+     "North Korea"
+    ]
+   ]
+  ],
+  [
+   "southeast-asia",
+   [
+    [
+     "Q921",
+     "Brunei"
+    ],
+    [
+     "Q424",
+     "Cambodia"
+    ],
+    [
+     "Q574",
+     "East Timor"
+    ],
+    [
+     "Q252",
+     "Indonesia"
+    ],
+    [
+     "Q819",
+     "Laos"
+    ],
+    [
+     "Q833",
+     "Malaysia"
+    ],
+    [
+     "Q836",
+     "Myanmar"
+    ],
+    [
+     "Q928",
+     "Philippines"
+    ],
+    [
+     "Q334",
+     "Singapore"
+    ],
+    [
+     "Q869",
+     "Thailand"
+    ],
+    [
+     "Q881",
+     "Vietnam"
+    ]
+   ]
+  ],
+  [
+   "latin-america-and-the-caribbean",
+   [
+    [
+     "Q242",
+     "Belize"
+    ],
+    [
+     "Q800",
+     "Costa Rica"
+    ],
+    [
+     "Q792",
+     "El Salvador"
+    ],
+    [
+     "Q774",
+     "Guatemala"
+    ],
+    [
+     "Q783",
+     "Honduras"
+    ],
+    [
+     "Q96",
+     "Mexico"
+    ],
+    [
+     "Q811",
+     "Nicaragua"
+    ],
+    [
+     "Q804",
+     "Panama"
+    ],
+    [
+     "Q414",
+     "Argentina"
+    ],
+    [
+     "Q750",
+     "Bolivia"
+    ],
+    [
+     "Q155",
+     "Brazil"
+    ],
+    [
+     "Q298",
+     "Chile"
+    ],
+    [
+     "Q739",
+     "Colombia"
+    ],
+    [
+     "Q736",
+     "Ecuador"
+    ],
+    [
+     "Q9648",
+     "Falkland Islands"
+    ],
+    [
+     "Q734",
+     "Guyana"
+    ],
+    [
+     "Q733",
+     "Paraguay"
+    ],
+    [
+     "Q419",
+     "Peru"
+    ],
+    [
+     "Q730",
+     "Suriname"
+    ],
+    [
+     "Q77",
+     "Uruguay"
+    ],
+    [
+     "Q717",
+     "Venezuela"
+    ],
+    [
+     "Q25228",
+     "Anguilla"
+    ],
+    [
+     "Q781",
+     "Antigua and Barbuda"
+    ],
+    [
+     "Q21203",
+     "Aruba"
+    ],
+    [
+     "Q244",
+     "Barbados"
+    ],
+    [
+     "Q25305",
+     "British Virgin Islands"
+    ],
+    [
+     "Q5785",
+     "Cayman Islands"
+    ],
+    [
+     "Q241",
+     "Cuba"
+    ],
+    [
+     "Q25279",
+     "Curaçao"
+    ],
+    [
+     "Q784",
+     "Dominica"
+    ],
+    [
+     "Q786",
+     "Dominican Republic"
+    ],
+    [
+     "Q769",
+     "Grenada"
+    ],
+    [
+     "Q790",
+     "Haiti"
+    ],
+    [
+     "Q766",
+     "Jamaica"
+    ],
+    [
+     "Q13353",
+     "Montserrat"
+    ],
+    [
+     "Q1183",
+     "Puerto Rico"
+    ],
+    [
+     "Q25362",
+     "Saint Barthélemy"
+    ],
+    [
+     "Q763",
+     "Saint Kitts and Nevis"
+    ],
+    [
+     "Q760",
+     "Saint Lucia"
+    ],
+    [
+     "Q126125",
+     "Saint Martin"
+    ],
+    [
+     "Q757",
+     "Saint Vincent and the Grenadines"
+    ],
+    [
+     "Q26273",
+     "Sint Maarten"
+    ],
+    [
+     "Q778",
+     "The Bahamas"
+    ],
+    [
+     "Q754",
+     "Trinidad and Tobago"
+    ],
+    [
+     "Q18221",
+     "Turks and Caicos Islands"
+    ],
+    [
+     "Q11703",
+     "United States Virgin Islands"
+    ]
+   ]
+  ],
+  [
+   "north-america-with-indigenous-and-black-churches",
+   [
+    [
+     "Q30",
+     "United States of America"
+    ],
+    [
+     "Q16",
+     "Canada"
+    ],
+    [
+     "Q223",
+     "Greenland"
+    ]
+   ]
+  ],
+  [
+   "sub-saharan-africa",
+   [
+    [
+     "Q962",
+     "Benin"
+    ],
+    [
+     "Q965",
+     "Burkina Faso"
+    ],
+    [
+     "Q1011",
+     "Cape Verde"
+    ],
+    [
+     "Q117",
+     "Ghana"
+    ],
+    [
+     "Q1006",
+     "Guinea"
+    ],
+    [
+     "Q1007",
+     "Guinea-Bissau"
+    ],
+    [
+     "Q1008",
+     "Ivory Coast"
+    ],
+    [
+     "Q1014",
+     "Liberia"
+    ],
+    [
+     "Q912",
+     "Mali"
+    ],
+    [
+     "Q1025",
+     "Mauritania"
+    ],
+    [
+     "Q1032",
+     "Niger"
+    ],
+    [
+     "Q1033",
+     "Nigeria"
+    ],
+    [
+     "Q34497",
+     "Saint Helena"
+    ],
+    [
+     "Q1041",
+     "Senegal"
+    ],
+    [
+     "Q1044",
+     "Sierra Leone"
+    ],
+    [
+     "Q1005",
+     "The Gambia"
+    ],
+    [
+     "Q945",
+     "Togo"
+    ],
+    [
+     "Q916",
+     "Angola"
+    ],
+    [
+     "Q1009",
+     "Cameroon"
+    ],
+    [
+     "Q929",
+     "Central African Republic"
+    ],
+    [
+     "Q657",
+     "Chad"
+    ],
+    [
+     "Q974",
+     "Democratic Republic of the Congo"
+    ],
+    [
+     "Q983",
+     "Equatorial Guinea"
+    ],
+    [
+     "Q1000",
+     "Gabon"
+    ],
+    [
+     "Q971",
+     "Republic of the Congo"
+    ],
+    [
+     "Q1039",
+     "São Tomé and Príncipe"
+    ],
+    [
+     "Q963",
+     "Botswana"
+    ],
+    [
+     "Q1050",
+     "Eswatini"
+    ],
+    [
+     "Q1013",
+     "Lesotho"
+    ],
+    [
+     "Q1030",
+     "Namibia"
+    ],
+    [
+     "Q258",
+     "South Africa"
+    ],
+    [
+     "Q954",
+     "Zimbabwe"
+    ],
+    [
+     "Q953",
+     "Zambia"
+    ],
+    [
+     "Q1036",
+     "Uganda"
+    ],
+    [
+     "Q924",
+     "Tanzania"
+    ],
+    [
+     "Q958",
+     "South Sudan"
+    ],
+    [
+     "Q1037",
+     "Rwanda"
+    ],
+    [
+     "Q1029",
+     "Mozambique"
+    ],
+    [
+     "Q1027",
+     "Mauritius"
+    ],
+    [
+     "Q1020",
+     "Malawi"
+    ],
+    [
+     "Q1019",
+     "Madagascar"
+    ],
+    [
+     "Q114",
+     "Kenya"
+    ],
+    [
+     "Q967",
+     "Burundi"
+    ],
+    [
+     "Q1042",
+     "Seychelles"
+    ]
+   ]
+  ],
+  [
+   "oceania",
+   [
+    [
+     "Q712",
+     "Fiji"
+    ],
+    [
+     "Q33788",
+     "New Caledonia"
+    ],
+    [
+     "Q691",
+     "Papua New Guinea"
+    ],
+    [
+     "Q685",
+     "Solomon Islands"
+    ],
+    [
+     "Q686",
+     "Vanuatu"
+    ],
+    [
+     "Q702",
+     "Federated States of Micronesia"
+    ],
+    [
+     "Q16635",
+     "Guam"
+    ],
+    [
+     "Q710",
+     "Kiribati"
+    ],
+    [
+     "Q709",
+     "Marshall Islands"
+    ],
+    [
+     "Q697",
+     "Nauru"
+    ],
+    [
+     "Q16644",
+     "Northern Mariana Islands"
+    ],
+    [
+     "Q695",
+     "Palau"
+    ],
+    [
+     "Q16641",
+     "American Samoa"
+    ],
+    [
+     "Q26988",
+     "Cook Islands"
+    ],
+    [
+     "Q30971",
+     "French Polynesia"
+    ],
+    [
+     "Q34020",
+     "Niue"
+    ],
+    [
+     "Q35672",
+     "Pitcairn Islands"
+    ],
+    [
+     "Q683",
+     "Samoa"
+    ],
+    [
+     "Q678",
+     "Tonga"
+    ],
+    [
+     "Q672",
+     "Tuvalu"
+    ],
+    [
+     "Q35555",
+     "Wallis and Futuna"
+    ],
+    [
+     "Q133888",
+     "Ashmore and Cartier Islands"
+    ],
+    [
+     "Q408",
+     "Australia"
+    ],
+    [
+     "Q664",
+     "New Zealand"
+    ],
+    [
+     "Q31057",
+     "Norfolk Island"
+    ]
+   ]
+  ]
+ ],
+ "rows": [
+  {
+   "row": "family/eastern-orthodox/constantinople-alexandria-antioch-jerusalem",
+   "churches": [
+    [
+     "Q211004",
+     "Ecumenical Patriarchate of Constantinople"
+    ],
+    [
+     "Q251268",
+     "Greek Orthodox Patriarchate of Alexandria"
+    ],
+    [
+     "Q323301",
+     "Eastern Orthodox Patriarchate of Antioch"
+    ],
+    [
+     "Q632602",
+     "Greek Orthodox Patriarchate of Jerusalem"
+    ],
+    [
+     "Q35032",
+     "Eastern Orthodox Church"
+    ],
+    [
+     "Q3333484",
+     "Eastern Orthodoxy"
+    ]
+   ],
+   "countries": [
+    [
+     "Q43",
+     "Turkey"
+    ],
+    [
+     "Q858",
+     "Syria"
+    ],
+    [
+     "Q822",
+     "Lebanon"
+    ],
+    [
+     "Q810",
+     "Jordan"
+    ],
+    [
+     "Q801",
+     "Israel"
+    ],
+    [
+     "Q23792",
+     "Palestine"
+    ],
+    [
+     "Q796",
+     "Iraq"
+    ],
+    [
+     "Q794",
+     "Iran"
+    ],
+    [
+     "Q851",
+     "Saudi Arabia"
+    ],
+    [
+     "Q805",
+     "Yemen"
+    ],
+    [
+     "Q817",
+     "Kuwait"
+    ],
+    [
+     "Q846",
+     "Qatar"
+    ],
+    [
+     "Q878",
+     "United Arab Emirates"
+    ],
+    [
+     "Q842",
+     "Oman"
+    ],
+    [
+     "Q398",
+     "Bahrain"
+    ],
+    [
+     "Q219060",
+     "Palestine (state)"
+    ],
+    [
+     "Q12560",
+     "Ottoman Empire"
+    ],
+    [
+     "Q79",
+     "Egypt"
+    ],
+    [
+     "Q41",
+     "Greece"
+    ],
+    [
+     "Q12544",
+     "Byzantine Empire"
+    ]
+   ],
+   "take": [
+    [
+     "Q187702",
+     "Church of the Holy Sepulchre"
+    ],
+    [
+     "Q194504",
+     "Church of the Nativity"
+    ],
+    [
+     "Q133331",
+     "First Council of Nicaea"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/russia-serbia-romania-bulgaria-georgia-cyprus-greece",
+   "churches": [
+    [
+     "Q60995",
+     "Russian Orthodox Church"
+    ],
+    [
+     "Q188814",
+     "Serbian Orthodox Church"
+    ],
+    [
+     "Q181901",
+     "Romanian Orthodox Church"
+    ],
+    [
+     "Q242758",
+     "Bulgarian Orthodox Church"
+    ],
+    [
+     "Q192173",
+     "Georgian Orthodox Church"
+    ],
+    [
+     "Q59776",
+     "Church of Cyprus"
+    ],
+    [
+     "Q59778",
+     "Church of Greece"
+    ],
+    [
+     "Q323819",
+     "Albanian Orthodox Church"
+    ],
+    [
+     "Q463406",
+     "Polish Orthodox Church"
+    ],
+    [
+     "Q475683",
+     "Orthodox Church of the Czech Lands and Slovakia"
+    ]
+   ],
+   "take": [
+    [
+     "Q748910",
+     "Dormition Cathedral"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/ukraine-with-its-present-divisions-told-by",
+   "churches": [
+    [
+     "Q59493657",
+     "Orthodox Church of Ukraine"
+    ],
+    [
+     "Q752474",
+     "Ukrainian Orthodox Church (Moscow Patriarchate)"
+    ],
+    [
+     "Q785264",
+     "Ukrainian Autocephalous Orthodox Church"
+    ],
+    [
+     "Q389676",
+     "Ukrainian Orthodox Church – Kyiv Patriarchate"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/finland-estonia-japan-africa",
+   "churches": [
+    [
+     "Q752470",
+     "Finnish Orthodox Church"
+    ],
+    [
+     "Q744826",
+     "Estonian Apostolic Orthodox Church"
+    ],
+    [
+     "Q255670",
+     "Orthodox Church in Japan (Moscow Patriarchate)"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/the-orthodox-in-america",
+   "churches": [
+    [
+     "Q694002",
+     "Orthodox Church in America"
+    ],
+    [
+     "Q2860128",
+     "Antiochian Orthodox Christian Archdiocese of North America"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/old-believers",
+   "churches": [
+    [
+     "Q223710",
+     "Old Believers"
+    ],
+    [
+     "Q444444",
+     "Pomorian Old-Orthodox Church"
+    ],
+    [
+     "Q778464",
+     "Edinoverie"
+    ]
+   ],
+   "take": [
+    [
+     "Q6964481",
+     "Raskol"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/old-believers",
+   "types": [
+    [
+     "Q27055636",
+     "Old Believers church"
+    ]
+   ],
+   "classes": [
+    "monument"
+   ]
+  },
+  {
+   "row": "family/eastern-orthodox/mount-athos-and-sinai",
+   "take": [
+    [
+     "Q546516",
+     "Great Lavra"
+    ],
+    [
+     "Q849914",
+     "Hilandar"
+    ]
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/coptic",
+   "churches": [
+    [
+     "Q198998",
+     "Coptic Orthodox Church"
+    ]
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/coptic",
+   "types": [
+    [
+     "Q105451421",
+     "Coptic Orthodox church building"
+    ]
+   ],
+   "classes": [
+    "monument"
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/ethiopian-tewahedo",
+   "churches": [
+    [
+     "Q179829",
+     "Ethiopian Orthodox Tewahedo Church"
+    ]
+   ],
+   "take": [
+    [
+     "Q2599114",
+     "Holy Trinity Cathedral"
+    ],
+    [
+     "Q2900053",
+     "Bete Maryam"
+    ]
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/eritrean-tewahedo",
+   "churches": [
+    [
+     "Q844083",
+     "Eritrean Orthodox Tewahedo Church"
+    ]
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/armenian-apostolic-etchmiadzin-and-cilicia",
+   "churches": [
+    [
+     "Q683724",
+     "Armenian Apostolic Church"
+    ],
+    [
+     "Q693678",
+     "Holy See of Cilicia"
+    ]
+   ],
+   "take": [
+    [
+     "Q1294648",
+     "Etchmiadzin Cathedral"
+    ],
+    [
+     "Q499285",
+     "Geghard"
+    ],
+    [
+     "Q3477024",
+     "Second Council of Dvin"
+    ],
+    [
+     "Q20509601",
+     "First Council of Dvin"
+    ],
+    [
+     "Q121009728",
+     "Council of Hromkla"
+    ]
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/syriac-orthodox",
+   "churches": [
+    [
+     "Q210540",
+     "Syriac Orthodox Church"
+    ],
+    [
+     "Q2376576",
+     "Syriac Orthodox Church of Germany"
+    ]
+   ],
+   "take": [
+    [
+     "Q1434981",
+     "Mor Gabriel Monastery"
+    ],
+    [
+     "Q2062054",
+     "Mar Mattai monastery"
+    ]
+   ]
+  },
+  {
+   "row": "family/oriental-orthodox/malankara-orthodox-syrian-and-the-jacobite-syrian",
+   "churches": [
+    [
+     "Q532662",
+     "Malankara Orthodox Syrian Church"
+    ],
+    [
+     "Q1077454",
+     "Jacobite Syrian Christian Church"
+    ],
+    [
+     "Q1388476",
+     "Malabar Independent Syrian Church"
+    ],
+    [
+     "Q1827463",
+     "Mar Thoma Syrian Church"
+    ],
+    [
+     "Q648601",
+     "Saint Thomas Christians"
+    ]
+   ]
+  },
+  {
+   "row": "family/church-of-the-east/assyrian-church-of-the-east",
+   "churches": [
+    [
+     "Q203179",
+     "Assyrian Church of the East"
+    ],
+    [
+     "Q989799",
+     "Church of the East"
+    ]
+   ],
+   "take": [
+    [
+     "Q1475704",
+     "Rabban Hormizd Monastery"
+    ],
+    [
+     "Q1258842",
+     "Council of Seleucia-Ctesiphon"
+    ],
+    [
+     "Q7431496",
+     "Schism of 1552"
+    ]
+   ]
+  },
+  {
+   "row": "family/church-of-the-east/ancient-church-of-the-east",
+   "churches": [
+    [
+     "Q435787",
+     "Ancient Church of the East"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-catholic/maronite-melkite-chaldean-syriac-catholic-armenian-catholic",
+   "churches": [
+    [
+     "Q64900",
+     "Maronite Church"
+    ],
+    [
+     "Q64885",
+     "Melkite Greek Catholic Church"
+    ],
+    [
+     "Q64868",
+     "Chaldean Catholic Church"
+    ],
+    [
+     "Q755970",
+     "Syriac Catholic Church"
+    ],
+    [
+     "Q64842",
+     "Armenian Catholic Church"
+    ],
+    [
+     "Q49378",
+     "Coptic Catholic Church"
+    ],
+    [
+     "Q64849",
+     "Ethiopian Catholic Church"
+    ],
+    [
+     "Q18813575",
+     "Eritrean Catholic Church"
+    ],
+    [
+     "Q64871",
+     "Syro-Malabar Church"
+    ],
+    [
+     "Q256178",
+     "Syro-Malankara Catholic Church"
+    ]
+   ],
+   "take": [
+    [
+     "Q121190002",
+     "Synod of Qarqafe"
+    ]
+   ]
+  },
+  {
+   "row": "family/eastern-catholic/maronite-melkite-chaldean-syriac-catholic-armenian-catholic",
+   "churches": [
+    [
+     "Q472189",
+     "Ukrainian Greek Catholic Church"
+    ],
+    [
+     "Q657390",
+     "Ruthenian Greek Catholic Church"
+    ],
+    [
+     "Q856349",
+     "Romanian Greek Catholic Church"
+    ],
+    [
+     "Q911398",
+     "Slovak Greek Catholic Church"
+    ],
+    [
+     "Q950310",
+     "Hungarian Greek Catholic Church"
+    ],
+    [
+     "Q846093",
+     "Italo-Albanian Catholic Church"
+    ],
+    [
+     "Q792212",
+     "Belarusian Greek Catholic Church"
+    ],
+    [
+     "Q2664136",
+     "Bulgarian Greek Catholic Church"
+    ],
+    [
+     "Q64852",
+     "Russian Greek Catholic Church"
+    ]
+   ],
+   "take": [
+    [
+     "Q9350363",
+     "Synod of Zamość"
+    ],
+    [
+     "Q3508858",
+     "Alba Iulia Synod"
+    ]
+   ]
+  },
+  {
+   "row": "family/latin-catholic/the-papacy",
+   "offices": [
+    [
+     "Q19546",
+     "Pope"
+    ]
+   ],
+   "classes": [
+    "person"
+   ]
+  },
+  {
+   "row": "family/latin-catholic/the-papacy",
+   "take": [
+    [
+     "Q12512",
+     "St. Peter's Basilica"
+    ],
+    [
+     "Q84090",
+     "Archbasilica of Saint John Lateran"
+    ],
+    [
+     "Q666536",
+     "2005 conclave"
+    ]
+   ]
+  },
+  {
+   "row": "family/latin-catholic/monastic-and-mendicant-orders-womens-orders-among",
+   "orders": "any"
+  },
+  {
+   "row": "family/latin-catholic/catholic-africa-asia-latin-america-and-oceania",
+   "churches": [
+    [
+     "Q9592",
+     "Catholic Church"
+    ],
+    [
+     "Q597526",
+     "Latin Church"
+    ],
+    [
+     "Q1841",
+     "Catholicism"
+    ]
+   ],
+   "countries": [
+    [
+     "Q79",
+     "Egypt"
+    ],
+    [
+     "Q1049",
+     "Sudan"
+    ],
+    [
+     "Q115",
+     "Ethiopia"
+    ],
+    [
+     "Q986",
+     "Eritrea"
+    ],
+    [
+     "Q977",
+     "Djibouti"
+    ],
+    [
+     "Q1045",
+     "Somalia"
+    ],
+    [
+     "Q232",
+     "Kazakhstan"
+    ],
+    [
+     "Q813",
+     "Kyrgyzstan"
+    ],
+    [
+     "Q863",
+     "Tajikistan"
+    ],
+    [
+     "Q874",
+     "Turkmenistan"
+    ],
+    [
+     "Q265",
+     "Uzbekistan"
+    ],
+    [
+     "Q148",
+     "People's Republic of China"
+    ],
+    [
+     "Q711",
+     "Mongolia"
+    ],
+    [
+     "Q865",
+     "Taiwan"
+    ],
+    [
+     "Q8646",
+     "Hong Kong"
+    ],
+    [
+     "Q14773",
+     "Macau"
+    ],
+    [
+     "Q668",
+     "India"
+    ],
+    [
+     "Q854",
+     "Sri Lanka"
+    ],
+    [
+     "Q843",
+     "Pakistan"
+    ],
+    [
+     "Q902",
+     "Bangladesh"
+    ],
+    [
+     "Q837",
+     "Nepal"
+    ],
+    [
+     "Q17",
+     "Japan"
+    ],
+    [
+     "Q884",
+     "South Korea"
+    ],
+    [
+     "Q423",
+     "North Korea"
+    ],
+    [
+     "Q921",
+     "Brunei"
+    ],
+    [
+     "Q424",
+     "Cambodia"
+    ],
+    [
+     "Q574",
+     "East Timor"
+    ],
+    [
+     "Q252",
+     "Indonesia"
+    ],
+    [
+     "Q819",
+     "Laos"
+    ],
+    [
+     "Q833",
+     "Malaysia"
+    ],
+    [
+     "Q836",
+     "Myanmar"
+    ],
+    [
+     "Q928",
+     "Philippines"
+    ],
+    [
+     "Q334",
+     "Singapore"
+    ],
+    [
+     "Q869",
+     "Thailand"
+    ],
+    [
+     "Q881",
+     "Vietnam"
+    ],
+    [
+     "Q242",
+     "Belize"
+    ],
+    [
+     "Q800",
+     "Costa Rica"
+    ],
+    [
+     "Q792",
+     "El Salvador"
+    ],
+    [
+     "Q774",
+     "Guatemala"
+    ],
+    [
+     "Q783",
+     "Honduras"
+    ],
+    [
+     "Q96",
+     "Mexico"
+    ],
+    [
+     "Q811",
+     "Nicaragua"
+    ],
+    [
+     "Q804",
+     "Panama"
+    ],
+    [
+     "Q414",
+     "Argentina"
+    ],
+    [
+     "Q750",
+     "Bolivia"
+    ],
+    [
+     "Q155",
+     "Brazil"
+    ],
+    [
+     "Q298",
+     "Chile"
+    ],
+    [
+     "Q739",
+     "Colombia"
+    ],
+    [
+     "Q736",
+     "Ecuador"
+    ],
+    [
+     "Q9648",
+     "Falkland Islands"
+    ],
+    [
+     "Q734",
+     "Guyana"
+    ],
+    [
+     "Q733",
+     "Paraguay"
+    ],
+    [
+     "Q419",
+     "Peru"
+    ],
+    [
+     "Q730",
+     "Suriname"
+    ],
+    [
+     "Q77",
+     "Uruguay"
+    ],
+    [
+     "Q717",
+     "Venezuela"
+    ],
+    [
+     "Q25228",
+     "Anguilla"
+    ],
+    [
+     "Q781",
+     "Antigua and Barbuda"
+    ],
+    [
+     "Q21203",
+     "Aruba"
+    ],
+    [
+     "Q244",
+     "Barbados"
+    ],
+    [
+     "Q25305",
+     "British Virgin Islands"
+    ],
+    [
+     "Q5785",
+     "Cayman Islands"
+    ],
+    [
+     "Q241",
+     "Cuba"
+    ],
+    [
+     "Q25279",
+     "Curaçao"
+    ],
+    [
+     "Q784",
+     "Dominica"
+    ],
+    [
+     "Q786",
+     "Dominican Republic"
+    ],
+    [
+     "Q769",
+     "Grenada"
+    ],
+    [
+     "Q790",
+     "Haiti"
+    ],
+    [
+     "Q766",
+     "Jamaica"
+    ],
+    [
+     "Q13353",
+     "Montserrat"
+    ],
+    [
+     "Q1183",
+     "Puerto Rico"
+    ],
+    [
+     "Q25362",
+     "Saint Barthélemy"
+    ],
+    [
+     "Q763",
+     "Saint Kitts and Nevis"
+    ],
+    [
+     "Q760",
+     "Saint Lucia"
+    ],
+    [
+     "Q126125",
+     "Saint Martin"
+    ],
+    [
+     "Q757",
+     "Saint Vincent and the Grenadines"
+    ],
+    [
+     "Q26273",
+     "Sint Maarten"
+    ],
+    [
+     "Q778",
+     "The Bahamas"
+    ],
+    [
+     "Q754",
+     "Trinidad and Tobago"
+    ],
+    [
+     "Q18221",
+     "Turks and Caicos Islands"
+    ],
+    [
+     "Q11703",
+     "United States Virgin Islands"
+    ],
+    [
+     "Q962",
+     "Benin"
+    ],
+    [
+     "Q965",
+     "Burkina Faso"
+    ],
+    [
+     "Q1011",
+     "Cape Verde"
+    ],
+    [
+     "Q117",
+     "Ghana"
+    ],
+    [
+     "Q1006",
+     "Guinea"
+    ],
+    [
+     "Q1007",
+     "Guinea-Bissau"
+    ],
+    [
+     "Q1008",
+     "Ivory Coast"
+    ],
+    [
+     "Q1014",
+     "Liberia"
+    ],
+    [
+     "Q912",
+     "Mali"
+    ],
+    [
+     "Q1025",
+     "Mauritania"
+    ],
+    [
+     "Q1032",
+     "Niger"
+    ],
+    [
+     "Q1033",
+     "Nigeria"
+    ],
+    [
+     "Q34497",
+     "Saint Helena"
+    ],
+    [
+     "Q1041",
+     "Senegal"
+    ],
+    [
+     "Q1044",
+     "Sierra Leone"
+    ],
+    [
+     "Q1005",
+     "The Gambia"
+    ],
+    [
+     "Q945",
+     "Togo"
+    ],
+    [
+     "Q916",
+     "Angola"
+    ],
+    [
+     "Q1009",
+     "Cameroon"
+    ],
+    [
+     "Q929",
+     "Central African Republic"
+    ],
+    [
+     "Q657",
+     "Chad"
+    ],
+    [
+     "Q974",
+     "Democratic Republic of the Congo"
+    ],
+    [
+     "Q983",
+     "Equatorial Guinea"
+    ],
+    [
+     "Q1000",
+     "Gabon"
+    ],
+    [
+     "Q971",
+     "Republic of the Congo"
+    ],
+    [
+     "Q1039",
+     "São Tomé and Príncipe"
+    ],
+    [
+     "Q963",
+     "Botswana"
+    ],
+    [
+     "Q1050",
+     "Eswatini"
+    ],
+    [
+     "Q1013",
+     "Lesotho"
+    ],
+    [
+     "Q1030",
+     "Namibia"
+    ],
+    [
+     "Q258",
+     "South Africa"
+    ],
+    [
+     "Q954",
+     "Zimbabwe"
+    ],
+    [
+     "Q953",
+     "Zambia"
+    ],
+    [
+     "Q1036",
+     "Uganda"
+    ],
+    [
+     "Q924",
+     "Tanzania"
+    ],
+    [
+     "Q958",
+     "South Sudan"
+    ],
+    [
+     "Q1037",
+     "Rwanda"
+    ],
+    [
+     "Q1029",
+     "Mozambique"
+    ],
+    [
+     "Q1027",
+     "Mauritius"
+    ],
+    [
+     "Q1020",
+     "Malawi"
+    ],
+    [
+     "Q1019",
+     "Madagascar"
+    ],
+    [
+     "Q114",
+     "Kenya"
+    ],
+    [
+     "Q967",
+     "Burundi"
+    ],
+    [
+     "Q1042",
+     "Seychelles"
+    ],
+    [
+     "Q712",
+     "Fiji"
+    ],
+    [
+     "Q33788",
+     "New Caledonia"
+    ],
+    [
+     "Q691",
+     "Papua New Guinea"
+    ],
+    [
+     "Q685",
+     "Solomon Islands"
+    ],
+    [
+     "Q686",
+     "Vanuatu"
+    ],
+    [
+     "Q702",
+     "Federated States of Micronesia"
+    ],
+    [
+     "Q16635",
+     "Guam"
+    ],
+    [
+     "Q710",
+     "Kiribati"
+    ],
+    [
+     "Q709",
+     "Marshall Islands"
+    ],
+    [
+     "Q697",
+     "Nauru"
+    ],
+    [
+     "Q16644",
+     "Northern Mariana Islands"
+    ],
+    [
+     "Q695",
+     "Palau"
+    ],
+    [
+     "Q16641",
+     "American Samoa"
+    ],
+    [
+     "Q26988",
+     "Cook Islands"
+    ],
+    [
+     "Q30971",
+     "French Polynesia"
+    ],
+    [
+     "Q34020",
+     "Niue"
+    ],
+    [
+     "Q35672",
+     "Pitcairn Islands"
+    ],
+    [
+     "Q683",
+     "Samoa"
+    ],
+    [
+     "Q678",
+     "Tonga"
+    ],
+    [
+     "Q672",
+     "Tuvalu"
+    ],
+    [
+     "Q35555",
+     "Wallis and Futuna"
+    ],
+    [
+     "Q133888",
+     "Ashmore and Cartier Islands"
+    ],
+    [
+     "Q408",
+     "Australia"
+    ],
+    [
+     "Q664",
+     "New Zealand"
+    ],
+    [
+     "Q31057",
+     "Norfolk Island"
+    ]
+   ],
+   "take": [
+    [
+     "Q305419",
+     "Basilica of Our Lady of Guadalupe"
+    ],
+    [
+     "Q815584",
+     "Basilica of Our Lady of Peace of Yamoussoukro"
+    ],
+    [
+     "Q1306513",
+     "San Agustin Church"
+    ],
+    [
+     "Q487036",
+     "Myeongdong Cathedral"
+    ],
+    [
+     "Q420399",
+     "Synod of Diamper"
+    ]
+   ]
+  },
+  {
+   "row": "family/latin-catholic/old-catholics",
+   "churches": [
+    [
+     "Q5169816",
+     "Old Catholics"
+    ],
+    [
+     "Q32731",
+     "Polish National Catholic Church"
+    ]
+   ]
+  },
+  {
+   "row": "family/before-the-reformation/waldensians-lollards-hussites-and-the-moravians",
+   "churches": [
+    [
+     "Q201620",
+     "Waldensians"
+    ],
+    [
+     "Q131372",
+     "Hussites"
+    ],
+    [
+     "Q159318",
+     "Moravian Church"
+    ],
+    [
+     "Q97738262",
+     "Unity of the Brethren"
+    ],
+    [
+     "Q2060869",
+     "Czechoslovak Hussite Church"
+    ]
+   ],
+   "take": [
+    [
+     "Q3508860",
+     "Synod of Chanforan"
+    ],
+    [
+     "Q5327260",
+     "Earthquake Synod"
+    ]
+   ]
+  },
+  {
+   "row": "family/lutheran/germany-the-nordic-lands-the-baltic",
+   "churches": [
+    [
+     "Q75809",
+     "Lutheranism"
+    ],
+    [
+     "Q749243",
+     "Church of Sweden"
+    ],
+    [
+     "Q666860",
+     "Church of Norway"
+    ],
+    [
+     "Q855585",
+     "Church of Denmark"
+    ],
+    [
+     "Q1379849",
+     "Evangelical Lutheran Church of Finland"
+    ]
+   ],
+   "take": [
+    [
+     "Q3508861",
+     "Uppsala Synod"
+    ]
+   ]
+  },
+  {
+   "row": "family/lutheran/tanzania-ethiopia-mekane-yesus-indonesia-batak-namibia",
+   "churches": [
+    [
+     "Q1379898",
+     "Evangelical Lutheran Church in Tanzania"
+    ],
+    [
+     "Q940272",
+     "Ethiopian Evangelical Church Mekane Yesus"
+    ],
+    [
+     "Q3498417",
+     "Batak Christian Protestant Church"
+    ],
+    [
+     "Q1379884",
+     "Evangelical Lutheran Church in Namibia"
+    ]
+   ]
+  },
+  {
+   "row": "family/reformed-and-presbyterian/switzerland-france-huguenots-the-netherlands-scotland-hungary",
+   "churches": [
+    [
+     "Q101849",
+     "Reformed Christianity"
+    ],
+    [
+     "Q101935",
+     "Huguenots"
+    ],
+    [
+     "Q515880",
+     "Dutch Reformed Church"
+    ],
+    [
+     "Q922480",
+     "Church of Scotland"
+    ],
+    [
+     "Q178169",
+     "Presbyterianism"
+    ],
+    [
+     "Q921579",
+     "Reformed Church in Hungary"
+    ],
+    [
+     "Q391951",
+     "Protestant Church in the Netherlands"
+    ]
+   ],
+   "take": [
+    [
+     "Q897459",
+     "Reformed Great Church of Debrecen"
+    ],
+    [
+     "Q24906109",
+     "Reformation in Zürich"
+    ]
+   ]
+  },
+  {
+   "row": "family/reformed-and-presbyterian/korea-ghana-south-africa-apartheid-and-its",
+   "churches": [
+    [
+     "Q15242980",
+     "Presbyterian Church of Korea"
+    ],
+    [
+     "Q7240760",
+     "Presbyterian Church of Ghana"
+    ],
+    [
+     "Q7893691",
+     "Uniting Reformed Church in Southern Africa"
+    ]
+   ]
+  },
+  {
+   "row": "family/anglican/england-and-the-communion-in-nigeria-uganda",
+   "churches": [
+    [
+     "Q82708",
+     "Church of England"
+    ],
+    [
+     "Q6423963",
+     "Anglicanism"
+    ],
+    [
+     "Q576827",
+     "Church of Nigeria"
+    ],
+    [
+     "Q1723759",
+     "Church of Uganda"
+    ],
+    [
+     "Q540783",
+     "Anglican Church of Kenya"
+    ],
+    [
+     "Q1347315",
+     "Province of the Episcopal Church of South Sudan"
+    ],
+    [
+     "Q540785",
+     "Anglican Church of Southern Africa"
+    ],
+    [
+     "Q1089823",
+     "Anglican Church of Melanesia"
+    ],
+    [
+     "Q682443",
+     "Episcopal Church"
+    ]
+   ],
+   "take": [
+    [
+     "Q29265",
+     "Canterbury Cathedral"
+    ]
+   ]
+  },
+  {
+   "row": "family/anglican/the-united-churches-of-south-and-north",
+   "churches": [
+    [
+     "Q1089816",
+     "Anglican Church of South India"
+    ],
+    [
+     "Q1089797",
+     "Church of North India"
+    ]
+   ]
+  },
+  {
+   "row": "family/anabaptist-and-peace-churches/mennonites-amish-hutterites-brethren",
+   "churches": [
+    [
+     "Q110223",
+     "Mennonites"
+    ],
+    [
+     "Q104444",
+     "Amish"
+    ],
+    [
+     "Q258344",
+     "Hutterite"
+    ],
+    [
+     "Q833158",
+     "Schwarzenau Brethren"
+    ],
+    [
+     "Q165580",
+     "Anabaptism"
+    ],
+    [
+     "Q1920636",
+     "Mennonite Church USA"
+    ],
+    [
+     "Q907453",
+     "Mennonite Brethren Church"
+    ],
+    [
+     "Q474889",
+     "Swiss Brethren"
+    ],
+    [
+     "Q1089826",
+     "Church of the Brethren"
+    ]
+   ]
+  },
+  {
+   "row": "family/anabaptist-and-peace-churches/quakers",
+   "churches": [
+    [
+     "Q170208",
+     "Quakers"
+    ]
+   ]
+  },
+  {
+   "row": "family/baptist-methodist-holiness-salvation-army",
+   "churches": [
+    [
+     "Q93191",
+     "Baptists"
+    ],
+    [
+     "Q33203",
+     "Methodism"
+    ],
+    [
+     "Q188307",
+     "The Salvation Army"
+    ],
+    [
+     "Q1050725",
+     "Holiness movement"
+    ],
+    [
+     "Q329646",
+     "United Methodist Church"
+    ],
+    [
+     "Q1351880",
+     "Southern Baptist Convention"
+    ]
+   ]
+  },
+  {
+   "row": "family/baptist-methodist-holiness-salvation-army/with-the-black-church-in-america-and",
+   "churches": [
+    [
+     "Q384121",
+     "African Methodist Episcopal Church"
+    ],
+    [
+     "Q496651",
+     "National Baptist Convention, USA"
+    ],
+    [
+     "Q391499",
+     "Church of God in Christ"
+    ],
+    [
+     "Q7578095",
+     "Spiritual Baptist"
+    ]
+   ]
+  },
+  {
+   "row": "family/adventist-restoration-and-brethren-movements/seventh-day-adventists-churches-of-christ-disciples",
+   "churches": [
+    [
+     "Q104319",
+     "Seventh-day Adventist Church"
+    ],
+    [
+     "Q1272775",
+     "Churches of Christ"
+    ],
+    [
+     "Q1541206",
+     "Christian Church (Disciples of Christ)"
+    ],
+    [
+     "Q685812",
+     "Plymouth Brethren"
+    ],
+    [
+     "Q585110",
+     "Stone–Campbell Movement"
+    ]
+   ]
+  },
+  {
+   "row": "family/evangelical-and-pentecostal",
+   "churches": [
+    [
+     "Q483978",
+     "Pentecostalism"
+    ],
+    [
+     "Q494890",
+     "Assemblies of God"
+    ]
+   ]
+  },
+  {
+   "row": "family/evangelical-and-pentecostal/brazil-nigeria-ghana-korea-the-philippines-guatemala",
+   "churches": [
+    [
+     "Q958306",
+     "Universal Church of the Kingdom of God"
+    ],
+    [
+     "Q846770",
+     "Redeemed Christian Church of God"
+    ],
+    [
+     "Q5117007",
+     "Church of Pentecost"
+    ],
+    [
+     "Q485338",
+     "Yoido Full Gospel Church"
+    ]
+   ],
+   "take": [
+    [
+     "Q485338",
+     "Yoido Full Gospel Church"
+    ]
+   ]
+  },
+  {
+   "row": "family/evangelical-and-pentecostal/charismatic-movements-within-older-churches",
+   "churches": [
+    [
+     "Q324640",
+     "Charismatic Movement"
+    ]
+   ]
+  },
+  {
+   "row": "family/african-instituted-churches/kimbanguist-zion-christian-church-aladura-harrist-nazareth",
+   "churches": [
+    [
+     "Q1549204",
+     "Kimbanguist Church"
+    ],
+    [
+     "Q205330",
+     "Zion Christian Church"
+    ],
+    [
+     "Q738020",
+     "Aladura"
+    ],
+    [
+     "Q526538",
+     "Celestial Church of Christ"
+    ],
+    [
+     "Q3586012",
+     "Harrisme"
+    ],
+    [
+     "Q100468387",
+     "Ibandla lamaNazaretha"
+    ],
+    [
+     "Q1070429",
+     "Eternal Sacred Order of Cherubim and Seraphim"
+    ]
+   ],
+   "take": [
+    [
+     "Q742357",
+     "Simon Kimbangu"
+    ]
+   ]
+  },
+  {
+   "row": "family/independent-and-local-churches-of-asia-and/house-churches-and-the-three-self-church",
+   "churches": [
+    [
+     "Q3355100",
+     "Three-Self Patriotic Movement"
+    ],
+    [
+     "Q1859",
+     "True Jesus Church"
+    ]
+   ]
+  },
+  {
+   "row": "family/independent-and-local-churches-of-asia-and/the-philippine-independent-church",
+   "churches": [
+    [
+     "Q771902",
+     "Philippine Independent Church"
+    ]
+   ]
+  },
+  {
+   "row": "family/independent-and-local-churches-of-asia-and/iglesia-ni-cristo-membership-to-be-described",
+   "churches": [
+    [
+     "Q1138908",
+     "Iglesia Ni Cristo"
+    ]
+   ]
+  },
+  {
+   "row": "family/independent-and-local-churches-of-asia-and/the-churches-of-fiji-samoa-tonga-and",
+   "churches": [
+    [
+     "Q6823757",
+     "Methodist Church of Fiji and Rotuma"
+    ],
+    [
+     "Q5500150",
+     "Free Wesleyan Church"
+    ],
+    [
+     "Q10299959",
+     "Christian Congregational Church of Samoa"
+    ],
+    [
+     "Q2495152",
+     "United Church in Papua New Guinea and the Solomon Islands"
+    ]
+   ]
+  },
+  {
+   "row": "family/extinct-or-almost-extinct/nubia-roman-north-africa-caucasian-albania-socotra",
+   "churches": [
+    [
+     "Q2415313",
+     "Church of Caucasian Albania"
+    ]
+   ],
+   "take": [
+    [
+     "Q1227931",
+     "Faras Cathedral"
+    ]
+   ]
+  },
+  {
+   "row": "family/extinct-or-almost-extinct/marcionites-donatists-montanists-cathars-bogomils-paulicians-each",
+   "take": [
+    [
+     "Q2991984",
+     "Carthage Conference"
+    ]
+   ]
+  },
+  {
+   "row": "family/membership-disputed/latter-day-saints-jehovahs-witnesses-christian-science",
+   "churches": [
+    [
+     "Q42504",
+     "The Church of Jesus Christ of Latter-day Saints"
+    ],
+    [
+     "Q35269",
+     "Jehovah's Witnesses"
+    ],
+    [
+     "Q624477",
+     "Christian Science"
+    ],
+    [
+     "Q106687",
+     "Unitarianism"
+    ],
+    [
+     "Q216952",
+     "Messianic Judaism"
+    ],
+    [
+     "Q217059",
+     "Family Federation for World Peace and Unification"
+    ],
+    [
+     "Q625363",
+     "Community of Christ"
+    ]
+   ]
+  },
+  {
+   "row": "family/between-and-across/the-ecumenical-movement-united-churches-taize",
+   "churches": [
+    [
+     "Q111054",
+     "Taizé Community"
+    ],
+    [
+     "Q523620",
+     "Uniting Church in Australia"
+    ],
+    [
+     "Q198745",
+     "United Church of Canada"
+    ],
+    [
+     "Q170111",
+     "Protestant Church in Germany"
+    ],
+    [
+     "Q426316",
+     "United Church of Christ"
+    ]
+   ],
+   "take": [
+    [
+     "Q5159898",
+     "Conference of Addis Ababa"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/the-world-of-jesus",
+   "years": [
+    -60,
+    60
+   ],
+   "classes": [
+    "person"
+   ]
+  },
+  {
+   "row": "axis/time/the-apostles",
+   "years": [
+    40,
+    130
+   ],
+   "classes": [
+    "person",
+    "event"
+   ],
+   "take": [
+    [
+     "Q619950",
+     "Council of Jerusalem"
+    ],
+    [
+     "Q901397",
+     "Conversion of Paul the Apostle"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/before-constantine",
+   "years": [
+    131,
+    312
+   ]
+  },
+  {
+   "row": "axis/time/the-councils-325-to-787",
+   "years": [
+    313,
+    787
+   ],
+   "take": [
+    [
+     "Q179826",
+     "First Council of Constantinople"
+    ],
+    [
+     "Q187201",
+     "Second Council of Nicaea"
+    ],
+    [
+     "Q205227",
+     "Second Council of Constantinople"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/after-ephesus-and-chalcedon",
+   "years": [
+    431,
+    640
+   ],
+   "take": [
+    [
+     "Q184332",
+     "First Council of Ephesus"
+    ],
+    [
+     "Q170531",
+     "Council of Chalcedon"
+    ],
+    [
+     "Q1258045",
+     "Second Council of Ephesus"
+    ],
+    [
+     "Q135854989",
+     "Chalcedonian Schism"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/christians-under-muslim-rule",
+   "years": [
+    640,
+    1500
+   ],
+   "churches": [
+    [
+     "Q198998",
+     "Coptic Orthodox Church"
+    ],
+    [
+     "Q210540",
+     "Syriac Orthodox Church"
+    ],
+    [
+     "Q989799",
+     "Church of the East"
+    ],
+    [
+     "Q64900",
+     "Maronite Church"
+    ],
+    [
+     "Q683724",
+     "Armenian Apostolic Church"
+    ],
+    [
+     "Q35032",
+     "Eastern Orthodox Church"
+    ],
+    [
+     "Q3333484",
+     "Eastern Orthodoxy"
+    ],
+    [
+     "Q192173",
+     "Georgian Orthodox Church"
+    ],
+    [
+     "Q632602",
+     "Greek Orthodox Patriarchate of Jerusalem"
+    ],
+    [
+     "Q323301",
+     "Eastern Orthodox Patriarchate of Antioch"
+    ],
+    [
+     "Q251268",
+     "Greek Orthodox Patriarchate of Alexandria"
+    ]
+   ],
+   "take": [
+    [
+     "Q519139",
+     "Council of Hieria"
+    ],
+    [
+     "Q20509623",
+     "Third Council of Dvin"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/the-conversion-of-the-north-and-the",
+   "years": [
+    500,
+    1100
+   ],
+   "countries": [
+    [
+     "Q40",
+     "Austria"
+    ],
+    [
+     "Q31",
+     "Belgium"
+    ],
+    [
+     "Q142",
+     "France"
+    ],
+    [
+     "Q183",
+     "Germany"
+    ],
+    [
+     "Q347",
+     "Liechtenstein"
+    ],
+    [
+     "Q32",
+     "Luxembourg"
+    ],
+    [
+     "Q235",
+     "Monaco"
+    ],
+    [
+     "Q55",
+     "Netherlands"
+    ],
+    [
+     "Q39",
+     "Switzerland"
+    ],
+    [
+     "Q35",
+     "Denmark"
+    ],
+    [
+     "Q191",
+     "Estonia"
+    ],
+    [
+     "Q4628",
+     "Faroe Islands"
+    ],
+    [
+     "Q33",
+     "Finland"
+    ],
+    [
+     "Q25230",
+     "Guernsey"
+    ],
+    [
+     "Q189",
+     "Iceland"
+    ],
+    [
+     "Q27",
+     "Ireland"
+    ],
+    [
+     "Q9676",
+     "Isle of Man"
+    ],
+    [
+     "Q785",
+     "Jersey"
+    ],
+    [
+     "Q211",
+     "Latvia"
+    ],
+    [
+     "Q37",
+     "Lithuania"
+    ],
+    [
+     "Q20",
+     "Norway"
+    ],
+    [
+     "Q34",
+     "Sweden"
+    ],
+    [
+     "Q145",
+     "United Kingdom"
+    ],
+    [
+     "Q5689",
+     "Åland"
+    ],
+    [
+     "Q38",
+     "Italy"
+    ],
+    [
+     "Q29",
+     "Spain"
+    ],
+    [
+     "Q45",
+     "Portugal"
+    ],
+    [
+     "Q28",
+     "Hungary"
+    ],
+    [
+     "Q233",
+     "Malta"
+    ],
+    [
+     "Q237",
+     "Vatican City"
+    ],
+    [
+     "Q217",
+     "Moldova"
+    ],
+    [
+     "Q159",
+     "Russia"
+    ],
+    [
+     "Q212",
+     "Ukraine"
+    ],
+    [
+     "Q184",
+     "Belarus"
+    ],
+    [
+     "Q36",
+     "Poland"
+    ],
+    [
+     "Q213",
+     "Czech Republic"
+    ],
+    [
+     "Q214",
+     "Slovakia"
+    ],
+    [
+     "Q215",
+     "Slovenia"
+    ],
+    [
+     "Q224",
+     "Croatia"
+    ],
+    [
+     "Q34266",
+     "Russian Empire"
+    ],
+    [
+     "Q186096",
+     "Tsardom of Russia"
+    ],
+    [
+     "Q15180",
+     "Soviet Union"
+    ]
+   ],
+   "take": [
+    [
+     "Q60863552",
+     "Baptism of Poland"
+    ],
+    [
+     "Q16738597",
+     "Baptism of Mindaugas"
+    ],
+    [
+     "Q1265740",
+     "Synod of Whitby"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/1054-and-after",
+   "years": [
+    1054,
+    1300
+   ],
+   "take": [
+    [
+     "Q51648",
+     "East-West Schism"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/the-crusades",
+   "years": [
+    1095,
+    1291
+   ],
+   "classes": [
+    "person",
+    "event"
+   ],
+   "take": [
+    [
+     "Q49964",
+     "Council of Clermont"
+    ],
+    [
+     "Q378293",
+     "Council of Nablus"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/the-friars-and-universities",
+   "years": [
+    1200,
+    1400
+   ],
+   "orders": [
+    [
+     "Q131479",
+     "Dominican Order"
+    ],
+    [
+     "Q913972",
+     "Order of Friars Minor"
+    ],
+    [
+     "Q165005",
+     "Franciscans"
+    ],
+    [
+     "Q733658",
+     "Poor Clares"
+    ]
+   ],
+   "take": [
+    [
+     "Q719992",
+     "Fourth Council of the Lateran"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/hussites-and-reformations-catholic-lutheran-reformed-and",
+   "years": [
+    1415,
+    1600
+   ],
+   "take": [
+    [
+     "Q12562",
+     "Protestant Reformation"
+    ],
+    [
+     "Q172991",
+     "Council of Trent"
+    ],
+    [
+     "Q154001",
+     "Council of Constance"
+    ],
+    [
+     "Q4381174",
+     "Reformation in Denmark–Norway and Holstein"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/missions-and-empires",
+   "years": [
+    1500,
+    1800
+   ],
+   "occupations": [
+    [
+     "Q219477",
+     "missionary"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/toleration-and-enlightenment",
+   "years": [
+    1650,
+    1800
+   ]
+  },
+  {
+   "row": "axis/time/slavery-and-abolition",
+   "years": [
+    1780,
+    1900
+   ],
+   "churches": [
+    [
+     "Q170208",
+     "Quakers"
+    ],
+    [
+     "Q384121",
+     "African Methodist Episcopal Church"
+    ],
+    [
+     "Q33203",
+     "Methodism"
+    ],
+    [
+     "Q93191",
+     "Baptists"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/the-great-mission-century",
+   "years": [
+    1800,
+    1925
+   ],
+   "occupations": [
+    [
+     "Q219477",
+     "missionary"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/churches-under-nazism-and-under-communist-rule",
+   "years": [
+    1933,
+    1990
+   ],
+   "take": [
+    [
+     "Q76326",
+     "Dietrich Bonhoeffer"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/vatican-ii",
+   "years": [
+    1960,
+    1980
+   ],
+   "take": [
+    [
+     "Q169789",
+     "Second Vatican Council"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/decolonisation-and-the-turn-to-the-global",
+   "years": [
+    1950,
+    2000
+   ],
+   "countries": [
+    [
+     "Q962",
+     "Benin"
+    ],
+    [
+     "Q965",
+     "Burkina Faso"
+    ],
+    [
+     "Q1011",
+     "Cape Verde"
+    ],
+    [
+     "Q117",
+     "Ghana"
+    ],
+    [
+     "Q1006",
+     "Guinea"
+    ],
+    [
+     "Q1007",
+     "Guinea-Bissau"
+    ],
+    [
+     "Q1008",
+     "Ivory Coast"
+    ],
+    [
+     "Q1014",
+     "Liberia"
+    ],
+    [
+     "Q912",
+     "Mali"
+    ],
+    [
+     "Q1025",
+     "Mauritania"
+    ],
+    [
+     "Q1032",
+     "Niger"
+    ],
+    [
+     "Q1033",
+     "Nigeria"
+    ],
+    [
+     "Q34497",
+     "Saint Helena"
+    ],
+    [
+     "Q1041",
+     "Senegal"
+    ],
+    [
+     "Q1044",
+     "Sierra Leone"
+    ],
+    [
+     "Q1005",
+     "The Gambia"
+    ],
+    [
+     "Q945",
+     "Togo"
+    ],
+    [
+     "Q916",
+     "Angola"
+    ],
+    [
+     "Q1009",
+     "Cameroon"
+    ],
+    [
+     "Q929",
+     "Central African Republic"
+    ],
+    [
+     "Q657",
+     "Chad"
+    ],
+    [
+     "Q974",
+     "Democratic Republic of the Congo"
+    ],
+    [
+     "Q983",
+     "Equatorial Guinea"
+    ],
+    [
+     "Q1000",
+     "Gabon"
+    ],
+    [
+     "Q971",
+     "Republic of the Congo"
+    ],
+    [
+     "Q1039",
+     "São Tomé and Príncipe"
+    ],
+    [
+     "Q963",
+     "Botswana"
+    ],
+    [
+     "Q1050",
+     "Eswatini"
+    ],
+    [
+     "Q1013",
+     "Lesotho"
+    ],
+    [
+     "Q1030",
+     "Namibia"
+    ],
+    [
+     "Q258",
+     "South Africa"
+    ],
+    [
+     "Q954",
+     "Zimbabwe"
+    ],
+    [
+     "Q953",
+     "Zambia"
+    ],
+    [
+     "Q1036",
+     "Uganda"
+    ],
+    [
+     "Q924",
+     "Tanzania"
+    ],
+    [
+     "Q958",
+     "South Sudan"
+    ],
+    [
+     "Q1037",
+     "Rwanda"
+    ],
+    [
+     "Q1029",
+     "Mozambique"
+    ],
+    [
+     "Q1027",
+     "Mauritius"
+    ],
+    [
+     "Q1020",
+     "Malawi"
+    ],
+    [
+     "Q1019",
+     "Madagascar"
+    ],
+    [
+     "Q114",
+     "Kenya"
+    ],
+    [
+     "Q967",
+     "Burundi"
+    ],
+    [
+     "Q1042",
+     "Seychelles"
+    ],
+    [
+     "Q921",
+     "Brunei"
+    ],
+    [
+     "Q424",
+     "Cambodia"
+    ],
+    [
+     "Q574",
+     "East Timor"
+    ],
+    [
+     "Q252",
+     "Indonesia"
+    ],
+    [
+     "Q819",
+     "Laos"
+    ],
+    [
+     "Q833",
+     "Malaysia"
+    ],
+    [
+     "Q836",
+     "Myanmar"
+    ],
+    [
+     "Q928",
+     "Philippines"
+    ],
+    [
+     "Q334",
+     "Singapore"
+    ],
+    [
+     "Q869",
+     "Thailand"
+    ],
+    [
+     "Q881",
+     "Vietnam"
+    ],
+    [
+     "Q712",
+     "Fiji"
+    ],
+    [
+     "Q33788",
+     "New Caledonia"
+    ],
+    [
+     "Q691",
+     "Papua New Guinea"
+    ],
+    [
+     "Q685",
+     "Solomon Islands"
+    ],
+    [
+     "Q686",
+     "Vanuatu"
+    ],
+    [
+     "Q702",
+     "Federated States of Micronesia"
+    ],
+    [
+     "Q16635",
+     "Guam"
+    ],
+    [
+     "Q710",
+     "Kiribati"
+    ],
+    [
+     "Q709",
+     "Marshall Islands"
+    ],
+    [
+     "Q697",
+     "Nauru"
+    ],
+    [
+     "Q16644",
+     "Northern Mariana Islands"
+    ],
+    [
+     "Q695",
+     "Palau"
+    ],
+    [
+     "Q16641",
+     "American Samoa"
+    ],
+    [
+     "Q26988",
+     "Cook Islands"
+    ],
+    [
+     "Q30971",
+     "French Polynesia"
+    ],
+    [
+     "Q34020",
+     "Niue"
+    ],
+    [
+     "Q35672",
+     "Pitcairn Islands"
+    ],
+    [
+     "Q683",
+     "Samoa"
+    ],
+    [
+     "Q678",
+     "Tonga"
+    ],
+    [
+     "Q672",
+     "Tuvalu"
+    ],
+    [
+     "Q35555",
+     "Wallis and Futuna"
+    ],
+    [
+     "Q133888",
+     "Ashmore and Cartier Islands"
+    ],
+    [
+     "Q408",
+     "Australia"
+    ],
+    [
+     "Q664",
+     "New Zealand"
+    ],
+    [
+     "Q31057",
+     "Norfolk Island"
+    ],
+    [
+     "Q242",
+     "Belize"
+    ],
+    [
+     "Q800",
+     "Costa Rica"
+    ],
+    [
+     "Q792",
+     "El Salvador"
+    ],
+    [
+     "Q774",
+     "Guatemala"
+    ],
+    [
+     "Q783",
+     "Honduras"
+    ],
+    [
+     "Q96",
+     "Mexico"
+    ],
+    [
+     "Q811",
+     "Nicaragua"
+    ],
+    [
+     "Q804",
+     "Panama"
+    ],
+    [
+     "Q414",
+     "Argentina"
+    ],
+    [
+     "Q750",
+     "Bolivia"
+    ],
+    [
+     "Q155",
+     "Brazil"
+    ],
+    [
+     "Q298",
+     "Chile"
+    ],
+    [
+     "Q739",
+     "Colombia"
+    ],
+    [
+     "Q736",
+     "Ecuador"
+    ],
+    [
+     "Q9648",
+     "Falkland Islands"
+    ],
+    [
+     "Q734",
+     "Guyana"
+    ],
+    [
+     "Q733",
+     "Paraguay"
+    ],
+    [
+     "Q419",
+     "Peru"
+    ],
+    [
+     "Q730",
+     "Suriname"
+    ],
+    [
+     "Q77",
+     "Uruguay"
+    ],
+    [
+     "Q717",
+     "Venezuela"
+    ],
+    [
+     "Q25228",
+     "Anguilla"
+    ],
+    [
+     "Q781",
+     "Antigua and Barbuda"
+    ],
+    [
+     "Q21203",
+     "Aruba"
+    ],
+    [
+     "Q244",
+     "Barbados"
+    ],
+    [
+     "Q25305",
+     "British Virgin Islands"
+    ],
+    [
+     "Q5785",
+     "Cayman Islands"
+    ],
+    [
+     "Q241",
+     "Cuba"
+    ],
+    [
+     "Q25279",
+     "Curaçao"
+    ],
+    [
+     "Q784",
+     "Dominica"
+    ],
+    [
+     "Q786",
+     "Dominican Republic"
+    ],
+    [
+     "Q769",
+     "Grenada"
+    ],
+    [
+     "Q790",
+     "Haiti"
+    ],
+    [
+     "Q766",
+     "Jamaica"
+    ],
+    [
+     "Q13353",
+     "Montserrat"
+    ],
+    [
+     "Q1183",
+     "Puerto Rico"
+    ],
+    [
+     "Q25362",
+     "Saint Barthélemy"
+    ],
+    [
+     "Q763",
+     "Saint Kitts and Nevis"
+    ],
+    [
+     "Q760",
+     "Saint Lucia"
+    ],
+    [
+     "Q126125",
+     "Saint Martin"
+    ],
+    [
+     "Q757",
+     "Saint Vincent and the Grenadines"
+    ],
+    [
+     "Q26273",
+     "Sint Maarten"
+    ],
+    [
+     "Q778",
+     "The Bahamas"
+    ],
+    [
+     "Q754",
+     "Trinidad and Tobago"
+    ],
+    [
+     "Q18221",
+     "Turks and Caicos Islands"
+    ],
+    [
+     "Q11703",
+     "United States Virgin Islands"
+    ]
+   ],
+   "take": [
+    [
+     "Q293455",
+     "Óscar Romero"
+    ]
+   ]
+  },
+  {
+   "row": "axis/time/today",
+   "years": [
+    2000,
+    2026
+   ]
+  },
+  {
+   "row": "axis/regions/west-asia",
+   "countries": [
+    [
+     "Q43",
+     "Turkey"
+    ],
+    [
+     "Q858",
+     "Syria"
+    ],
+    [
+     "Q822",
+     "Lebanon"
+    ],
+    [
+     "Q810",
+     "Jordan"
+    ],
+    [
+     "Q801",
+     "Israel"
+    ],
+    [
+     "Q23792",
+     "Palestine"
+    ],
+    [
+     "Q796",
+     "Iraq"
+    ],
+    [
+     "Q794",
+     "Iran"
+    ],
+    [
+     "Q851",
+     "Saudi Arabia"
+    ],
+    [
+     "Q805",
+     "Yemen"
+    ],
+    [
+     "Q817",
+     "Kuwait"
+    ],
+    [
+     "Q846",
+     "Qatar"
+    ],
+    [
+     "Q878",
+     "United Arab Emirates"
+    ],
+    [
+     "Q842",
+     "Oman"
+    ],
+    [
+     "Q398",
+     "Bahrain"
+    ],
+    [
+     "Q219060",
+     "Palestine (state)"
+    ],
+    [
+     "Q12560",
+     "Ottoman Empire"
+    ]
+   ],
+   "take": [
+    [
+     "Q1473691",
+     "Christian Building, Dura-Europos"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/egypt-nubia-the-horn",
+   "countries": [
+    [
+     "Q79",
+     "Egypt"
+    ],
+    [
+     "Q1049",
+     "Sudan"
+    ],
+    [
+     "Q115",
+     "Ethiopia"
+    ],
+    [
+     "Q986",
+     "Eritrea"
+    ],
+    [
+     "Q977",
+     "Djibouti"
+    ],
+    [
+     "Q1045",
+     "Somalia"
+    ]
+   ],
+   "take": [
+    [
+     "Q2511832",
+     "Debre Libanos"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/north-africa",
+   "countries": [
+    [
+     "Q948",
+     "Tunisia"
+    ],
+    [
+     "Q262",
+     "Algeria"
+    ],
+    [
+     "Q1028",
+     "Morocco"
+    ],
+    [
+     "Q1016",
+     "Libya"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/the-caucasus",
+   "countries": [
+    [
+     "Q399",
+     "Armenia"
+    ],
+    [
+     "Q230",
+     "Georgia"
+    ],
+    [
+     "Q227",
+     "Azerbaijan"
+    ]
+   ],
+   "take": [
+    [
+     "Q36996",
+     "Holy Trinity Cathedral of Tbilisi"
+    ],
+    [
+     "Q679979",
+     "Gelati Monastery"
+    ],
+    [
+     "Q16374553",
+     "Council of Ruisi-Urbnisi"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/byzantium-and-the-balkans",
+   "countries": [
+    [
+     "Q41",
+     "Greece"
+    ],
+    [
+     "Q229",
+     "Cyprus"
+    ],
+    [
+     "Q222",
+     "Albania"
+    ],
+    [
+     "Q221",
+     "North Macedonia"
+    ],
+    [
+     "Q403",
+     "Serbia"
+    ],
+    [
+     "Q236",
+     "Montenegro"
+    ],
+    [
+     "Q1246",
+     "Kosovo"
+    ],
+    [
+     "Q225",
+     "Bosnia and Herzegovina"
+    ],
+    [
+     "Q219",
+     "Bulgaria"
+    ],
+    [
+     "Q218",
+     "Romania"
+    ],
+    [
+     "Q12544",
+     "Byzantine Empire"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/the-slavic-world",
+   "countries": [
+    [
+     "Q159",
+     "Russia"
+    ],
+    [
+     "Q212",
+     "Ukraine"
+    ],
+    [
+     "Q184",
+     "Belarus"
+    ],
+    [
+     "Q36",
+     "Poland"
+    ],
+    [
+     "Q213",
+     "Czech Republic"
+    ],
+    [
+     "Q214",
+     "Slovakia"
+    ],
+    [
+     "Q215",
+     "Slovenia"
+    ],
+    [
+     "Q224",
+     "Croatia"
+    ],
+    [
+     "Q34266",
+     "Russian Empire"
+    ],
+    [
+     "Q186096",
+     "Tsardom of Russia"
+    ],
+    [
+     "Q15180",
+     "Soviet Union"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/western-and-northern-europe",
+   "countries": [
+    [
+     "Q40",
+     "Austria"
+    ],
+    [
+     "Q31",
+     "Belgium"
+    ],
+    [
+     "Q142",
+     "France"
+    ],
+    [
+     "Q183",
+     "Germany"
+    ],
+    [
+     "Q347",
+     "Liechtenstein"
+    ],
+    [
+     "Q32",
+     "Luxembourg"
+    ],
+    [
+     "Q235",
+     "Monaco"
+    ],
+    [
+     "Q55",
+     "Netherlands"
+    ],
+    [
+     "Q39",
+     "Switzerland"
+    ],
+    [
+     "Q35",
+     "Denmark"
+    ],
+    [
+     "Q191",
+     "Estonia"
+    ],
+    [
+     "Q4628",
+     "Faroe Islands"
+    ],
+    [
+     "Q33",
+     "Finland"
+    ],
+    [
+     "Q25230",
+     "Guernsey"
+    ],
+    [
+     "Q189",
+     "Iceland"
+    ],
+    [
+     "Q27",
+     "Ireland"
+    ],
+    [
+     "Q9676",
+     "Isle of Man"
+    ],
+    [
+     "Q785",
+     "Jersey"
+    ],
+    [
+     "Q211",
+     "Latvia"
+    ],
+    [
+     "Q37",
+     "Lithuania"
+    ],
+    [
+     "Q20",
+     "Norway"
+    ],
+    [
+     "Q34",
+     "Sweden"
+    ],
+    [
+     "Q145",
+     "United Kingdom"
+    ],
+    [
+     "Q5689",
+     "Åland"
+    ],
+    [
+     "Q38",
+     "Italy"
+    ],
+    [
+     "Q29",
+     "Spain"
+    ],
+    [
+     "Q45",
+     "Portugal"
+    ],
+    [
+     "Q28",
+     "Hungary"
+    ],
+    [
+     "Q233",
+     "Malta"
+    ],
+    [
+     "Q237",
+     "Vatican City"
+    ],
+    [
+     "Q217",
+     "Moldova"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/central-asia-and-china",
+   "countries": [
+    [
+     "Q232",
+     "Kazakhstan"
+    ],
+    [
+     "Q813",
+     "Kyrgyzstan"
+    ],
+    [
+     "Q863",
+     "Tajikistan"
+    ],
+    [
+     "Q874",
+     "Turkmenistan"
+    ],
+    [
+     "Q265",
+     "Uzbekistan"
+    ],
+    [
+     "Q148",
+     "People's Republic of China"
+    ],
+    [
+     "Q711",
+     "Mongolia"
+    ],
+    [
+     "Q865",
+     "Taiwan"
+    ],
+    [
+     "Q8646",
+     "Hong Kong"
+    ],
+    [
+     "Q14773",
+     "Macau"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/india-and-sri-lanka",
+   "countries": [
+    [
+     "Q668",
+     "India"
+    ],
+    [
+     "Q854",
+     "Sri Lanka"
+    ],
+    [
+     "Q843",
+     "Pakistan"
+    ],
+    [
+     "Q902",
+     "Bangladesh"
+    ],
+    [
+     "Q837",
+     "Nepal"
+    ]
+   ],
+   "take": [
+    [
+     "Q1533428",
+     "Goan Schism"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/japan-and-korea",
+   "countries": [
+    [
+     "Q17",
+     "Japan"
+    ],
+    [
+     "Q884",
+     "South Korea"
+    ],
+    [
+     "Q423",
+     "North Korea"
+    ]
+   ],
+   "take": [
+    [
+     "Q571980",
+     "Urakami Cathedral"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/southeast-asia",
+   "countries": [
+    [
+     "Q921",
+     "Brunei"
+    ],
+    [
+     "Q424",
+     "Cambodia"
+    ],
+    [
+     "Q574",
+     "East Timor"
+    ],
+    [
+     "Q252",
+     "Indonesia"
+    ],
+    [
+     "Q819",
+     "Laos"
+    ],
+    [
+     "Q833",
+     "Malaysia"
+    ],
+    [
+     "Q836",
+     "Myanmar"
+    ],
+    [
+     "Q928",
+     "Philippines"
+    ],
+    [
+     "Q334",
+     "Singapore"
+    ],
+    [
+     "Q869",
+     "Thailand"
+    ],
+    [
+     "Q881",
+     "Vietnam"
+    ]
+   ],
+   "take": [
+    [
+     "Q2796994",
+     "Paoay Church"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/latin-america-and-the-caribbean",
+   "countries": [
+    [
+     "Q242",
+     "Belize"
+    ],
+    [
+     "Q800",
+     "Costa Rica"
+    ],
+    [
+     "Q792",
+     "El Salvador"
+    ],
+    [
+     "Q774",
+     "Guatemala"
+    ],
+    [
+     "Q783",
+     "Honduras"
+    ],
+    [
+     "Q96",
+     "Mexico"
+    ],
+    [
+     "Q811",
+     "Nicaragua"
+    ],
+    [
+     "Q804",
+     "Panama"
+    ],
+    [
+     "Q414",
+     "Argentina"
+    ],
+    [
+     "Q750",
+     "Bolivia"
+    ],
+    [
+     "Q155",
+     "Brazil"
+    ],
+    [
+     "Q298",
+     "Chile"
+    ],
+    [
+     "Q739",
+     "Colombia"
+    ],
+    [
+     "Q736",
+     "Ecuador"
+    ],
+    [
+     "Q9648",
+     "Falkland Islands"
+    ],
+    [
+     "Q734",
+     "Guyana"
+    ],
+    [
+     "Q733",
+     "Paraguay"
+    ],
+    [
+     "Q419",
+     "Peru"
+    ],
+    [
+     "Q730",
+     "Suriname"
+    ],
+    [
+     "Q77",
+     "Uruguay"
+    ],
+    [
+     "Q717",
+     "Venezuela"
+    ],
+    [
+     "Q25228",
+     "Anguilla"
+    ],
+    [
+     "Q781",
+     "Antigua and Barbuda"
+    ],
+    [
+     "Q21203",
+     "Aruba"
+    ],
+    [
+     "Q244",
+     "Barbados"
+    ],
+    [
+     "Q25305",
+     "British Virgin Islands"
+    ],
+    [
+     "Q5785",
+     "Cayman Islands"
+    ],
+    [
+     "Q241",
+     "Cuba"
+    ],
+    [
+     "Q25279",
+     "Curaçao"
+    ],
+    [
+     "Q784",
+     "Dominica"
+    ],
+    [
+     "Q786",
+     "Dominican Republic"
+    ],
+    [
+     "Q769",
+     "Grenada"
+    ],
+    [
+     "Q790",
+     "Haiti"
+    ],
+    [
+     "Q766",
+     "Jamaica"
+    ],
+    [
+     "Q13353",
+     "Montserrat"
+    ],
+    [
+     "Q1183",
+     "Puerto Rico"
+    ],
+    [
+     "Q25362",
+     "Saint Barthélemy"
+    ],
+    [
+     "Q763",
+     "Saint Kitts and Nevis"
+    ],
+    [
+     "Q760",
+     "Saint Lucia"
+    ],
+    [
+     "Q126125",
+     "Saint Martin"
+    ],
+    [
+     "Q757",
+     "Saint Vincent and the Grenadines"
+    ],
+    [
+     "Q26273",
+     "Sint Maarten"
+    ],
+    [
+     "Q778",
+     "The Bahamas"
+    ],
+    [
+     "Q754",
+     "Trinidad and Tobago"
+    ],
+    [
+     "Q18221",
+     "Turks and Caicos Islands"
+    ],
+    [
+     "Q11703",
+     "United States Virgin Islands"
+    ]
+   ],
+   "take": [
+    [
+     "Q1366015",
+     "La Santísima Trinidad del Paraná"
+    ],
+    [
+     "Q868799",
+     "San Ignacio Miní"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/north-america-with-indigenous-and-black-churches",
+   "countries": [
+    [
+     "Q30",
+     "United States of America"
+    ],
+    [
+     "Q16",
+     "Canada"
+    ],
+    [
+     "Q223",
+     "Greenland"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/sub-saharan-africa",
+   "countries": [
+    [
+     "Q962",
+     "Benin"
+    ],
+    [
+     "Q965",
+     "Burkina Faso"
+    ],
+    [
+     "Q1011",
+     "Cape Verde"
+    ],
+    [
+     "Q117",
+     "Ghana"
+    ],
+    [
+     "Q1006",
+     "Guinea"
+    ],
+    [
+     "Q1007",
+     "Guinea-Bissau"
+    ],
+    [
+     "Q1008",
+     "Ivory Coast"
+    ],
+    [
+     "Q1014",
+     "Liberia"
+    ],
+    [
+     "Q912",
+     "Mali"
+    ],
+    [
+     "Q1025",
+     "Mauritania"
+    ],
+    [
+     "Q1032",
+     "Niger"
+    ],
+    [
+     "Q1033",
+     "Nigeria"
+    ],
+    [
+     "Q34497",
+     "Saint Helena"
+    ],
+    [
+     "Q1041",
+     "Senegal"
+    ],
+    [
+     "Q1044",
+     "Sierra Leone"
+    ],
+    [
+     "Q1005",
+     "The Gambia"
+    ],
+    [
+     "Q945",
+     "Togo"
+    ],
+    [
+     "Q916",
+     "Angola"
+    ],
+    [
+     "Q1009",
+     "Cameroon"
+    ],
+    [
+     "Q929",
+     "Central African Republic"
+    ],
+    [
+     "Q657",
+     "Chad"
+    ],
+    [
+     "Q974",
+     "Democratic Republic of the Congo"
+    ],
+    [
+     "Q983",
+     "Equatorial Guinea"
+    ],
+    [
+     "Q1000",
+     "Gabon"
+    ],
+    [
+     "Q971",
+     "Republic of the Congo"
+    ],
+    [
+     "Q1039",
+     "São Tomé and Príncipe"
+    ],
+    [
+     "Q963",
+     "Botswana"
+    ],
+    [
+     "Q1050",
+     "Eswatini"
+    ],
+    [
+     "Q1013",
+     "Lesotho"
+    ],
+    [
+     "Q1030",
+     "Namibia"
+    ],
+    [
+     "Q258",
+     "South Africa"
+    ],
+    [
+     "Q954",
+     "Zimbabwe"
+    ],
+    [
+     "Q953",
+     "Zambia"
+    ],
+    [
+     "Q1036",
+     "Uganda"
+    ],
+    [
+     "Q924",
+     "Tanzania"
+    ],
+    [
+     "Q958",
+     "South Sudan"
+    ],
+    [
+     "Q1037",
+     "Rwanda"
+    ],
+    [
+     "Q1029",
+     "Mozambique"
+    ],
+    [
+     "Q1027",
+     "Mauritius"
+    ],
+    [
+     "Q1020",
+     "Malawi"
+    ],
+    [
+     "Q1019",
+     "Madagascar"
+    ],
+    [
+     "Q114",
+     "Kenya"
+    ],
+    [
+     "Q967",
+     "Burundi"
+    ],
+    [
+     "Q1042",
+     "Seychelles"
+    ]
+   ],
+   "take": [
+    [
+     "Q43033",
+     "Desmond Tutu"
+    ]
+   ]
+  },
+  {
+   "row": "axis/regions/oceania",
+   "countries": [
+    [
+     "Q712",
+     "Fiji"
+    ],
+    [
+     "Q33788",
+     "New Caledonia"
+    ],
+    [
+     "Q691",
+     "Papua New Guinea"
+    ],
+    [
+     "Q685",
+     "Solomon Islands"
+    ],
+    [
+     "Q686",
+     "Vanuatu"
+    ],
+    [
+     "Q702",
+     "Federated States of Micronesia"
+    ],
+    [
+     "Q16635",
+     "Guam"
+    ],
+    [
+     "Q710",
+     "Kiribati"
+    ],
+    [
+     "Q709",
+     "Marshall Islands"
+    ],
+    [
+     "Q697",
+     "Nauru"
+    ],
+    [
+     "Q16644",
+     "Northern Mariana Islands"
+    ],
+    [
+     "Q695",
+     "Palau"
+    ],
+    [
+     "Q16641",
+     "American Samoa"
+    ],
+    [
+     "Q26988",
+     "Cook Islands"
+    ],
+    [
+     "Q30971",
+     "French Polynesia"
+    ],
+    [
+     "Q34020",
+     "Niue"
+    ],
+    [
+     "Q35672",
+     "Pitcairn Islands"
+    ],
+    [
+     "Q683",
+     "Samoa"
+    ],
+    [
+     "Q678",
+     "Tonga"
+    ],
+    [
+     "Q672",
+     "Tuvalu"
+    ],
+    [
+     "Q35555",
+     "Wallis and Futuna"
+    ],
+    [
+     "Q133888",
+     "Ashmore and Cartier Islands"
+    ],
+    [
+     "Q408",
+     "Australia"
+    ],
+    [
+     "Q664",
+     "New Zealand"
+    ],
+    [
+     "Q31057",
+     "Norfolk Island"
+    ]
+   ]
+  },
+  {
+   "row": "axis/texts/councils-and-creeds",
+   "types": [
+    [
+     "Q51645",
+     "ecumenical council"
+    ]
+   ],
+   "classes": [
+    "event"
+   ]
+  },
+  {
+   "row": "axis/texts/greek-latin-syriac-coptic-armenian-ethiopic-and",
+   "occupations": [
+    [
+     "Q36180",
+     "writer"
+    ],
+    [
+     "Q1234713",
+     "theologian"
+    ],
+    [
+     "Q482980",
+     "author"
+    ],
+    [
+     "Q201788",
+     "historian"
+    ]
+   ],
+   "years": [
+    100,
+    1500
+   ],
+   "classes": [
+    "person"
+   ],
+   "take": [
+    [
+     "Q434222",
+     "Aphrahat"
+    ],
+    [
+     "Q8018",
+     "Augustine of Hippo"
+    ]
+   ]
+  },
+  {
+   "row": "axis/texts/hymns",
+   "occupations": [
+    [
+     "Q36834",
+     "composer"
+    ]
+   ],
+   "classes": [
+    "person"
+   ]
+  },
+  {
+   "row": "axis/texts/modern-bible-translation-in-the-languages-of",
+   "occupations": [
+    [
+     "Q24262584",
+     "Bible translator"
+    ]
+   ],
+   "classes": [
+    "person"
+   ]
+  },
+  {
+   "row": "axis/life/childhood-women-monks-and-nuns-clergy-and",
+   "occupations": [
+    [
+     "Q733786",
+     "monk"
+    ],
+    [
+     "Q191808",
+     "nun"
+    ],
+    [
+     "Q548320",
+     "friar"
+    ],
+    [
+     "Q28146366",
+     "Christian nun"
+    ],
+    [
+     "Q189829",
+     "hermit"
+    ]
+   ],
+   "classes": [
+    "person"
+   ]
+  },
+  {
+   "row": "axis/arts/house-churches-basilicas-rock-churches-stave-churches",
+   "types": [
+    [
+     "Q746310",
+     "stave church"
+    ],
+    [
+     "Q1404292",
+     "rock-cut church"
+    ]
+   ],
+   "classes": [
+    "monument"
+   ],
+   "take": [
+    [
+     "Q210678",
+     "Urnes Stave Church"
+    ],
+    [
+     "Q1473691",
+     "Christian Building, Dura-Europos"
+    ]
+   ]
+  },
+  {
+   "row": "axis/arts/house-churches-basilicas-rock-churches-stave-churches",
+   "types": [
+    [
+     "Q120560",
+     "minor basilica"
+    ]
+   ],
+   "classes": [
+    "monument"
+   ]
+  },
+  {
+   "row": "axis/practice/pilgrimage-jerusalem-rome-santiago-lalibela-guadalupe-sinai",
+   "take": [
+    [
+     "Q205136",
+     "Santiago de Compostela Cathedral"
+    ],
+    [
+     "Q305419",
+     "Basilica of Our Lady of Guadalupe"
+    ],
+    [
+     "Q2900045",
+     "Bete Abba Libanos"
+    ]
+   ]
+  }
+ ]
+}
