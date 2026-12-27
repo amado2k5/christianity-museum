@@ -7,7 +7,7 @@ of [islam.museum](https://islam.museum).
 
 - The churches are set beside each other, each in its own words. The museum speaks in a neutral voice and prefers none.
 - Every record names its source and the source's licence. Original books, PDFs, page images and pictures are not kept here.
-- AI agents built this. No person has yet checked the texts, the names or the pictures.
+- AI agents built this. No person has checked the texts, the names or the pictures.
 - The parts that the four museums of religions share are in [religions-engine](https://github.com/amado2k5/religions-engine).
 
 ## See the prototype

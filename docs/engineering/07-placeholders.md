@@ -1,6 +1,6 @@
 # Every placeholder in the prototype
 
-Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 236 places on 23 pages. Everything else on the pages has a source.
+Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 234 places on 23 pages. Everything else on the pages has a source.
 
 ## `/`
 
@@ -92,9 +92,7 @@ Made by `prototype-kit/gaps.mjs` from `prototype/placeholders.json`: 236 places 
 |---|---|
 | Easter, Pascha | no table of its dates is on file |
 | the year of each church | we have no Coptic, Ethiopian or Armenian church calendar yet |
-| place of the recording | the file does not state it |
-| the words | nobody has written them down for this museum yet |
-| chant of other churches | no recording or score of Ethiopian, Coptic, Byzantine, Armenian or Indian chant is on file |
+| chant of the Ethiopian, Coptic, Byzantine, Armenian, East Syriac and Indian churches | we have no recording whose singers have clearly agreed |
 
 ## `/feasts/epiphany/`
 

@@ -20,3 +20,4 @@ One line each, with the reason. Decisions for all four museums are in `religions
 | 14 | 2026-12-26 | Search stands open on a phone too. This replaces decision 13. | A fresh reader could not find it in the menu. |
 | 15 | 2026-12-26 | English is the second column of a text. | On a phone two columns fit, and one of them should be readable to most visitors. |
 | 16 | 2026-12-26 | Gaps are quiet, and their reasons stand at the end of the page. | A box with a reason in every cell was louder than the churches' own words. |
+| 17 | 2026-12-26 | The recorded Chaldean prayer is taken out; the page says why. | Nothing shows that the singers agreed to the open licence. Gemini was asked. |
