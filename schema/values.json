@@ -14,9 +14,9 @@
    "Greek Orthodox Patriarch of Antioch",
    "Moderator of the General Assembly of the Church of Scotland",
    "Patriarch and Catholicos of Ethiopia",
+   "Patriarch of Alexandria",
    "Patriarch of the Eritrean Tewahedo Orthodox Church",
    "Pope",
-   "Pope of the Coptic Orthodox Church",
    "Supreme Bishop",
    "Syriac Patriarch of Antioch"
   ]
@@ -31,7 +31,8 @@
    "Basilian monks": "monk"
   },
   "out": {
-   "Pope": "an office, not an occupation"
+   "Pope": "an office, not an occupation",
+   "Anabaptism": "a movement, not an occupation; the church of a person needs a statement of its own with a source"
   }
  }
 }

@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "about": "Written by \"museum flags:lock\": every record with each protective flag that it carries. The file only grows. A flag of this file leaves a record only with a line of two readers in content/reviews/flags.json. \"closed\" counts what left without a word; \"museum ingest\" writes it.",
+ "flags": {
+  "contested": [],
+  "human-remains": [],
+  "image-withheld": [],
+  "modern-dead": [],
+  "no-depiction": [
+   "person/bartholomew-the-apostle",
+   "person/david",
+   "person/james-the-elder",
+   "person/john-the-evangelist",
+   "person/joseph-570",
+   "person/mary-magdalene",
+   "person/matthew-the-apostle",
+   "person/thomas-the-apostle"
+  ],
+  "prophet-depiction": []
+ }
+}

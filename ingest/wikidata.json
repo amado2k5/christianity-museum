@@ -98,7 +98,6 @@
   ["Q666860", "Church of Norway"],
   ["Q49378", "Coptic Catholic Church"],
   ["Q188307", "The Salvation Army"],
-  ["Q2376576", "Syriac Orthodox Church of Germany"],
   ["Q752474", "Ukrainian Orthodox Church (Moscow Patriarchate)"],
   ["Q494890", "Assemblies of God"],
   ["Q203179", "Assyrian Church of the East"],
@@ -355,7 +354,8 @@
  ],
  "faith": [
   ["Q5043", "Christianity"],
-  ["Q194253", "Evangelicalism"]
+  ["Q194253", "Evangelicalism"],
+  ["Q2376576", "Syriac Orthodox Church of Germany"]
  ],
  "own_kinds": ["church", "council"],
  "saint": [
@@ -448,7 +448,7 @@
   ["Q60719", "Ecumenical Patriarch of Constantinople"],
   ["Q2320915", "Catholicos of All Armenians"],
   ["Q171692", "patriarch"],
-  ["Q58451", "Pope of the Coptic Orthodox Church"],
+  ["Q58451", "Pope of the Coptic Orthodox Church", "Patriarch of Alexandria"],
   ["Q781123", "Catholicos-Patriarch of All Georgia"],
   ["Q48774623", "Syriac Patriarch of Antioch"],
   ["Q60000516", "Armenian Patriarch of Constantinople"],

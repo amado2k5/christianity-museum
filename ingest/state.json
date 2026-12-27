@@ -4,7 +4,8 @@
  "shards": {
   "schema": "base",
   "selected-first": "first",
-  "selected-places": "places"
+  "selected-places": "places",
+  "wikidata": "wikidata"
  },
  "heirs": {},
  "open": {}

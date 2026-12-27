@@ -4,8 +4,13 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "2708b72f244c49a9720a9d4c4331df70da222f95a922c1a0b7325b37f5a6f7df",
+   "inputs": "cf96395f1d88d14ed570b6dca06e915aba2bb19314761ea2f5bf3034db9d8adc",
    "after": ""
+  },
+  {
+   "name": "wikidata",
+   "inputs": "3230061904753c8833c3a56bf9d7267fb2a4b0726359f85ffdc193ee1a6ddff9",
+   "after": "28460e48e27484871e9e59a349ec4e529fb8a3189b2018c86ad58bc6cac610f3"
   },
   {
    "name": "first",
