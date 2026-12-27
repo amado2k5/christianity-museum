@@ -1,0 +1,5825 @@
+{
+ "v": 1,
+ "about": "Communities of every family of the must-have list, by the alphabet. A sentence of belief stands in \"said\" with the community that says it.",
+ "by": "tools/ingest/communities.py: the sentences are written in the script, the numbers and places are read in the harvest",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "tradition/african-instituted-churches",
+   "kind": "family",
+   "label": "African Instituted Churches",
+   "desc": "Churches that Africans began by themselves, and not missionaries from another continent.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In South Africa 51 percent of the Christians belong to African Independent Churches, by an estimate of 2020.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Kenya",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "South Africa",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/african-methodist-episcopal-church",
+   "kind": "church",
+   "label": "African Methodist Episcopal Church",
+   "desc": "Richard Allen and fifteen others organised this church in Philadelphia in 1816.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The catechism of the church says why: white Christians did not let them worship and take communion as equals.",
+     "s": 1,
+     "by": "tradition/african-methodist-episcopal-church"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/methodists",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "founded_in",
+     "place/philadelphia",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/ame-catechism",
+     "line": "books-public-domain/archive-org/29504276.4764.emory.edu/29504276_4764_djvu.txt",
+     "loc": "p. 38",
+     "url": "https://archive.org/details/29504276.4764.emory.edu"
+    },
+    {
+     "id": "source/ame-catechism",
+     "line": "books-public-domain/archive-org/29504276.4764.emory.edu/29504276_4764_djvu.txt",
+     "loc": "p. 40",
+     "url": "https://archive.org/details/29504276.4764.emory.edu"
+    }
+   ]
+  },
+  {
+   "id": "tradition/aladura-churches",
+   "kind": "family",
+   "label": "Aladura Churches",
+   "names": [
+    {
+     "t": "Aladura",
+     "lang": "yo",
+     "s": 3
+    }
+   ],
+   "desc": "Churches of the Yoruba lands of Nigeria. They grew fast during a revival in the 1930s.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "The Church of the Lord (Aladura) baptises believers only, by putting them under water.",
+     "s": 1,
+     "by": "tradition/aladura-churches"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/african-instituted-churches",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/aladura-and-covid",
+     "line": "articles/thin/aladura-covid-tv.pdf",
+     "loc": "page 3 of the file",
+     "url": "https://theologiaviatorum.org/index.php/tv/article/download/138/368"
+    },
+    {
+     "id": "source/aladura-articles-of-faith",
+     "line": "docs/church-statements/aladura-article-of-faith.txt",
+     "loc": "at character 1359 of the machine-read text",
+     "url": "https://www.aladura.net/faith-statement.html"
+    },
+    {
+     "id": "source/aladura-and-covid",
+     "line": "articles/thin/aladura-covid-tv.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://theologiaviatorum.org/index.php/tv/article/download/138/368"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00021.jsonl.gz",
+     "loc": "Q738020",
+     "url": "https://www.wikidata.org/wiki/Q738020"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ambrosian-church-of-milan",
+   "kind": "sect",
+   "label": "Ambrosian church of Milan",
+   "desc": "The Catholic Encyclopedia of 1907 says that the church of Milan keeps its own liturgy, named after its bishop Ambrose. No direct evidence shows that he wrote it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Ambrosian Liturgy and Rite\", p. 394",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/amish",
+   "kind": "sect",
+   "label": "Amish",
+   "names": [
+    {
+     "t": "Amische",
+     "lang": "de",
+     "s": 1
+    },
+    {
+     "t": "Amisch",
+     "lang": "pdc",
+     "s": 1
+    }
+   ],
+   "desc": "A branch of the Mennonites. Their third settlement in Ohio was in Butler county.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/mennonites",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/grubb-mennonites-of-butler-county",
+     "line": "books-public-domain/archive-org/historyofmennoni00grub/historyofmennoni00grub_djvu.txt",
+     "loc": "at character 2441 of the machine-read text",
+     "url": "https://archive.org/details/historyofmennoni00grub"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00004.jsonl.gz",
+     "loc": "Q104444",
+     "url": "https://www.wikidata.org/wiki/Q104444"
+    }
+   ]
+  },
+  {
+   "id": "tradition/anglican-church-of-melanesia",
+   "kind": "church",
+   "label": "Anglican Church of Melanesia",
+   "desc": "In the Solomon Islands 32 percent of the people belong to this church, by the census of 2019.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/anglican-communion",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/norfolk-island",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Solomon Islands",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/armstrong-melanesian-mission",
+     "line": "books-public-domain/archive-org/historyofmelanes00arms/historyofmelanes00arms_djvu.txt",
+     "loc": "at character 12464 of the machine-read text",
+     "url": "https://archive.org/details/historyofmelanes00arms"
+    }
+   ]
+  },
+  {
+   "id": "tradition/anglican-communion",
+   "kind": "family",
+   "label": "Anglican Communion",
+   "desc": "The Church of England and the churches in communion with it.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Anglicanism\", p. 498",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/armenian-apostolic-church",
+   "kind": "church",
+   "label": "Armenian Apostolic Church",
+   "names": [
+    {
+     "t": "Հայ Առաքելական Եկեղեցի",
+     "lang": "hy",
+     "s": 5
+    }
+   ],
+   "desc": "The church of the Armenians. Its patriarchal seat went back to Etchmiadzin in 1441.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The church names the apostles Thaddeus and Bartholomew as its founders.",
+     "s": 1,
+     "by": "tradition/armenian-apostolic-church"
+    },
+    {
+     "k": "record",
+     "t": "In the census of 2022, about 97.5 percent of the people of Armenia named this church.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/oriental-orthodox-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/etchmiadzin",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/dvin",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "place/ani",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "p. 56",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    },
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "p. 3",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Armenia",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "p. 35",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    },
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "p. 49",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00020.jsonl.gz",
+     "loc": "Q683724",
+     "url": "https://www.wikidata.org/wiki/Q683724"
+    }
+   ]
+  },
+  {
+   "id": "tradition/armenian-catholic-church",
+   "kind": "church",
+   "label": "Armenian Catholic Church",
+   "names": [
+    {
+     "t": "Հայ կաթողիկե եկեղեցի",
+     "lang": "hy",
+     "s": 2
+    }
+   ],
+   "desc": "Armenians in communion with the pope. The Catholic Encyclopedia of 1909 says that their patriarch always takes the name Peter.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/san-lazzaro-degli-armeni",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 237",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/hill-diatessaron",
+     "line": "books-public-domain/archive-org/adissertationont00hilluoft/adissertationont00hilluoft_djvu.txt",
+     "loc": "p. 4",
+     "url": "https://archive.org/details/adissertationont00hilluoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q64842",
+     "url": "https://www.wikidata.org/wiki/Q64842"
+    }
+   ]
+  },
+  {
+   "id": "tradition/armenian-catholicosate-of-cilicia",
+   "kind": "church",
+   "label": "Armenian Catholicosate of the Great House of Cilicia",
+   "names": [
+    {
+     "t": "Մեծի Տանն Կիլիկիո Կաթողիկոսություն",
+     "lang": "hy",
+     "s": 1
+    },
+    {
+     "t": "كاثوليكوسية بيت كيليكيا الكبير",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "A seat of the Armenian Church. The Armenian patriarchs lived at Sis in Cilicia from 1293 to 1441. Then the main seat went back to Etchmiadzin.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/oriental-orthodox-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "p. 56",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00020.jsonl.gz",
+     "loc": "Q693678",
+     "url": "https://www.wikidata.org/wiki/Q693678"
+    }
+   ]
+  },
+  {
+   "id": "tradition/assyrian-church-of-the-east",
+   "kind": "church",
+   "label": "Assyrian Church of the East",
+   "names": [
+    {
+     "t": "كنيسة المشرق الآشورية",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "Nearly one in five Christians of Iraq belongs to this church.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "The catechism of the church says that its ancient list has 22 books of the New Testament.",
+     "s": 1,
+     "by": "tradition/assyrian-church-of-the-east"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/church-of-the-east",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Iraq",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/assyrian-church-catechism",
+     "line": "docs/leads-2026-12-27/assyrian-church-catechism-vol1-2025.pdf",
+     "loc": "page 20 of the file",
+     "url": "https://marandrious.org/documents/Catechism_of_the_Assyrian_Church_of_the_East_revised_2025.pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q203179",
+     "url": "https://www.wikidata.org/wiki/Q203179"
+    }
+   ]
+  },
+  {
+   "id": "tradition/azusa-street-mission",
+   "kind": "sect",
+   "label": "Apostolic Faith Mission of Azusa Street",
+   "desc": "In April 1906 people at a Black prayer meeting in Los Angeles began to speak in tongues. In 1909 the mission at 312 Azusa Street was the main voice of the movement.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/pentecostal-churches"
+    ],
+    [
+     "seat_at",
+     "place/los-angeles"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gift-of-tongues-1909",
+     "line": "books-public-domain/archive-org/jstor-3155190/3155190_djvu.txt",
+     "loc": "p. 196",
+     "url": "https://archive.org/details/jstor-3155190"
+    }
+   ]
+  },
+  {
+   "id": "tradition/baptists",
+   "kind": "family",
+   "label": "Baptists",
+   "desc": "Churches that baptise by putting the whole body under water.",
+   "rel": [
+    [
+     "related_to",
+     "place/serampore",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "place/savannah",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/baptist-encyclopaedia",
+     "line": "books-public-domain/archive-org/baptistencyclope01cathuoft/baptistencyclope01cathuoft_djvu.txt",
+     "loc": "at character 319572 of the machine-read text",
+     "url": "https://archive.org/details/baptistencyclope01cathuoft"
+    },
+    {
+     "id": "source/baptist-encyclopaedia",
+     "line": "books-public-domain/archive-org/baptistencyclope01cathuoft/baptistencyclope01cathuoft_djvu.txt",
+     "loc": "p. 183",
+     "url": "https://archive.org/details/baptistencyclope01cathuoft"
+    },
+    {
+     "id": "source/du-bois-negro-church",
+     "line": "books-public-domain/archive-org/negrochurchrepor00dubo/negrochurchrepor00dubo_djvu.txt",
+     "loc": "p. 33",
+     "url": "https://archive.org/details/negrochurchrepor00dubo"
+    }
+   ]
+  },
+  {
+   "id": "tradition/batak-christian-protestant-church",
+   "kind": "church",
+   "label": "Batak Christian Protestant Church (HKBP)",
+   "names": [
+    {
+     "t": "Huria Kristen Batak Protestan",
+     "lang": "bbc",
+     "s": 3
+    }
+   ],
+   "desc": "The church of the Batak people. Its church buildings may follow the plan of the Batak house, with three rooms.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/lutheran-churches",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "seat_at",
+     "place/tarutung",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/hkbp-architecture",
+     "line": "articles/thin/hkbp-architecture-dunamis.pdf",
+     "loc": "page 17 of the file",
+     "url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/1355/463"
+    },
+    {
+     "id": "source/hkbp-in-malaya",
+     "line": "articles/thin/hkbp-malaya-vocatio-dei.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://zenodo.org/records/12587846/files/Nyanyian%20Tuhan%20di%20Negeri%20Asing.pdf?download=1"
+    },
+    {
+     "id": "source/hkbp-architecture",
+     "line": "articles/thin/hkbp-architecture-dunamis.pdf",
+     "loc": "page 21 of the file",
+     "url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/1355/463"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00042.jsonl.gz",
+     "loc": "Q3498417",
+     "url": "https://www.wikidata.org/wiki/Q3498417"
+    }
+   ]
+  },
+  {
+   "id": "tradition/benedictines",
+   "kind": "order",
+   "label": "Benedictines",
+   "names": [
+    {
+     "t": "Ordo Sancti Benedicti",
+     "lang": "la",
+     "s": 2
+    }
+   ],
+   "desc": "Monks who live by the Rule of Benedict. Monte Cassino in Italy is their great monastery.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/monte-cassino",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/new-norcia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, p. 458",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Abbey\", p. 16",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00005.jsonl.gz",
+     "loc": "Q131132",
+     "url": "https://www.wikidata.org/wiki/Q131132"
+    }
+   ]
+  },
+  {
+   "id": "tradition/bogomils",
+   "kind": "movement",
+   "label": "Bogomils",
+   "names": [
+    {
+     "t": "Богомили",
+     "lang": "bg",
+     "s": 1
+    }
+   ],
+   "desc": "A movement of the Balkans that existed perhaps as early as the tenth century. Later it had many members in Bulgaria.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, article \"Cathari\", p. 436",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q204095",
+     "url": "https://www.wikidata.org/wiki/Q204095"
+    }
+   ]
+  },
+  {
+   "id": "tradition/bulgarian-orthodox-church",
+   "kind": "church",
+   "label": "Bulgarian Orthodox Church",
+   "names": [
+    {
+     "t": "Българска православна църква",
+     "lang": "bg",
+     "s": 2
+    }
+   ],
+   "desc": "The Bulgarian church got a head of its own, the exarch, in 1870. When Fortescue wrote in 1908 it was still not in communion with Constantinople.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In the census of 2021, 69.3 percent of the people of Bulgaria were Eastern Orthodox, most of them of this church.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 316",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Bulgaria",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00009.jsonl.gz",
+     "loc": "Q242758",
+     "url": "https://www.wikidata.org/wiki/Q242758"
+    }
+   ]
+  },
+  {
+   "id": "tradition/cathars",
+   "kind": "movement",
+   "label": "Cathars",
+   "desc": "A movement of the Middle Ages. The Greek word behind the name means pure. The first country where it appeared was in Eastern Europe.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, article \"Cathari\", p. 435",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/catholic-charismatics-of-timbunmeli",
+   "kind": "sect",
+   "label": "Catholic charismatics of Timbunmeli",
+   "desc": "A Catholic charismatic movement reached this village in Papua New Guinea in the 1990s.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/women-and-spirits-in-the-sepik",
+     "line": "articles/thin/png-sepik-mary-mdpi.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://www.mdpi.com/2077-1444/12/4/270/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/catholic-church",
+   "kind": "church",
+   "label": "Catholic Church",
+   "names": [
+    {
+     "t": "Ecclesia Catholica Romana",
+     "lang": "la",
+     "s": 3
+    },
+    {
+     "t": "Chiesa cattolica",
+     "lang": "it",
+     "s": 3
+    },
+    {
+     "t": "Iglesia católica",
+     "lang": "es",
+     "s": 3
+    },
+    {
+     "t": "Igreja Católica",
+     "lang": "pt",
+     "s": 3
+    },
+    {
+     "t": "Église catholique",
+     "lang": "fr",
+     "s": 3
+    }
+   ],
+   "desc": "The church that is in communion with the pope, the bishop of Rome. It holds the Latin church and the Eastern Catholic churches together.",
+   "rel": [
+    [
+     "seat_at",
+     "place/rome",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "place/trent",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, p. 374",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, p. 645",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q9592",
+     "url": "https://www.wikidata.org/wiki/Q9592"
+    }
+   ]
+  },
+  {
+   "id": "tradition/chaldean-catholic-church",
+   "kind": "church",
+   "label": "Chaldean Catholic Church",
+   "names": [
+    {
+     "t": "الكنيسة الكلدانية الكاثوليكية",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "About two thirds of the Christians of Iraq belong to this church.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/alqosh",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Iraq",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop10herbuoft/catholicencyclop10herbuoft_djvu.txt",
+     "loc": "vol. 10, article \"Monasticism, Eastern\", p. 472",
+     "url": "https://archive.org/details/catholicencyclop10herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q64868",
+     "url": "https://www.wikidata.org/wiki/Q64868"
+    }
+   ]
+  },
+  {
+   "id": "tradition/cherubim-and-seraphim",
+   "kind": "church",
+   "label": "Cherubim and Seraphim Church",
+   "desc": "Moses Orimolade Tunolase and Christianah Abiodun Akinsowon founded this church in Nigeria. It later parted into many groups.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/aladura-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/cherubim-and-seraphim-unification",
+     "line": "articles/thin/cs-unification-adabiya.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://ejournal.insuriponorogo.ac.id/index.php/adabiya/article/download/1490/836"
+    }
+   ]
+  },
+  {
+   "id": "tradition/christ-apostolic-church",
+   "kind": "church",
+   "label": "Christ Apostolic Church",
+   "desc": "A great revival at Ilesa in 1930 led to this church. The young man Joseph Ayo Babalola led it.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The church itself begins its history about 1918, with a prayer group in Ijebu-Ode that called itself the Precious Stone Society.",
+     "s": 1,
+     "by": "tradition/christ-apostolic-church"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/aladura-churches",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/ilesa",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/christ-apostolic-prayer-mountains",
+     "line": "articles/thin/cac-prayer-mountains-mdpi.pdf",
+     "loc": "page 3 of the file",
+     "url": "https://www.mdpi.com/2077-1444/13/12/1205/pdf"
+    },
+    {
+     "id": "source/christ-apostolic-church-about",
+     "line": "docs/church-statements/christ-apostolic-church-about.txt",
+     "loc": "at character 345 of the machine-read text",
+     "url": "https://cac-worldwide.org/home/about"
+    },
+    {
+     "id": "source/aladura-and-covid",
+     "line": "articles/thin/aladura-covid-tv.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://theologiaviatorum.org/index.php/tv/article/download/138/368"
+    }
+   ]
+  },
+  {
+   "id": "tradition/christian-science",
+   "kind": "church",
+   "label": "Christian Science",
+   "desc": "A movement founded by Mary Baker Eddy. Its textbook is Science and Health, with a part called Key to the Scriptures.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/mary-baker-eddy-and-her-book",
+     "line": "books-public-domain/archive-org/mary-baker-eddy-and-her-book-science-and/Mary_Baker_Eddy_and_Her_Book_Science_and_djvu.txt",
+     "loc": "at character 41990 of the machine-read text",
+     "url": "https://archive.org/details/mary-baker-eddy-and-her-book-science-and"
+    }
+   ]
+  },
+  {
+   "id": "tradition/christians-of-socotra",
+   "kind": "sect",
+   "label": "Christians of Socotra",
+   "desc": "A Christian community on the island of Socotra. It died out about the seventeenth century.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/church-of-the-east"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop14herbuoft/catholicencyclop14herbuoft_djvu.txt",
+     "loc": "vol. 14, p. 414",
+     "url": "https://archive.org/details/catholicencyclop14herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-caucasian-albania",
+   "kind": "church",
+   "label": "Church of Caucasian Albania",
+   "desc": "A church by the Caspian Sea with a patriarch of its own. In the early eighth century the Armenian catholicos kept it in communion with the Armenian church.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "p. 45",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-cyprus",
+   "kind": "church",
+   "label": "Church of Cyprus",
+   "names": [
+    {
+     "t": "Εκκλησία της Κύπρου",
+     "lang": "el",
+     "s": 1
+    }
+   ],
+   "desc": "The bishops of Cyprus say that their church comes from the apostle Barnabas. The Council of Ephesus recognised it as independent of Antioch.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/ephesus",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 290",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q59776",
+     "url": "https://www.wikidata.org/wiki/Q59776"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-england",
+   "kind": "church",
+   "label": "Church of England",
+   "desc": "The established church of England.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/anglican-communion"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Anglicanism\", p. 498",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-greece",
+   "kind": "church",
+   "label": "Church of Greece",
+   "names": [
+    {
+     "t": "Εκκλησία της Ελλάδος",
+     "lang": "el",
+     "s": 1
+    }
+   ],
+   "desc": "When the Greeks fought for their own state, they declared their church free from the patriarch of Constantinople.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ecumenical-patriarchate-of-constantinople",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 312",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q59778",
+     "url": "https://www.wikidata.org/wiki/Q59778"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-nigeria",
+   "kind": "church",
+   "label": "Church of Nigeria (Anglican Communion)",
+   "desc": "Its history began in 1842, when missionaries of the Church Missionary Society landed at Badagry.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/anglican-communion",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/abeokuta",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/anglican-church-in-nigeria",
+     "line": "articles/thin/nigeria-anglican-oyebanjo.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://zenodo.org/records/12574754/files/The%20Church%20of%20Nigeria%20Anglican%20Communion.pdf?download=1"
+    },
+    {
+     "id": "source/african-missionary-heroes",
+     "line": "books-public-domain/archive-org/africanmissiona00kummgoog/africanmissiona00kummgoog_djvu.txt",
+     "loc": "p. 52",
+     "url": "https://archive.org/details/africanmissiona00kummgoog"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-north-india",
+   "kind": "church",
+   "label": "Church of North India",
+   "desc": "The Baptist mission of Orissa in time went into this united church.",
+   "rel": [
+    [
+     "related_to",
+     "place/cuttack"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/baptist-women-in-orissa",
+     "line": "articles/thin/orissa-baptist-women-mdpi.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://www.mdpi.com/2077-1444/15/4/450/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-nubia",
+   "kind": "church",
+   "label": "Church of Makuria",
+   "desc": "The church of a kingdom in Nubia, from the middle of the sixth century to 1113 and later. It stood close to the church of Alexandria.",
+   "rel": [
+    [
+     "seat_at",
+     "place/old-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/faras",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/church-of-makuria",
+     "line": "articles/east/pam-makuria-church.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://pam-journal.pl/issues/27-vol-27-issue-1-regular-issue/short-history-of-the-church-of-makuria-mid-6th-early-12th-century/pdf/019cd9b2-276f-72be-9617-4f3712648eca"
+    },
+    {
+     "id": "source/church-of-makuria",
+     "line": "articles/east/pam-makuria-church.pdf",
+     "loc": "page 17 of the file",
+     "url": "https://pam-journal.pl/issues/27-vol-27-issue-1-regular-issue/short-history-of-the-church-of-makuria-mid-6th-early-12th-century/pdf/019cd9b2-276f-72be-9617-4f3712648eca"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-pentecost",
+   "kind": "church",
+   "label": "The Church of Pentecost",
+   "desc": "A Pentecostal church of Ghana. James McKeown founded it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/pentecostal-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/church-of-pentecost-and-trees",
+     "line": "articles/thin/cop-eco-mission-mdpi.pdf",
+     "loc": "page 3 of the file",
+     "url": "https://www.mdpi.com/2077-1444/16/1/77/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-scotland",
+   "kind": "church",
+   "label": "Church of Scotland",
+   "names": [
+    {
+     "t": "Eaglais na h-Alba",
+     "lang": "gd",
+     "s": 2
+    }
+   ],
+   "desc": "In the census of 2011 it was the largest church of Scotland, with 32 percent of the people.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "United Kingdom",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, p. 765",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00024.jsonl.gz",
+     "loc": "Q922480",
+     "url": "https://www.wikidata.org/wiki/Q922480"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-sinai",
+   "kind": "church",
+   "label": "Church of Sinai",
+   "desc": "Its archbishop is the head of the monks of Mount Sinai. Fortescue wrote in 1908 that this church of a handful of monks stands on the same plane as the church of Russia.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church"
+    ],
+    [
+     "seat_at",
+     "place/saint-catherines-monastery-sinai"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 311",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-sweden",
+   "kind": "church",
+   "label": "Church of Sweden",
+   "names": [
+    {
+     "t": "Svenska kyrkan",
+     "lang": "sv",
+     "s": 2
+    }
+   ],
+   "desc": "It came under the influence of the Lutheran Reformation in the sixteenth century.",
+   "said": [
+    {
+     "k": "record",
+     "t": "The church counts about 53 percent of the citizens of Sweden as members (report of 2023).",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/lutheran-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/swedish-rite",
+     "line": "books-public-domain/archive-org/swedishritetrans00luthuoft/swedishritetrans00luthuoft_djvu.txt",
+     "loc": "at character 5665 of the machine-read text",
+     "url": "https://archive.org/details/swedishritetrans00luthuoft"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Sweden",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00022.jsonl.gz",
+     "loc": "Q749243",
+     "url": "https://www.wikidata.org/wiki/Q749243"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-the-east",
+   "kind": "church",
+   "label": "Church of the East",
+   "desc": "A Syriac church that grew east of the Roman empire. Its communities reached Socotra, Malabar and China. Older books call it Nestorian.",
+   "rel": [
+    [
+     "seat_at",
+     "place/ctesiphon",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "place/nisibis",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/merv",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop14herbuoft/catholicencyclop14herbuoft_djvu.txt",
+     "loc": "vol. 14, p. 414",
+     "url": "https://archive.org/details/catholicencyclop14herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, article \"Catholicos\", p. 454",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, article \"Nisibis\", p. 84",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/saeki-nestorian-monument",
+     "line": "books-public-domain/archive-org/nestorianmove00saekuoft/nestorianmove00saekuoft_djvu.txt",
+     "loc": "p. 243",
+     "url": "https://archive.org/details/nestorianmove00saekuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-the-east-in-central-asia",
+   "kind": "sect",
+   "label": "Church of the East in Central Asia",
+   "desc": "Hundreds of gravestones in what is now Kyrgyzstan name men, women and children of this community between 1248 and 1345.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/church-of-the-east",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/kara-djigach",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/semirechye-epitaphs",
+     "line": "articles/east/semirechye-630-epitaphs.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/328726EC789C13B91E33C8587298B899/S135618632200044Xa.pdf/div-class-title-a-rise-and-fall-of-a-chaghadaid-community-demographic-growth-and-crisis-in-late-medieval-semirech-ye-zhetysu-em-class-italic-circa-em-1248-1345-div.pdf"
+    },
+    {
+     "id": "source/semirechye-epitaphs",
+     "line": "articles/east/semirechye-630-epitaphs.pdf",
+     "loc": "page 4 of the file",
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/328726EC789C13B91E33C8587298B899/S135618632200044Xa.pdf/div-class-title-a-rise-and-fall-of-a-chaghadaid-community-demographic-growth-and-crisis-in-late-medieval-semirech-ye-zhetysu-em-class-italic-circa-em-1248-1345-div.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-the-east-in-china",
+   "kind": "sect",
+   "label": "Church of the East in China",
+   "names": [
+    {
+     "t": "景教",
+     "lang": "zh",
+     "s": 4
+    }
+   ],
+   "desc": "A stone at Xi’an tells that Olopen came to the Chinese capital in 635 and that the emperor had a minister receive him.",
+   "said": [
+    {
+     "k": "record",
+     "t": "The stone dates itself to the year 781.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/church-of-the-east",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/xian",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/dunhuang",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, article \"China\", p. 669",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    },
+    {
+     "id": "source/holm-nestorian-monument",
+     "line": "books-public-domain/archive-org/nestorianmonume00holmgoog/nestorianmonume00holmgoog_djvu.txt",
+     "loc": "at character 27845 of the machine-read text",
+     "url": "https://archive.org/details/nestorianmonume00holmgoog"
+    },
+    {
+     "id": "source/saeki-nestorian-monument",
+     "line": "books-public-domain/archive-org/nestorianmove00saekuoft/nestorianmove00saekuoft_djvu.txt",
+     "loc": "p. 61",
+     "url": "https://archive.org/details/nestorianmove00saekuoft"
+    },
+    {
+     "id": "source/saeki-nestorian-monument",
+     "line": "books-public-domain/archive-org/nestorianmove00saekuoft/nestorianmove00saekuoft_djvu.txt",
+     "loc": "p. 65",
+     "url": "https://archive.org/details/nestorianmove00saekuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00053.jsonl.gz",
+     "loc": "Q13417194",
+     "url": "https://www.wikidata.org/wiki/Q13417194"
+    }
+   ]
+  },
+  {
+   "id": "tradition/church-of-uganda",
+   "kind": "church",
+   "label": "Church of Uganda",
+   "desc": "The Anglican church of Uganda. In the census of 2014, 32 percent of the people named it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/anglican-communion",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/namirembe",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Uganda",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/portal-uganda-1893",
+     "line": "books-public-domain/archive-org/britishmissionto00portuoft/britishmissionto00portuoft_djvu.txt",
+     "loc": "at character 21797 of the machine-read text",
+     "url": "https://archive.org/details/britishmissionto00portuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/churches-of-christ",
+   "kind": "family",
+   "label": "Disciples of Christ and Churches of Christ",
+   "desc": "A book of 1861 tells that Thomas Campbell laid the foundation of this movement in America and that his son Alexander carried it on.",
+   "said": [
+    {
+     "k": "told",
+     "t": "Alexander Campbell wrote that they wanted to leave the creeds behind and build on the apostles and prophets alone.",
+     "s": 1,
+     "by": "tradition/churches-of-christ"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/memoirs-of-thomas-campbell",
+     "line": "books-public-domain/archive-org/memoirsofelderth00campiala/memoirsofelderth00campiala_djvu.txt",
+     "loc": "p. 20",
+     "url": "https://archive.org/details/memoirsofelderth00campiala"
+    },
+    {
+     "id": "source/campbell-christian-system",
+     "line": "books-public-domain/archive-org/christiansystem010camp/christiansystem010camp_djvu.txt",
+     "loc": "at character 7221 of the machine-read text",
+     "url": "https://archive.org/details/christiansystem010camp"
+    }
+   ]
+  },
+  {
+   "id": "tradition/congregational-christian-church-of-samoa",
+   "kind": "church",
+   "label": "Congregational Christian Church of Samoa",
+   "desc": "In the census of 2021, 27 percent of the people of Samoa named this church.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Samoa",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/coptic-catholic-church",
+   "kind": "church",
+   "label": "Coptic Catholic Church",
+   "names": [
+    {
+     "t": "الكنيسة القبطية الكاثوليكية",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "Copts in communion with the pope. Pope Leo XIII set up their patriarchate again in 1895.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q49378",
+     "url": "https://www.wikidata.org/wiki/Q49378"
+    }
+   ]
+  },
+  {
+   "id": "tradition/coptic-orthodox-church",
+   "kind": "church",
+   "label": "Coptic Orthodox Church",
+   "names": [
+    {
+     "t": "الكنيسة القبطية الأرثوذكسية",
+     "lang": "ar",
+     "s": 4
+    }
+   ],
+   "desc": "The church of most Christians in Egypt.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In April 2023 the pope of this church estimated that 15 million Copts live in Egypt.",
+     "s": 0
+    },
+    {
+     "k": "told",
+     "t": "The evangelist Mark sowed the seed of the church in Egypt.",
+     "s": 1,
+     "by": "tradition/coptic-orthodox-church"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/oriental-orthodox-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/wadi-al-natrun",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/alexandria",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Egypt",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/butler-coptic-churches",
+     "line": "books-public-domain/archive-org/ancientcopticchu01butliala/ancientcopticchu01butliala_djvu.txt",
+     "loc": "at character 15314 of the machine-read text",
+     "url": "https://archive.org/details/ancientcopticchu01butliala"
+    },
+    {
+     "id": "source/butler-coptic-churches",
+     "line": "books-public-domain/archive-org/ancientcopticchu01butliala/ancientcopticchu01butliala_djvu.txt",
+     "loc": "at character 466472 of the machine-read text",
+     "url": "https://archive.org/details/ancientcopticchu01butliala"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Alexandria, The Church of\", p. 300",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q198998",
+     "url": "https://www.wikidata.org/wiki/Q198998"
+    }
+   ]
+  },
+  {
+   "id": "tradition/dominicans",
+   "kind": "order",
+   "label": "Dominicans",
+   "names": [
+    {
+     "t": "Ordo Praedicatorum",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "The Order of Preachers. Dominic, who was born in Castile and died in 1221, founded it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Dominic\", p. 106",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00005.jsonl.gz",
+     "loc": "Q131479",
+     "url": "https://www.wikidata.org/wiki/Q131479"
+    }
+   ]
+  },
+  {
+   "id": "tradition/donatists",
+   "kind": "church",
+   "label": "Donatists",
+   "desc": "A church of Roman North Africa. At the conference of Carthage in 411 it had 279 bishops and the Catholics had 286.",
+   "rel": [
+    [
+     "related_to",
+     "place/carthage",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/timgad",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, p. 34",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Donatists\", p. 127",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/dutch-reformed-church",
+   "kind": "church",
+   "label": "Dutch Reformed Church in South Africa",
+   "desc": "The church of the Dutch settlers at the Cape. At the end of the eighteenth century it had seven congregations and ten ministers there.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/mccarter-dutch-reformed-church",
+     "line": "books-public-domain/archive-org/dutchreformedch00mcagoog/dutchreformedch00mcagoog_djvu.txt",
+     "loc": "at character 21146 of the machine-read text",
+     "url": "https://archive.org/details/dutchreformedch00mcagoog"
+    }
+   ]
+  },
+  {
+   "id": "tradition/eastern-catholic-churches",
+   "kind": "family",
+   "label": "Eastern Catholic Churches",
+   "desc": "Churches of the East that are in communion with the pope and keep their own rites and leaders. Older books call them Uniat.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/eastern-orthodox-church",
+   "kind": "family",
+   "label": "Eastern Orthodox Church",
+   "names": [
+    {
+     "t": "Ορθόδοξη Εκκλησία",
+     "lang": "el",
+     "s": 2
+    },
+    {
+     "t": "православная церковь",
+     "lang": "ru",
+     "s": 2
+    },
+    {
+     "t": "الكنيسة الأرثوذكسية الشرقية",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "A family of churches that each govern themselves. Adrian Fortescue listed sixteen of them in 1908.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "An Orthodox catechism from Athens calls the Church a community of people who share one faith in Jesus Christ and the same sacraments, under canonical bishops.",
+     "s": 1,
+     "by": "tradition/eastern-orthodox-church"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "contents",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/moschake-orthodox-catechism",
+     "line": "books-public-domain/archive-org/catechismofortho00mosc/catechismofortho00mosc_djvu.txt",
+     "loc": "p. 34",
+     "url": "https://archive.org/details/catechismofortho00mosc"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q35032",
+     "url": "https://www.wikidata.org/wiki/Q35032"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ebionites",
+   "kind": "movement",
+   "label": "Ebionites",
+   "desc": "A name for one or more early Christian groups that were close to Judaism. It comes from an Aramaic word for poor men. Irenaeus is the first to use it.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Ebionites\", p. 242",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ecumenical-movement",
+   "kind": "movement",
+   "label": "Ecumenical movement",
+   "desc": "Work for unity between the churches. A large mission conference met in Edinburgh in 1910.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/edinburgh-1910",
+     "line": "books-public-domain/archive-org/edinburgh1910ana00gairuoft/edinburgh1910ana00gairuoft_djvu.txt",
+     "loc": "p. 5",
+     "url": "https://archive.org/details/edinburgh1910ana00gairuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ecumenical-patriarchate-of-constantinople",
+   "kind": "church",
+   "label": "Ecumenical Patriarchate of Constantinople",
+   "names": [
+    {
+     "t": "Οικουμενικό Πατριαρχείο Κωνσταντινουπόλεως",
+     "lang": "el",
+     "s": 2
+    },
+    {
+     "t": "İstanbul Rum Ortodoks Patrikhanesi",
+     "lang": "tr",
+     "s": 2
+    }
+   ],
+   "desc": "The church of the patriarch of Constantinople. In Fortescue’s list of 1908 it is the first of the Orthodox churches.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/constantinople",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "contents",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "at character 260 of the machine-read text",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q211004",
+     "url": "https://www.wikidata.org/wiki/Q211004"
+    }
+   ]
+  },
+  {
+   "id": "tradition/eritrean-catholic-church",
+   "kind": "church",
+   "label": "Eritrean Catholic Church",
+   "desc": "The Eastern Catholic church of Eritrea. Around 1909 the bishop for Ethiopia and Eritrea together lived at Keren.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/eritrean-orthodox-tewahedo-church",
+   "kind": "church",
+   "label": "Eritrean Orthodox Tewahedo Church",
+   "desc": "Most Christians of Eritrea belong to this church.",
+   "said": [
+    {
+     "k": "record",
+     "t": "A parish in Berlin had to go through a long process before it received its tabot from the main church in Asmara.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/oriental-orthodox-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/asmara",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Eritrea",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/eritrean-orthodox-berlin",
+     "line": "articles/east/eritrean-berlin.pdf",
+     "loc": "page 6 of the file",
+     "url": "https://www.mdpi.com/2077-1444/15/12/1471/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/estonian-apostolic-orthodox-church",
+   "kind": "church",
+   "label": "Estonian Apostolic Orthodox Church",
+   "names": [
+    {
+     "t": "Eesti Apostlik-Õigeusu Kirik",
+     "lang": "et",
+     "s": 1
+    }
+   ],
+   "desc": "One of the two Orthodox churches of Estonia. In the census of 2021, 2.3 percent of the people named it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Estonia",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00021.jsonl.gz",
+     "loc": "Q744826",
+     "url": "https://www.wikidata.org/wiki/Q744826"
+    }
+   ]
+  },
+  {
+   "id": "tradition/estonian-orthodox-church-of-the-moscow-patriarchate",
+   "kind": "church",
+   "label": "Estonian Orthodox Church of the Moscow Patriarchate",
+   "names": [
+    {
+     "t": "Moskva Patriarhaadi Eesti Õigeusu Kirik",
+     "lang": "et",
+     "s": 1
+    },
+    {
+     "t": "Эстонская православная христианская церковь",
+     "lang": "ru",
+     "s": 1
+    }
+   ],
+   "desc": "One of the two Orthodox churches of Estonia. In the census of 2021, 13.9 percent of the people named it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Estonia",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00036.jsonl.gz",
+     "loc": "Q2356956",
+     "url": "https://www.wikidata.org/wiki/Q2356956"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ethiopian-catholic-church",
+   "kind": "church",
+   "label": "Ethiopian Catholic Church",
+   "names": [
+    {
+     "t": "የኢትዮጵያ ካቶሊክ ቤተ ክርስቲያን",
+     "lang": "am",
+     "s": 1
+    }
+   ],
+   "desc": "Latin missionaries built up a church of the Ethiopian rite in communion with Rome. Around 1909 its bishop lived at Keren.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q64849",
+     "url": "https://www.wikidata.org/wiki/Q64849"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ethiopian-evangelical-church-mekane-yesus",
+   "kind": "church",
+   "label": "Ethiopian Evangelical Church Mekane Yesus",
+   "desc": "A church of Ethiopia that was established on 21 January 1959. Ethiopians and Lutheran missionaries wrote its constitution together.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/lutheran-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/mekane-yesus-pastor-or-prophet",
+     "line": "articles/thin/mekane-yesus-pastor-prophet-book.pdf",
+     "loc": "page 18 of the file",
+     "url": "https://zenodo.org/api/records/24915501/files/124f8fee-4901-46f4-938b-740c81410e30_book.pdf/content"
+    }
+   ]
+  },
+  {
+   "id": "tradition/evangelical-church-in-germany",
+   "kind": "church",
+   "label": "Evangelical Church in Germany",
+   "desc": "A union of Lutheran, Reformed and United regional churches. By figures of 2022 about 23 percent of the people of Germany belonged to it.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/lutheran-churches"
+    ],
+    [
+     "related_to",
+     "tradition/reformed-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Germany",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/evangelical-lutheran-church-in-tanzania",
+   "kind": "church",
+   "label": "Evangelical Lutheran Church in Tanzania",
+   "names": [
+    {
+     "t": "Kanisa la Kiinjili la Kilutheri Tanzania",
+     "lang": "sw",
+     "s": 1
+    }
+   ],
+   "desc": "The Lutheran church of Tanzania. Its northern diocese works in the lands of Meru and Kilimanjaro.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/lutheran-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/lutherans-in-meru",
+     "line": "articles/thin/akeri-1896-mdpi.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.mdpi.com/2077-1444/14/3/371/pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00029.jsonl.gz",
+     "loc": "Q1379898",
+     "url": "https://www.wikidata.org/wiki/Q1379898"
+    }
+   ]
+  },
+  {
+   "id": "tradition/finnish-orthodox-church",
+   "kind": "church",
+   "label": "Finnish Orthodox Church",
+   "names": [
+    {
+     "t": "Suomen ortodoksinen kirkko",
+     "lang": "fi",
+     "s": 1
+    }
+   ],
+   "desc": "About 1.1 percent of the people of Finland belong to this church.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Finland",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00022.jsonl.gz",
+     "loc": "Q752470",
+     "url": "https://www.wikidata.org/wiki/Q752470"
+    }
+   ]
+  },
+  {
+   "id": "tradition/franciscans",
+   "kind": "order",
+   "label": "Franciscans",
+   "names": [
+    {
+     "t": "Ordines Franciscani",
+     "lang": "la",
+     "s": 1
+    },
+    {
+     "t": "Ordine francescano",
+     "lang": "it",
+     "s": 1
+    }
+   ],
+   "desc": "The order that Francis of Assisi founded. He was born in 1181 or 1182 and died in 1226.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/07470918.6.emory.edu/07470918_6_djvu.txt",
+     "loc": "vol. 6, article \"Francis of Assisi\", p. 221",
+     "url": "https://archive.org/details/07470918.6.emory.edu"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00006.jsonl.gz",
+     "loc": "Q165005",
+     "url": "https://www.wikidata.org/wiki/Q165005"
+    }
+   ]
+  },
+  {
+   "id": "tradition/free-wesleyan-church-of-tonga",
+   "kind": "church",
+   "label": "Free Wesleyan Church of Tonga",
+   "names": [
+    {
+     "t": "Siasi Uesiliana tauʻatāina ʻa Tonga",
+     "lang": "to",
+     "s": 1
+    }
+   ],
+   "desc": "The largest church of Tonga. In the census of 2021, 34.2 percent of the people named it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/methodists",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Tonga",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00047.jsonl.gz",
+     "loc": "Q5500150",
+     "url": "https://www.wikidata.org/wiki/Q5500150"
+    }
+   ]
+  },
+  {
+   "id": "tradition/georgian-orthodox-church",
+   "kind": "church",
+   "label": "Georgian Orthodox Church",
+   "names": [
+    {
+     "t": "საქართველოს სამოციქულო ავტოკეფალური მართლმადიდებელი ეკლესია",
+     "lang": "ka",
+     "s": 2
+    }
+   ],
+   "desc": "It had its own head, the katholikos of Tiflis, and its own worship in Georgian. In 1908 Fortescue wrote that it no longer existed as a church of its own.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In the census of 2014 its members were 83.4 percent of the people of Georgia.",
+     "s": 1
+    },
+    {
+     "k": "record",
+     "t": "A report on the year 2023 says that the laws of Georgia give this church rights that no other has.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 304",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Georgia",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q192173",
+     "url": "https://www.wikidata.org/wiki/Q192173"
+    }
+   ]
+  },
+  {
+   "id": "tradition/gnostics",
+   "kind": "movement",
+   "label": "Gnostics",
+   "desc": "A name for many early groups. Their teaching was that knowledge saves the soul. The Greek word for knowledge is gnosis.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/07470918.6.emory.edu/07470918_6_djvu.txt",
+     "loc": "vol. 6, article \"Gnosticism\", p. 592",
+     "url": "https://archive.org/details/07470918.6.emory.edu"
+    }
+   ]
+  },
+  {
+   "id": "tradition/gothic-christians",
+   "kind": "sect",
+   "label": "Gothic Christians",
+   "desc": "Ulfilas, who lived from 311 to 388, put the Bible into Gothic and taught the Goths across the Danube.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Arianism\", p. 709",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/greek-orthodox-patriarchate-of-alexandria",
+   "kind": "church",
+   "label": "Greek Orthodox Patriarchate of Alexandria",
+   "names": [
+    {
+     "t": "Πατριαρχείο Αλεξανδρείας",
+     "lang": "el",
+     "s": 1
+    },
+    {
+     "t": "بطريركية الإسكندرية للروم الأرثوذكس",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "The Orthodox church of Egypt that is in communion with Constantinople. Fortescue’s book of 1908 gives it about thirty-seven thousand people.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The patriarch says that he is the successor of Mark. The Coptic pope says the same of himself.",
+     "s": 0,
+     "by": "tradition/greek-orthodox-patriarchate-of-alexandria"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/alexandria",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 285",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00009.jsonl.gz",
+     "loc": "Q251268",
+     "url": "https://www.wikidata.org/wiki/Q251268"
+    }
+   ]
+  },
+  {
+   "id": "tradition/greek-orthodox-patriarchate-of-antioch",
+   "kind": "church",
+   "label": "Greek Orthodox Patriarchate of Antioch",
+   "desc": "The Orthodox patriarchate that bears the name of the old city of Antioch. Before the Council of Ephesus it covered a much larger land.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church"
+    ],
+    [
+     "related_to",
+     "place/antioch"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 286",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/greek-orthodox-patriarchate-of-jerusalem",
+   "kind": "church",
+   "label": "Greek Orthodox Patriarchate of Jerusalem",
+   "names": [
+    {
+     "t": "Ελληνορθόδοξο Πατριαρχείο Ιεροσολύμων",
+     "lang": "el",
+     "s": 1
+    },
+    {
+     "t": "كنيسة الروم الأرثوذكس في القدس",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "Fortescue’s book of 1908 says that the patriarch lived beside the Church of the Holy Sepulchre. It says that the patriarchs were Greeks and the people were Arabs of Syria.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/jerusalem",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 288",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00019.jsonl.gz",
+     "loc": "Q632602",
+     "url": "https://www.wikidata.org/wiki/Q632602"
+    }
+   ]
+  },
+  {
+   "id": "tradition/harrist-church",
+   "kind": "church",
+   "label": "Harrist Church",
+   "desc": "It grew in Côte d’Ivoire from the ministry of William Wadé Harris of Liberia. In eighteen months, from 1913 to 1915, he baptised between 100,000 and 200,000 people.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The church tells that Simon of Cyrene, who carried the cross, asked Jesus to send a Black prophet for his people.",
+     "s": 1,
+     "by": "tradition/harrist-church"
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/african-instituted-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/harrist-worship",
+     "line": "articles/thin/harrist-worship-mdpi.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://www.mdpi.com/2077-1444/15/9/1128/pdf"
+    },
+    {
+     "id": "source/harrist-church-about",
+     "line": "docs/church-statements/eglise-harriste-a-propos.txt",
+     "loc": "at character 936 of the machine-read text",
+     "url": "https://egliseharriste.com/corporate/apropos"
+    }
+   ]
+  },
+  {
+   "id": "tradition/house-churches-of-china",
+   "kind": "sect",
+   "label": "House churches of China",
+   "desc": "Protestant churches of China that do not join the body that the state recognises, the Three-Self Patriotic Movement.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/three-self-patriotic-movement"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "China",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/huguenots",
+   "kind": "movement",
+   "label": "Huguenots",
+   "names": [
+    {
+     "t": "huguenots",
+     "lang": "fr",
+     "s": 2
+    }
+   ],
+   "desc": "Protestants of France. The Edict of Nantes, which had protected them, was withdrawn in 1685.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/07470918.6.emory.edu/07470918_6_djvu.txt",
+     "loc": "vol. 6, p. 104",
+     "url": "https://archive.org/details/07470918.6.emory.edu"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, article \"Calvinism\", p. 203",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00004.jsonl.gz",
+     "loc": "Q101935",
+     "url": "https://www.wikidata.org/wiki/Q101935"
+    }
+   ]
+  },
+  {
+   "id": "tradition/hussites",
+   "kind": "movement",
+   "label": "Hussites",
+   "desc": "Followers of Jan Hus in Bohemia. A history of the Moravian Church counts their time from his death in 1415 to 1457.",
+   "rel": [
+    [
+     "related_to",
+     "place/prague",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/moravian-history-de-schweinitz",
+     "line": "books-public-domain/archive-org/historyofchurchk00desc/historyofchurchk00desc_djvu.txt",
+     "loc": "at character 37615 of the machine-read text",
+     "url": "https://archive.org/details/historyofchurchk00desc"
+    },
+    {
+     "id": "source/white-great-controversy",
+     "line": "books-public-domain/archive-org/greatcontroversy00whitrich/greatcontroversy00whitrich_djvu.txt",
+     "loc": "p. 694",
+     "url": "https://archive.org/details/greatcontroversy00whitrich"
+    }
+   ]
+  },
+  {
+   "id": "tradition/iglesia-ni-cristo",
+   "kind": "church",
+   "label": "Iglesia ni Cristo",
+   "desc": "Felix Manalo founded this church in Manila on 27 July 1914. He had been a Catholic, then a Methodist. Its members hold that he was the last prophet.",
+   "rel": [
+    [
+     "founded_in",
+     "place/manila"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/iglesia-ni-cristo-in-greece",
+     "line": "articles/thin/inc-filipinas-greece-mdpi.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.mdpi.com/2077-1444/4/4/621/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jacobite-syrian-christian-church",
+   "kind": "church",
+   "label": "Jacobite Syrian Christian Church",
+   "names": [
+    {
+     "t": "മലങ്കര യാക്കോബായ സുറിയാനി ഓർത്തഡോക്സ് സഭ",
+     "lang": "ml",
+     "s": 1
+    }
+   ],
+   "desc": "A church of the Thomas Christians of southern India. Some of the Knanaya Christians belong to it, others are Catholics.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/knanaya-christians",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/knanaya-christians",
+     "line": "articles/thin/knanaya-mdpi.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://www.mdpi.com/2077-1444/16/10/1242/pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00026.jsonl.gz",
+     "loc": "Q1077454",
+     "url": "https://www.wikidata.org/wiki/Q1077454"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jehovahs-witnesses",
+   "kind": "church",
+   "label": "Jehovah’s Witnesses",
+   "desc": "The movement grew around a paper, Zion’s Watch Tower. C. T. Russell edited it in Pittsburgh from 1879.",
+   "said": [
+    {
+     "k": "told",
+     "t": "Their society was chartered in 1881, in its own words, to promote Christian knowledge.",
+     "s": 1,
+     "by": "tradition/jehovahs-witnesses"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/zions-watch-tower",
+     "line": "books-public-domain/archive-org/magazines-zions-watchtower-and-herald-christ-presence-1879/1879 ─ Zion’s watch tower and herald of Christ’s presence_djvu.txt",
+     "loc": "at character 6580 of the machine-read text",
+     "url": "https://archive.org/details/magazines-zions-watchtower-and-herald-christ-presence-1879"
+    },
+    {
+     "id": "source/watch-tower-1909",
+     "line": "books-public-domain/archive-org/magazines-the-watchtower-and-herald-christ-presence-1909/1909 ─ The watch tower and herald of Christ’s presence_djvu.txt",
+     "loc": "at character 1653 of the machine-read text",
+     "url": "https://archive.org/details/magazines-the-watchtower-and-herald-christ-presence-1909"
+    }
+   ]
+  },
+  {
+   "id": "tradition/jesuits",
+   "kind": "order",
+   "label": "Society of Jesus",
+   "names": [
+    {
+     "t": "Societas Iesu",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "Ignatius Loyola was the first general of this order, from 1541 to 1556. When he died it had provinces in Italy, Spain, Germany, France, Portugal, India and Brazil.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop14herbuoft/catholicencyclop14herbuoft_djvu.txt",
+     "loc": "vol. 14, article \"Society of Jesus\", p. 84",
+     "url": "https://archive.org/details/catholicencyclop14herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q36380",
+     "url": "https://www.wikidata.org/wiki/Q36380"
+    }
+   ]
+  },
+  {
+   "id": "tradition/kakure-kirishitan",
+   "kind": "sect",
+   "label": "Kakure Kirishitan",
+   "names": [
+    {
+     "t": "隠れキリシタン",
+     "lang": "ja",
+     "s": 2
+    }
+   ],
+   "desc": "Christians of the Nagasaki region who kept their faith in secret while it was banned, from the seventeenth to the nineteenth century.",
+   "rel": [
+    [
+     "related_to",
+     "place/nagasaki",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/kirishitan-villages",
+     "line": "articles/thin/kirishitan-villages-mdpi.pdf",
+     "loc": "page 6 of the file",
+     "url": "https://www.mdpi.com/2071-1050/13/8/4387/pdf"
+    },
+    {
+     "id": "source/kirishitan-villages",
+     "line": "articles/thin/kirishitan-villages-mdpi.pdf",
+     "loc": "page 8 of the file",
+     "url": "https://www.mdpi.com/2071-1050/13/8/4387/pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00030.jsonl.gz",
+     "loc": "Q1524983",
+     "url": "https://www.wikidata.org/wiki/Q1524983"
+    }
+   ]
+  },
+  {
+   "id": "tradition/kimbanguist-church",
+   "kind": "church",
+   "label": "Kimbanguist Church",
+   "names": [
+    {
+     "t": "Église kimbanguiste",
+     "lang": "fr",
+     "s": 1
+    },
+    {
+     "t": "Dibundu ya Kimbangu",
+     "lang": "kg",
+     "s": 1
+    }
+   ],
+   "desc": "It grew from the preaching of Simon Kimbangu. A war court sentenced him to prison for life after he gave himself up in 1921. He died in prison thirty years later.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/african-instituted-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/nkamba",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/kimbanguist-europe",
+     "line": "articles/thin/kimbanguist-europe-scielo.pdf",
+     "loc": "page 3 of the file",
+     "url": "https://www.scielo.br/j/sant/a/TM5cwyjNstq8fjjn5GXBTvc/?lang=pt&format=pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00031.jsonl.gz",
+     "loc": "Q1549204",
+     "url": "https://www.wikidata.org/wiki/Q1549204"
+    }
+   ]
+  },
+  {
+   "id": "tradition/knanaya-christians",
+   "kind": "sect",
+   "label": "Knanaya Christians",
+   "desc": "A community among the Thomas Christians of southern India whose members marry within the group. They tell that Thomas of Cana led their first families from Persia to Malabar.",
+   "rel": [
+    [
+     "related_to",
+     "place/kottayam",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/knanaya-christians",
+     "line": "articles/thin/knanaya-mdpi.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://www.mdpi.com/2077-1444/16/10/1242/pdf"
+    },
+    {
+     "id": "source/knanaya-christians",
+     "line": "articles/thin/knanaya-mdpi.pdf",
+     "loc": "page 4 of the file",
+     "url": "https://www.mdpi.com/2077-1444/16/10/1242/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/latin-church",
+   "kind": "church",
+   "label": "Latin Church",
+   "names": [
+    {
+     "t": "Ecclesia Latina",
+     "lang": "la",
+     "s": 2
+    }
+   ],
+   "desc": "The western part of the Catholic Church. The Catholic Encyclopedia calls the pope the patriarch of the West too.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/rome",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, p. 374",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00018.jsonl.gz",
+     "loc": "Q597526",
+     "url": "https://www.wikidata.org/wiki/Q597526"
+    }
+   ]
+  },
+  {
+   "id": "tradition/latter-day-saints",
+   "kind": "church",
+   "label": "The Church of Jesus Christ of Latter-day Saints",
+   "desc": "The church was organised on 6 April 1830.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "A summary of 1834, signed by Oliver Cowdery, says that they believe in God and in his Son Jesus Christ.",
+     "s": 1,
+     "by": "tradition/latter-day-saints"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/salt-lake-city",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/history-of-the-church-1",
+     "line": "books-public-domain/archive-org/historyofchurcho01robe/historyofchurcho01robe_djvu.txt",
+     "loc": "at character 226023 of the machine-read text",
+     "url": "https://archive.org/details/historyofchurcho01robe"
+    },
+    {
+     "id": "source/roberts-history-of-the-church",
+     "line": "books-public-domain/archive-org/historyofchurcho02robe/historyofchurcho02robe_djvu.txt",
+     "loc": "at character 459188 of the machine-read text",
+     "url": "https://archive.org/details/historyofchurcho02robe"
+    },
+    {
+     "id": "source/roberts-history-of-the-church",
+     "line": "books-public-domain/archive-org/historyofchurcho02robe/historyofchurcho02robe_djvu.txt",
+     "loc": "at character 59588 of the machine-read text",
+     "url": "https://archive.org/details/historyofchurcho02robe"
+    }
+   ]
+  },
+  {
+   "id": "tradition/lollards",
+   "kind": "movement",
+   "label": "Lollards",
+   "desc": "People in England who followed the teaching of John Wyclif.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop04herbuoft/catholicencyclop04herbuoft_djvu.txt",
+     "loc": "vol. 4, p. 447",
+     "url": "https://archive.org/details/catholicencyclop04herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/lutheran-churches",
+   "kind": "family",
+   "label": "Lutheran Churches",
+   "desc": "Churches that hold the Augsburg Confession and the other texts of the Book of Concord.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "The confession teaches that the church is the congregation of saints.",
+     "s": 1,
+     "by": "tradition/lutheran-churches"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/wittenberg",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/book-of-concord",
+     "line": "books-public-domain/archive-org/thebookofconcord00unknuoft/thebookofconcord00unknuoft_djvu.txt",
+     "loc": "at character 2710 of the machine-read text",
+     "url": "https://archive.org/details/thebookofconcord00unknuoft"
+    },
+    {
+     "id": "source/book-of-concord",
+     "line": "books-public-domain/archive-org/thebookofconcord00unknuoft/thebookofconcord00unknuoft_djvu.txt",
+     "loc": "at character 395344 of the machine-read text",
+     "url": "https://archive.org/details/thebookofconcord00unknuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, article \"Saxony\", p. 499",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/lutherans-of-namibia",
+   "kind": "sect",
+   "label": "Lutherans of Namibia",
+   "desc": "About half of the people of Namibia are Lutherans, by a survey of 2013.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/lutheran-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Namibia",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/malankara-orthodox-syrian-church",
+   "kind": "church",
+   "label": "Malankara Orthodox Syrian Church",
+   "names": [
+    {
+     "t": "മലങ്കര ഓർത്തഡോക്സ് സുറിയാനി സഭ",
+     "lang": "ml",
+     "s": 1
+    }
+   ],
+   "desc": "An Oriental Orthodox church of India. It sends its own members to the talks with the Anglicans.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/oriental-orthodox-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/anglican-oriental-orthodox-2022",
+     "line": "docs/leads-2026-12-27/anglican-oriental-orthodox-councils-2022.pdf",
+     "loc": "page 18 of the file",
+     "url": "https://www.anglicancommunion.org/wp-content/uploads/2026/02/The-Inheritance-of-Ecumenical-Councils-28-October-final-text_AOOIC_021122-1.pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00016.jsonl.gz",
+     "loc": "Q532662",
+     "url": "https://www.wikidata.org/wiki/Q532662"
+    }
+   ]
+  },
+  {
+   "id": "tradition/marcionites",
+   "kind": "movement",
+   "label": "Marcionites",
+   "desc": "Followers of Marcion, a shipmaster from Pontus. Tertullian, who wrote against him, is a main source.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/tertullian-against-marcion",
+     "line": "books-public-domain/archive-org/antenicenefather03robeuoft/antenicenefather03robeuoft_djvu.txt",
+     "loc": "p. 257",
+     "url": "https://archive.org/details/antenicenefather03robeuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/maronite-church",
+   "kind": "church",
+   "label": "Maronite Church",
+   "names": [
+    {
+     "t": "الكنيسة المارونية",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "The largest Christian group of Lebanon, with 52.5 percent of its Christians (report of 2023).",
+   "said": [
+    {
+     "k": "told",
+     "t": "The Maronites say that they always kept the communion with Rome.",
+     "s": 1,
+     "by": "tradition/maronite-church"
+    },
+    {
+     "k": "found",
+     "t": "The Catholic Encyclopedia of 1909 answers that they are mistaken in this.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Lebanon",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Eastern Churches\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q64900",
+     "url": "https://www.wikidata.org/wiki/Q64900"
+    }
+   ]
+  },
+  {
+   "id": "tradition/melkite-greek-catholic-church",
+   "kind": "church",
+   "label": "Melkite Greek Catholic Church",
+   "names": [
+    {
+     "t": "كنيسة الروم الملكيين الكاثوليك",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "Μελχιτική Ελληνοκαθολική Εκκλησία",
+     "lang": "el",
+     "s": 1
+    }
+   ],
+   "desc": "In 1724 the patriarchate of Antioch parted into two lines. Cyril VI began the line that is in communion with Rome.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "parted_from",
+     "tradition/greek-orthodox-patriarchate-of-antioch",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop10herbuoft/catholicencyclop10herbuoft_djvu.txt",
+     "loc": "vol. 10, article \"Melchites\", p. 159",
+     "url": "https://archive.org/details/catholicencyclop10herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q64885",
+     "url": "https://www.wikidata.org/wiki/Q64885"
+    }
+   ]
+  },
+  {
+   "id": "tradition/mennonites",
+   "kind": "church",
+   "label": "Mennonites",
+   "names": [
+    {
+     "t": "mennonieten",
+     "lang": "nl",
+     "s": 2
+    },
+    {
+     "t": "Mennoniten",
+     "lang": "de",
+     "s": 2
+    }
+   ],
+   "desc": "They began in Switzerland in the sixteenth century. Their name comes from Menno Simons, their leader in Holland.",
+   "said": [
+    {
+     "k": "told",
+     "t": "A great book of the Mennonites tells the history of Christians who were against the baptism of infants and against war, from the apostles on.",
+     "s": 1,
+     "by": "tradition/mennonites"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop10herbuoft/catholicencyclop10herbuoft_djvu.txt",
+     "loc": "vol. 10, article \"Mennonites\", p. 190",
+     "url": "https://archive.org/details/catholicencyclop10herbuoft"
+    },
+    {
+     "id": "source/cassel-mennonites",
+     "line": "books-public-domain/archive-org/historyofmennoni00cass/historyofmennoni00cass_djvu.txt",
+     "loc": "p. 213",
+     "url": "https://archive.org/details/historyofmennoni00cass"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00004.jsonl.gz",
+     "loc": "Q110223",
+     "url": "https://www.wikidata.org/wiki/Q110223"
+    }
+   ]
+  },
+  {
+   "id": "tradition/messianic-jews",
+   "kind": "movement",
+   "label": "Messianic Jews",
+   "desc": "Jews who believe in Jesus. A conference of Hebrew Christians was called to Mountain Lake Park in Maryland for July 1903.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/hebrew-christian-conference-1903",
+     "line": "books-public-domain/archive-org/MN41741ucmf_0/MN41741ucmf_0_djvu.txt",
+     "loc": "at character 14939 of the machine-read text",
+     "url": "https://archive.org/details/MN41741ucmf_0"
+    }
+   ]
+  },
+  {
+   "id": "tradition/methodist-church-in-fiji",
+   "kind": "church",
+   "label": "Methodist Church in Fiji and Rotuma",
+   "desc": "Two Wesleyan missionaries came to Lakeba in Fiji in 1835.",
+   "said": [
+    {
+     "k": "record",
+     "t": "Methodists are 34.6 percent of the people of Fiji.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/methodists",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/brief-history-of-missions",
+     "line": "books-public-domain/archive-org/briefhistoryofmi00worl/briefhistoryofmi00worl_djvu.txt",
+     "loc": "p. 208",
+     "url": "https://archive.org/details/briefhistoryofmi00worl"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Fiji",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/methodists",
+   "kind": "family",
+   "label": "Methodist Churches",
+   "desc": "John Wesley began this movement in the Anglican church in 1739. Later many separate churches came from it.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/church-of-england"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop10herbuoft/catholicencyclop10herbuoft_djvu.txt",
+     "loc": "vol. 10, article \"Methodism\", p. 237",
+     "url": "https://archive.org/details/catholicencyclop10herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/monks-of-mount-athos",
+   "kind": "sect",
+   "label": "Monks of Mount Athos",
+   "desc": "Monks live in twenty-one monasteries on this mountain, by a book of 1902. The book says that women may not enter.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/mount-athos",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/hore-orthodox-church",
+     "line": "books-public-domain/archive-org/studentshistoryo00hore/studentshistoryo00hore_djvu.txt",
+     "loc": "at character 60106 of the machine-read text",
+     "url": "https://archive.org/details/studentshistoryo00hore"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop10herbuoft/catholicencyclop10herbuoft_djvu.txt",
+     "loc": "vol. 10, article \"Monasticism\", p. 471",
+     "url": "https://archive.org/details/catholicencyclop10herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/montanists",
+   "kind": "movement",
+   "label": "Montanists",
+   "desc": "A movement of the second century. Its prophets were Montanus and two women, Maximilla and Prisca. At first people called it the Phrygians.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop10herbuoft/catholicencyclop10herbuoft_djvu.txt",
+     "loc": "vol. 10, article \"Montanists\", p. 521",
+     "url": "https://archive.org/details/catholicencyclop10herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/moravian-church",
+   "kind": "church",
+   "label": "Moravian Church",
+   "names": [
+    {
+     "t": "Moravští bratři",
+     "lang": "cs",
+     "s": 5
+    },
+    {
+     "t": "Herrnhuter Brüdergemeine",
+     "lang": "de",
+     "s": 5
+    }
+   ],
+   "desc": "The Unity of the Brethren. Followers of Jan Hus founded it in Bohemia. Its followers came from Bohemia and Moravia.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "A minister declares at the ordination that the Bible is the only rule of faith and conduct.",
+     "s": 1,
+     "by": "tradition/moravian-church"
+    }
+   ],
+   "rel": [
+    [
+     "grew_from",
+     "tradition/hussites",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/herrnhut",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "place/kunvald",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "place/bethlehem-pennsylvania",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/moravian-history-de-schweinitz",
+     "line": "books-public-domain/archive-org/historyofchurchk00desc/historyofchurchk00desc_djvu.txt",
+     "loc": "p. 27",
+     "url": "https://archive.org/details/historyofchurchk00desc"
+    },
+    {
+     "id": "source/moravian-manual",
+     "line": "books-public-domain/archive-org/moravianmanualco00desc_0/moravianmanualco00desc_0_djvu.txt",
+     "loc": "p. 85",
+     "url": "https://archive.org/details/moravianmanualco00desc_0"
+    },
+    {
+     "id": "source/moravian-liturgy-and-hymns",
+     "line": "books-public-domain/archive-org/liturgyandhymns00unknuoft/liturgyandhymns00unknuoft_djvu.txt",
+     "loc": "at character 1977 of the machine-read text",
+     "url": "https://archive.org/details/liturgyandhymns00unknuoft"
+    },
+    {
+     "id": "source/moravian-manual",
+     "line": "books-public-domain/archive-org/moravianmanualco00desc_0/moravianmanualco00desc_0_djvu.txt",
+     "loc": "p. 18",
+     "url": "https://archive.org/details/moravianmanualco00desc_0"
+    },
+    {
+     "id": "source/moravian-manual",
+     "line": "books-public-domain/archive-org/moravianmanualco00desc_0/moravianmanualco00desc_0_djvu.txt",
+     "loc": "at character 3402 of the machine-read text",
+     "url": "https://archive.org/details/moravianmanualco00desc_0"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00006.jsonl.gz",
+     "loc": "Q159318",
+     "url": "https://www.wikidata.org/wiki/Q159318"
+    }
+   ]
+  },
+  {
+   "id": "tradition/mozarabic-christians-of-toledo",
+   "kind": "sect",
+   "label": "Mozarabic community of Toledo",
+   "desc": "Christians who keep the old rite of Spain. It is still celebrated in a chapel of the cathedral of Toledo.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church"
+    ],
+    [
+     "seat_at",
+     "place/toledo"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/mozarabic-toledo",
+     "line": "articles/thin/mozarabic-toledo-mdpi.pdf",
+     "loc": "page 12 of the file",
+     "url": "https://www.mdpi.com/2077-1444/13/3/216/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/national-baptist-convention",
+   "kind": "church",
+   "label": "National Baptist Convention",
+   "desc": "Black Baptist churches of the United States organised this convention at Atlanta on 28 September 1895.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/baptists"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/du-bois-negro-church",
+     "line": "books-public-domain/archive-org/negrochurchrepor00dubo/negrochurchrepor00dubo_djvu.txt",
+     "loc": "p. 111",
+     "url": "https://archive.org/details/negrochurchrepor00dubo"
+    }
+   ]
+  },
+  {
+   "id": "tradition/nazareth-baptist-church",
+   "kind": "church",
+   "label": "Nazareth Baptist Church",
+   "desc": "The church of Isaiah Shembe. Its members sing the hymns that he made.",
+   "said": [
+    {
+     "k": "record",
+     "t": "The church says that it has 8 million followers (report of 2023).",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/african-instituted-churches",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "seat_at",
+     "place/ekuphakameni",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/shembe-hymns",
+     "line": "articles/thin/shembe-hymns-literator.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://literator.org.za/index.php/literator/article/download/1069/1582"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "South Africa",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/shembe-hymns",
+     "line": "articles/thin/shembe-hymns-literator.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://literator.org.za/index.php/literator/article/download/1069/1582"
+    }
+   ]
+  },
+  {
+   "id": "tradition/old-believers",
+   "kind": "movement",
+   "label": "Old Believers",
+   "names": [
+    {
+     "t": "старообрядчество",
+     "lang": "ru",
+     "s": 2
+    }
+   ],
+   "desc": "In the seventeenth century Patriarch Nikon of Moscow changed the Russian books of worship. The people who kept the old books are called Old Believers.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "parted_from",
+     "tradition/russian-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/bila-krynytsia",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 299",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/subbotin-belokrinitsa",
+     "line": "books-public-domain/archive-org/istoriabielokri00subbgoog/istoriabielokri00subbgoog_djvu.txt",
+     "loc": "at character 444995 of the machine-read text",
+     "url": "https://archive.org/details/istoriabielokri00subbgoog"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00008.jsonl.gz",
+     "loc": "Q223710",
+     "url": "https://www.wikidata.org/wiki/Q223710"
+    }
+   ]
+  },
+  {
+   "id": "tradition/old-catholic-churches",
+   "kind": "family",
+   "label": "Old Catholic Churches",
+   "desc": "In September 1870 nearly 1,400 Germans declared that they rejected the dogma that the pope cannot err. They called it an innovation. The Old Catholic churches grew from this.",
+   "rel": [
+    [
+     "parted_from",
+     "tradition/catholic-church"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, article \"Old Catholics\", p. 235",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/oriental-orthodox-churches",
+   "kind": "family",
+   "label": "Oriental Orthodox Churches",
+   "names": [
+    {
+     "t": "الكنائس الأرثوذكسية المشرقية",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "A family of churches of Egypt, Ethiopia, Syria, Armenia and India. They accept three general councils: Nicaea, Constantinople and Ephesus. They do not accept the council of Chalcedon.",
+   "rel": [
+    [
+     "related_to",
+     "place/chalcedon",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/anglican-oriental-orthodox-2022",
+     "line": "docs/leads-2026-12-27/anglican-oriental-orthodox-councils-2022.pdf",
+     "loc": "page 6 of the file",
+     "url": "https://www.anglicancommunion.org/wp-content/uploads/2026/02/The-Inheritance-of-Ecumenical-Councils-28-October-final-text_AOOIC_021122-1.pdf"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, p. 78",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q49377",
+     "url": "https://www.wikidata.org/wiki/Q49377"
+    }
+   ]
+  },
+  {
+   "id": "tradition/orthodox-autocephalous-church-of-albania",
+   "kind": "church",
+   "label": "Orthodox Autocephalous Church of Albania",
+   "names": [
+    {
+     "t": "Kisha Ortodokse Autoqefale e Shqipërisë",
+     "lang": "sq",
+     "s": 1
+    }
+   ],
+   "desc": "The state of Albania has agreements with five religious groups. This church is one of them.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Albania",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00011.jsonl.gz",
+     "loc": "Q323819",
+     "url": "https://www.wikidata.org/wiki/Q323819"
+    }
+   ]
+  },
+  {
+   "id": "tradition/orthodox-church-in-america",
+   "kind": "church",
+   "label": "Orthodox Church in America",
+   "desc": "It began as a mission of the Russian church. Fortescue’s book of 1908 says that the Russian bishop of Alaska lived in San Francisco.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "received_from",
+     "tradition/russian-orthodox-church",
+     {
+      "s": 0,
+      "basis": "evidence"
+     }
+    ],
+    [
+     "related_to",
+     "place/sitka",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 297",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/07470918.6.emory.edu/07470918_6_djvu.txt",
+     "loc": "vol. 6, p. 772",
+     "url": "https://archive.org/details/07470918.6.emory.edu"
+    }
+   ]
+  },
+  {
+   "id": "tradition/orthodox-church-in-japan",
+   "kind": "church",
+   "label": "Orthodox Church in Japan",
+   "desc": "It began with a mission of the Russian church. Fortescue’s book of 1908 says that a Russian bishop in Tokyo had twenty-five thousand converts.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church"
+    ],
+    [
+     "received_from",
+     "tradition/russian-orthodox-church",
+     {
+      "basis": "evidence"
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 297",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/orthodox-church-of-the-czech-lands-and-slovakia",
+   "kind": "church",
+   "label": "Orthodox Church of the Czech Lands and Slovakia",
+   "names": [
+    {
+     "t": "Pravoslavná církev v českých zemích a na Slovensku",
+     "lang": "cs",
+     "s": 1
+    },
+    {
+     "t": "Pravoslávna cirkev v českých krajinách a na Slovensku",
+     "lang": "sk",
+     "s": 1
+    }
+   ],
+   "desc": "In 1951 its head asked the church of Cyprus to recognise its independence. The patriarch of Moscow supported him.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/czech-autocephaly",
+     "line": "articles/thin/czech-autocephaly-cyprus.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://churchhistory.elpub.ru/jour/article/download/184/253"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00015.jsonl.gz",
+     "loc": "Q475683",
+     "url": "https://www.wikidata.org/wiki/Q475683"
+    }
+   ]
+  },
+  {
+   "id": "tradition/orthodox-church-of-ukraine",
+   "kind": "church",
+   "label": "Orthodox Church of Ukraine",
+   "names": [
+    {
+     "t": "Православна церква України",
+     "lang": "uk",
+     "s": 1
+    }
+   ],
+   "desc": "The Ecumenical Patriarch gave this church a decree of independence in 2019. The Russian Orthodox Church does not recognise it.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In a poll of 2023, 42.2 percent of the people asked in Ukraine said that they belonged to this church.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "received_from",
+     "tradition/ecumenical-patriarchate-of-constantinople",
+     {
+      "s": 0,
+      "basis": "evidence"
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Ukraine",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00060.jsonl.gz",
+     "loc": "Q59493657",
+     "url": "https://www.wikidata.org/wiki/Q59493657"
+    }
+   ]
+  },
+  {
+   "id": "tradition/paulicians",
+   "kind": "movement",
+   "label": "Paulicians",
+   "names": [
+    {
+     "t": "Պավլիկյան շարժում",
+     "lang": "hy",
+     "s": 2
+    }
+   ],
+   "desc": "A movement in Armenia. Only its opponents seem to have used this name.",
+   "said": [
+    {
+     "k": "found",
+     "t": "F. C. Conybeare read an Armenian book, the Key of Truth, as a book of their own. In it people are baptised as adults, by their own wish.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, article \"Paulicians\", p. 583",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/key-of-truth",
+     "line": "books-public-domain/archive-org/keyoftruthmanual00paul_0/keyoftruthmanual00paul_0_djvu.txt",
+     "loc": "at character 18889 of the machine-read text",
+     "url": "https://archive.org/details/keyoftruthmanual00paul_0"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00012.jsonl.gz",
+     "loc": "Q334727",
+     "url": "https://www.wikidata.org/wiki/Q334727"
+    }
+   ]
+  },
+  {
+   "id": "tradition/pentecostal-churches",
+   "kind": "family",
+   "label": "Pentecostal Churches",
+   "desc": "Churches where people speak in tongues and expect gifts of the Spirit. A paper of 1909 puts the likely start of the movement in Los Angeles in April 1906.",
+   "rel": [
+    [
+     "related_to",
+     "place/los-angeles"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/gift-of-tongues-1909",
+     "line": "books-public-domain/archive-org/jstor-3155190/3155190_djvu.txt",
+     "loc": "p. 196",
+     "url": "https://archive.org/details/jstor-3155190"
+    }
+   ]
+  },
+  {
+   "id": "tradition/pentecostals-of-chile",
+   "kind": "sect",
+   "label": "Pentecostals of Chile",
+   "desc": "The movement had its own magazine, Chile Pentecostal. From 1918 the pastor Willis Hoover of Valparaíso edited it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/pentecostal-churches"
+    ],
+    [
+     "related_to",
+     "place/valparaiso"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/pentecostal-magazines-chile",
+     "line": "articles/chrome/orellana-gaona-2024.pdf",
+     "loc": "page 12 of the file",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0718-47272024000100213&script=sci_arttext"
+    }
+   ]
+  },
+  {
+   "id": "tradition/philippine-independent-church",
+   "kind": "church",
+   "label": "Philippine Independent Church",
+   "names": [
+    {
+     "t": "iglesia filipina independiente",
+     "lang": "es",
+     "s": 2
+    }
+   ],
+   "desc": "The church began in 1902 with the Filipino priest Gregorio Aglipay.",
+   "said": [
+    {
+     "k": "record",
+     "t": "The Catholic Encyclopedia of 1911 calls this a schism. It says that Aglipay had been put out of the Catholic Church.",
+     "s": 0
+    },
+    {
+     "k": "told",
+     "t": "The church’s own life of Aglipay says that he was ordained a priest in 1889.",
+     "s": 1,
+     "by": "tradition/philippine-independent-church"
+    }
+   ],
+   "rel": [
+    [
+     "parted_from",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, p. 149",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/aglipay-biography",
+     "line": "books-public-domain/archive-org/ajh3760.0001.001.umich.edu/ajh3760.0001.001.umich.edu_djvu.txt",
+     "loc": "at character 481 of the machine-read text",
+     "url": "https://archive.org/details/ajh3760.0001.001.umich.edu"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00022.jsonl.gz",
+     "loc": "Q771902",
+     "url": "https://www.wikidata.org/wiki/Q771902"
+    }
+   ]
+  },
+  {
+   "id": "tradition/plymouth-brethren",
+   "kind": "sect",
+   "label": "Plymouth Brethren",
+   "desc": "A movement that grew from small meetings. A history of 1901 names those of Dublin, Plymouth and Bristol, between 1825 and 1832, as the ones that mattered later.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/neatby-plymouth-brethren",
+     "line": "books-public-domain/archive-org/ahistoryoftheply00neatuoft/ahistoryoftheply00neatuoft_djvu.txt",
+     "loc": "p. 4",
+     "url": "https://archive.org/details/ahistoryoftheply00neatuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/polish-orthodox-church",
+   "kind": "church",
+   "label": "Polish Orthodox Church",
+   "names": [
+    {
+     "t": "Polski Autokefaliczny Kościół Prawosławny",
+     "lang": "pl",
+     "s": 1
+    }
+   ],
+   "desc": "The second largest religious group in Poland, with about half a million members (report of 2023).",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Poland",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00015.jsonl.gz",
+     "loc": "Q463406",
+     "url": "https://www.wikidata.org/wiki/Q463406"
+    }
+   ]
+  },
+  {
+   "id": "tradition/poor-clares",
+   "kind": "order",
+   "label": "Poor Clares",
+   "names": [
+    {
+     "t": "Ordo Sanctae Clarae",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "Women who follow Francis of Assisi. Clare founded this order in 1212 under his direction.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/catholic-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/franciscans",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, p. 164",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00021.jsonl.gz",
+     "loc": "Q733658",
+     "url": "https://www.wikidata.org/wiki/Q733658"
+    }
+   ]
+  },
+  {
+   "id": "tradition/presbyterian-church-of-ghana",
+   "kind": "church",
+   "label": "Presbyterian Church of Ghana",
+   "desc": "The first church of a new kind of mission that came to Ghana from Protestant Europe. After 1840 freed Africans worked in it as missionaries.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/akropong",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/medical-mission-in-ghana",
+     "line": "articles/thin/pcg-medivangelism-noyam.pdf",
+     "loc": "page 7 of the file",
+     "url": "https://noyam.org/wp-content/uploads/2023/12/ERATS20239121.pdf"
+    },
+    {
+     "id": "source/basel-mission-gold-coast",
+     "line": "books-public-domain/archive-org/baselmissionongo00scho/baselmissionongo00scho_djvu.txt",
+     "loc": "p. 29",
+     "url": "https://archive.org/details/baselmissionongo00scho"
+    }
+   ]
+  },
+  {
+   "id": "tradition/presbyterian-church-of-korea",
+   "kind": "church",
+   "label": "Presbyterian Church of Korea",
+   "names": [
+    {
+     "t": "대한예수교장로회",
+     "lang": "ko",
+     "s": 1
+    }
+   ],
+   "desc": "The first presbytery of Korea was formed in 1907, and the first seven Korean pastors were ordained. The first General Assembly met in 1912.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/unity-of-the-presbyterian-church-of-korea",
+     "line": "articles/thin/pck-unity-ve.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://verbumetecclesia.org.za/index.php/ve/article/download/1554/2913"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00054.jsonl.gz",
+     "loc": "Q15242980",
+     "url": "https://www.wikidata.org/wiki/Q15242980"
+    }
+   ]
+  },
+  {
+   "id": "tradition/quakers",
+   "kind": "sect",
+   "label": "Religious Society of Friends",
+   "names": [
+    {
+     "t": "Quakers",
+     "lang": "en",
+     "s": 2
+    }
+   ],
+   "desc": "Its members are often called Quakers. George Fox began to preach in public in 1647.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "Friends say that God reveals himself to every person through the light of Christ in the heart.",
+     "s": 1,
+     "by": "tradition/quakers"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/holder-quakers",
+     "line": "books-public-domain/archive-org/quakersingreatbr00hold/quakersingreatbr00hold_djvu.txt",
+     "loc": "p. 32",
+     "url": "https://archive.org/details/quakersingreatbr00hold"
+    },
+    {
+     "id": "source/holder-quakers",
+     "line": "books-public-domain/archive-org/quakersingreatbr00hold/quakersingreatbr00hold_djvu.txt",
+     "loc": "p. 37",
+     "url": "https://archive.org/details/quakersingreatbr00hold"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00006.jsonl.gz",
+     "loc": "Q170208",
+     "url": "https://www.wikidata.org/wiki/Q170208"
+    }
+   ]
+  },
+  {
+   "id": "tradition/redeemed-christian-church-of-god",
+   "kind": "church",
+   "label": "Redeemed Christian Church of God",
+   "desc": "Josiah Olufemi Akindayomi founded this church in Nigeria in 1952. It grew from a prayer group of twelve men.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/pentecostal-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/redeemed-church-diakonia",
+     "line": "articles/thin/rccg-diakonia-mdpi.pdf",
+     "loc": "page 6 of the file",
+     "url": "https://www.mdpi.com/2077-1444/14/1/70/pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/reformed-church-in-hungary",
+   "kind": "church",
+   "label": "Reformed Church in Hungary",
+   "names": [
+    {
+     "t": "Magyarországi Református Egyház",
+     "lang": "hu",
+     "s": 1
+    }
+   ],
+   "desc": "The largest Protestant church of Hungary. In the census of 2022, 16 percent of those who answered the question about religion named it.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Hungary",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00024.jsonl.gz",
+     "loc": "Q921579",
+     "url": "https://www.wikidata.org/wiki/Q921579"
+    }
+   ]
+  },
+  {
+   "id": "tradition/reformed-churches",
+   "kind": "family",
+   "label": "Reformed and Presbyterian Churches",
+   "desc": "Churches in the line of John Calvin, who worked in Geneva.",
+   "rel": [
+    [
+     "related_to",
+     "place/geneva",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, p. 198",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    },
+    {
+     "id": "source/moravian-history-de-schweinitz",
+     "line": "books-public-domain/archive-org/historyofchurchk00desc/historyofchurchk00desc_djvu.txt",
+     "loc": "p. 259",
+     "url": "https://archive.org/details/historyofchurchk00desc"
+    }
+   ]
+  },
+  {
+   "id": "tradition/revival-zion",
+   "kind": "sect",
+   "label": "Revival Zion",
+   "desc": "A Black Jamaican faith that joins the God and the saints of Christianity with African traditions of the spirits.",
+   "rel": [
+    [
+     "related_to",
+     "place/watt-town"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/watt-town-pilgrimage",
+     "line": "articles/thin/watt-town-pilgrimage.pdf",
+     "loc": "page 2 of the file",
+     "url": "https://antropologiaeteatro.unibo.it/article/download/23577/20420"
+    }
+   ]
+  },
+  {
+   "id": "tradition/romanian-greek-catholic-church",
+   "kind": "church",
+   "label": "Romanian Greek Catholic Church",
+   "names": [
+    {
+     "t": "Biserica Română Unită cu Roma, Greco-Catolică",
+     "lang": "ro",
+     "s": 1
+    }
+   ],
+   "desc": "Romanians in communion with the pope. The communist state outlawed this church in 1948.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/romanian-greek-catholic-synods",
+     "line": "articles/east/romanian-gc-synodality.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://www.mdpi.com/2077-1444/16/5/579/pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00023.jsonl.gz",
+     "loc": "Q856349",
+     "url": "https://www.wikidata.org/wiki/Q856349"
+    }
+   ]
+  },
+  {
+   "id": "tradition/romanian-orthodox-church",
+   "kind": "church",
+   "label": "Romanian Orthodox Church",
+   "names": [
+    {
+     "t": "Biserica Ortodoxă Română",
+     "lang": "ro",
+     "s": 1
+    }
+   ],
+   "desc": "The Orthodox church of Romania. Fortescue gives 1885 as the year of its independence.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "contents",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q181901",
+     "url": "https://www.wikidata.org/wiki/Q181901"
+    }
+   ]
+  },
+  {
+   "id": "tradition/russian-orthodox-church",
+   "kind": "church",
+   "label": "Russian Orthodox Church",
+   "names": [
+    {
+     "t": "Русская православная церковь",
+     "lang": "ru",
+     "s": 4
+    }
+   ],
+   "desc": "The Russians date their conversion to the year 988.",
+   "said": [
+    {
+     "k": "record",
+     "t": "In a poll of the Levada Center in May 2023, 72 percent of the people asked in Russia said that they were Orthodox Christians.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "seat_at",
+     "place/moscow",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 293",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Russia",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "contents",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, article \"Russia\", p. 262",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q60995",
+     "url": "https://www.wikidata.org/wiki/Q60995"
+    }
+   ]
+  },
+  {
+   "id": "tradition/salvation-army",
+   "kind": "church",
+   "label": "The Salvation Army",
+   "desc": "William Booth began his mission in the East of London in 1865.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/begbie-life-of-booth",
+     "line": "books-public-domain/archive-org/lifeofgeneralwil01begbuoft/lifeofgeneralwil01begbuoft_djvu.txt",
+     "loc": "p. 362",
+     "url": "https://archive.org/details/lifeofgeneralwil01begbuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/schwarzenau-brethren",
+   "kind": "church",
+   "label": "Church of the Brethren",
+   "names": [
+    {
+     "t": "Kirche der Brüder",
+     "lang": "de",
+     "s": 1
+    }
+   ],
+   "desc": "A church that began in Germany and came to Pennsylvania. Its members were called Dunkers or Tunkers.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/holsinger-tunkers",
+     "line": "books-public-domain/archive-org/holsingershistor00hols/holsingershistor00hols_djvu.txt",
+     "loc": "p. 7",
+     "url": "https://archive.org/details/holsingershistor00hols"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00026.jsonl.gz",
+     "loc": "Q1089826",
+     "url": "https://www.wikidata.org/wiki/Q1089826"
+    }
+   ]
+  },
+  {
+   "id": "tradition/serbian-orthodox-church",
+   "kind": "church",
+   "label": "Serbian Orthodox Church",
+   "names": [
+    {
+     "t": "Српска православна црква",
+     "lang": "sr",
+     "s": 1
+    }
+   ],
+   "desc": "The Orthodox church of the Serbs. The centre of an older Serbian church was Ipek. In 1879 the church of the new Serbian state became independent.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/fortescue-orthodox-eastern-church",
+     "line": "books-public-domain/archive-org/orthodoxeasternc00fortuoft/orthodoxeasternc00fortuoft_djvu.txt",
+     "loc": "p. 325",
+     "url": "https://archive.org/details/orthodoxeasternc00fortuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q188814",
+     "url": "https://www.wikidata.org/wiki/Q188814"
+    }
+   ]
+  },
+  {
+   "id": "tradition/seventh-day-adventist-church",
+   "kind": "church",
+   "label": "Seventh-day Adventist Church",
+   "desc": "It grew from the preaching of William Miller, who began in 1831 to say that Christ would soon return.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The summer of 1844 was a time of trial for the Adventists. The day that they had waited for passed.",
+     "s": 1,
+     "by": "tradition/seventh-day-adventist-church"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Adventists\", p. 166",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    },
+    {
+     "id": "source/olsen-adventists",
+     "line": "books-public-domain/archive-org/historyoforiginp00olse/historyoforiginp00olse_djvu.txt",
+     "loc": "p. 148",
+     "url": "https://archive.org/details/historyoforiginp00olse"
+    }
+   ]
+  },
+  {
+   "id": "tradition/syriac-catholic-church",
+   "kind": "church",
+   "label": "Syriac Catholic Church",
+   "names": [
+    {
+     "t": "الكنيسة السريانية الكاثوليكية",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "In 1781 the Syriac Orthodox chose Ignatius Giarve, who joined Rome. The other bishops chose another patriarch. Since then there have been two lines.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "parted_from",
+     "tradition/syriac-orthodox-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, article \"Patriarch\", p. 551",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00022.jsonl.gz",
+     "loc": "Q755970",
+     "url": "https://www.wikidata.org/wiki/Q755970"
+    }
+   ]
+  },
+  {
+   "id": "tradition/syriac-orthodox-church",
+   "kind": "church",
+   "label": "Syriac Orthodox Church",
+   "names": [
+    {
+     "t": "الكنيسة السريانية الأرثوذكسية",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "Older books call its members Jacobites, after Jacob Baradaeus, who organised the church in the sixth century.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/oriental-orthodox-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/antioch",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "seat_at",
+     "place/dayr-al-zafaran",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop08herbuoft/catholicencyclop08herbuoft_djvu.txt",
+     "loc": "vol. 8, p. 470",
+     "url": "https://archive.org/details/catholicencyclop08herbuoft"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop14herbuoft/catholicencyclop14herbuoft_djvu.txt",
+     "loc": "vol. 14, article \"Syria\", p. 404",
+     "url": "https://archive.org/details/catholicencyclop14herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q210540",
+     "url": "https://www.wikidata.org/wiki/Q210540"
+    }
+   ]
+  },
+  {
+   "id": "tradition/syro-malabar-church",
+   "kind": "church",
+   "label": "Syro-Malabar Church",
+   "names": [
+    {
+     "t": "സിറോ-മലബാർ കത്തോലിക്കാ സഭ",
+     "lang": "ml",
+     "s": 1
+    }
+   ],
+   "desc": "Thomas Christians of India in communion with the pope. The Synod of Diamper of 1599 changed their old books of prayer.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/udayamperoor",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop14herbuoft/catholicencyclop14herbuoft_djvu.txt",
+     "loc": "vol. 14, p. 414",
+     "url": "https://archive.org/details/catholicencyclop14herbuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q64871",
+     "url": "https://www.wikidata.org/wiki/Q64871"
+    }
+   ]
+  },
+  {
+   "id": "tradition/syro-malankara-catholic-church",
+   "kind": "church",
+   "label": "Syro-Malankara Catholic Church",
+   "names": [
+    {
+     "t": "മലങ്കര സുറിയാനി കത്തോലിക്കാ സഭ",
+     "lang": "ml",
+     "s": 1
+    }
+   ],
+   "desc": "The church keeps 20 September as the day of its reunion with Rome in 1930.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/syro-malankara-lectionary",
+     "line": "docs/leads-2026-12-27/syro-malankara-lectionary-2025-2026.pdf",
+     "loc": "page 67 of the file",
+     "url": "https://mccna.org/sites/default/files/epl/Panchangom 2025-26 English.pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00009.jsonl.gz",
+     "loc": "Q256178",
+     "url": "https://www.wikidata.org/wiki/Q256178"
+    }
+   ]
+  },
+  {
+   "id": "tradition/three-self-patriotic-movement",
+   "kind": "movement",
+   "label": "Three-Self Patriotic Movement",
+   "names": [
+    {
+     "t": "三自爱国教会",
+     "lang": "zh",
+     "s": 1
+    }
+   ],
+   "desc": "The body of all Protestant churches that the state of China recognises. In 2017 it named 20 million members on its website.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "China",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00041.jsonl.gz",
+     "loc": "Q3355100",
+     "url": "https://www.wikidata.org/wiki/Q3355100"
+    }
+   ]
+  },
+  {
+   "id": "tradition/true-jesus-church",
+   "kind": "church",
+   "label": "True Jesus Church",
+   "names": [
+    {
+     "t": "真耶稣教会",
+     "lang": "zh",
+     "s": 2
+    }
+   ],
+   "desc": "A church that was founded in China in 1917 and had chapters across the country within thirty years.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "The church explains its name: the God whom it worships is the true God, so his church is the true church.",
+     "s": 1,
+     "by": "tradition/true-jesus-church"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/true-jesus-church-and-the-bible",
+     "line": "articles/thin/tjc-bible-mdpi.pdf",
+     "loc": "page 1 of the file",
+     "url": "https://www.mdpi.com/2077-1444/11/2/89/pdf"
+    },
+    {
+     "id": "source/true-jesus-church-beliefs",
+     "line": "docs/church-statements/true-jesus-church-beliefs-about.txt",
+     "loc": "at character 1616 of the machine-read text",
+     "url": "https://tjc.org/basic-beliefs/"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q1859",
+     "url": "https://www.wikidata.org/wiki/Q1859"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ukrainian-greek-catholic-church",
+   "kind": "church",
+   "label": "Ukrainian Greek Catholic Church",
+   "names": [
+    {
+     "t": "Українська греко-католицька церква",
+     "lang": "uk",
+     "s": 2
+    }
+   ],
+   "desc": "In 1596 the Synod of Brest made a union between Rome and the Ruthenians, who then lived under Poland.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-catholic-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/lviv",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, article \"Nikon\", p. 77",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/ugcc-diaspora",
+     "line": "articles/east/ugcc-diaspora.pdf",
+     "loc": "page 3 of the file",
+     "url": "https://www.mdpi.com/2077-1444/16/4/518/pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00015.jsonl.gz",
+     "loc": "Q472189",
+     "url": "https://www.wikidata.org/wiki/Q472189"
+    }
+   ]
+  },
+  {
+   "id": "tradition/ukrainian-orthodox-church",
+   "kind": "church",
+   "label": "Ukrainian Orthodox Church",
+   "desc": "An Orthodox church of Ukraine that was tied to the patriarchate of Moscow. A draft law of 2023 speaks of groups that are still under the Russian church.",
+   "said": [
+    {
+     "k": "told",
+     "t": "The church says that it left the patriarchate of Moscow in 2022.",
+     "s": 0,
+     "by": "tradition/ukrainian-orthodox-church"
+    },
+    {
+     "k": "record",
+     "t": "In a poll of 2023, 5.6 percent of the people asked in Ukraine said that they belonged to this church.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "member_of",
+     "tradition/eastern-orthodox-church"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Ukraine",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/unitarians",
+   "kind": "movement",
+   "label": "Unitarians",
+   "desc": "They believe in one God who is one person, not three. In 1568 Transylvania recognised their churches.",
+   "said": [
+    {
+     "k": "taught",
+     "t": "The Racovian Catechism, for the churches of Poland, confesses one God the Father, his only-begotten Son, and the Holy Spirit.",
+     "s": 1,
+     "by": "tradition/unitarians"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop15herbuoft/catholicencyclop15herbuoft_djvu.txt",
+     "loc": "vol. 15, article \"Unitarians\", p. 155",
+     "url": "https://archive.org/details/catholicencyclop15herbuoft"
+    },
+    {
+     "id": "source/racovian-catechism",
+     "line": "books-public-domain/archive-org/racoviancatechis00reesuoft/racoviancatechis00reesuoft_djvu.txt",
+     "loc": "at character 159864 of the machine-read text",
+     "url": "https://archive.org/details/racoviancatechis00reesuoft"
+    }
+   ]
+  },
+  {
+   "id": "tradition/united-church-in-papua-new-guinea",
+   "kind": "church",
+   "label": "United Church in Papua New Guinea",
+   "desc": "It grew from the London Missionary Society and from Methodist and Presbyterian missions. About 10 percent of the people belong to it.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/religious-freedom-report-2023",
+     "line": "datasets/statistics/us-state-department-irf-2023-countries.json",
+     "loc": "Papua New Guinea",
+     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/"
+    }
+   ]
+  },
+  {
+   "id": "tradition/united-church-of-south-india-1908",
+   "kind": "church",
+   "label": "United Church of South India (1908)",
+   "desc": "In 1908 three groups of churches formed a united church of South India.",
+   "rel": [
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/native-churches",
+     "line": "books-public-domain/archive-org/nativechurchesin00rowl/nativechurchesin00rowl_djvu.txt",
+     "loc": "p. 74",
+     "url": "https://archive.org/details/nativechurchesin00rowl"
+    }
+   ]
+  },
+  {
+   "id": "tradition/uniting-reformed-church-in-southern-africa",
+   "kind": "church",
+   "label": "Uniting Reformed Church in Southern Africa",
+   "desc": "The report of the Truth and Reconciliation Commission says that this church produced the Belhar Confession in 1982.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/reformed-churches"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/truth-commission-report-4",
+     "line": "docs/truth-commission-south-africa/trc-report-volume-4.pdf",
+     "loc": "page 86 of the file",
+     "url": "https://sabctrc.saha.org.za/originals/finalreport/volume4/volume4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tradition/waldensians",
+   "kind": "church",
+   "label": "Waldensians",
+   "names": [
+    {
+     "t": "Église évangélique vaudoise",
+     "lang": "fr",
+     "s": 2
+    }
+   ],
+   "desc": "A movement that began in the second half of the twelfth century and lives on today. It was called the Poor Men of Lyons and took its name from its founder, Waldes.",
+   "said": [
+    {
+     "k": "told",
+     "t": "Some Waldensians told that the apostle Paul founded their first churches on his way to Spain.",
+     "s": 0,
+     "by": "tradition/waldensians"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "place/torre-pellice",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop15herbuoft/catholicencyclop15herbuoft_djvu.txt",
+     "loc": "vol. 15, article \"Waldenses\", p. 528",
+     "url": "https://archive.org/details/catholicencyclop15herbuoft"
+    },
+    {
+     "id": "source/waldensian-church-in-piedmont",
+     "line": "books-public-domain/archive-org/thewaldensianchu00willuoft/thewaldensianchu00willuoft_djvu.txt",
+     "loc": "at character 4269 of the machine-read text",
+     "url": "https://archive.org/details/thewaldensianchu00willuoft"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q201620",
+     "url": "https://www.wikidata.org/wiki/Q201620"
+    }
+   ]
+  },
+  {
+   "id": "tradition/yoido-full-gospel-church",
+   "kind": "church",
+   "label": "Yoido Full Gospel Church",
+   "names": [
+    {
+     "t": "여의도순복음교회",
+     "lang": "ko",
+     "s": 1
+    }
+   ],
+   "desc": "A Pentecostal church that was founded in Korea and is one of the largest in the world. By 2024 it had ten congregations in the Russian Far East.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/pentecostal-churches",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/true-jesus-church-in-moscow",
+     "line": "articles/thin/tjc-moscow-mdpi.pdf",
+     "loc": "page 9 of the file",
+     "url": "https://www.mdpi.com/2077-1444/17/11/1247/pdf"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00015.jsonl.gz",
+     "loc": "Q485338",
+     "url": "https://www.wikidata.org/wiki/Q485338"
+    }
+   ]
+  },
+  {
+   "id": "tradition/zion-christian-church",
+   "kind": "church",
+   "label": "Zion Christian Church",
+   "names": [
+    {
+     "t": "Kereke ya Bokriste ya Sione",
+     "lang": "nso",
+     "s": 1
+    }
+   ],
+   "desc": "Engenas Lekganyane left another church in 1925 and founded this one in South Africa. In 1930 he bought the farm that he named Moria.",
+   "rel": [
+    [
+     "member_of",
+     "tradition/african-instituted-churches",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "seat_at",
+     "place/moria-limpopo",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/zionism-and-scripture",
+     "line": "articles/thin/zionism-scriptura-resane.html",
+     "loc": "at character 10487 of the machine-read text",
+     "url": "https://www.scielo.org.za/j/scriptur/a/ztdFthvM9Ph7ZT4vkSdXjxx/?lang=en"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00007.jsonl.gz",
+     "loc": "Q205330",
+     "url": "https://www.wikidata.org/wiki/Q205330"
+    }
+   ]
+  }
+ ]
+}

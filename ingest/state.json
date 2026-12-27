@@ -3,9 +3,81 @@
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
   "schema": "base",
+  "selected-communities": "communities",
   "selected-first": "first",
   "selected-places": "places"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "tradition/armenian-apostolic-church": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "tradition/oriental-orthodox-churches",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "tradition/armenian-catholicosate-of-cilicia": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "tradition/oriental-orthodox-churches",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "tradition/coptic-orthodox-church": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "tradition/oriental-orthodox-churches",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "tradition/eritrean-orthodox-tewahedo-church": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "tradition/oriental-orthodox-churches",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "tradition/syriac-orthodox-church": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "tradition/oriental-orthodox-churches",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }

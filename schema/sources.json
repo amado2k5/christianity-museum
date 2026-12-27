@@ -128,7 +128,10 @@
    "label": "William Cathcart (editor), The Baptist Encyclopaedia, volume 1 of the work",
    "lic": "pd",
    "url": "https://archive.org/details/baptistencyclope01cathuoft",
-   "publisher": "Louis H. Everts, Philadelphia, 1881"
+   "publisher": "Louis H. Everts, Philadelphia, 1881",
+   "inside": [
+    "tradition/baptists"
+   ]
   },
   {
    "id": "source/baptist-women-in-orissa",
@@ -330,7 +333,10 @@
    "label": "Liturgy and Hymns of the Moravian Church or Unitas Fratrum",
    "lic": "pd",
    "url": "https://archive.org/details/liturgyandhymns00unknuoft",
-   "publisher": "Moravian Church, 1908"
+   "publisher": "Moravian Church, 1908",
+   "inside": [
+    "tradition/moravian-church"
+   ]
   },
   {
    "id": "source/moravian-manual",
@@ -338,7 +344,10 @@
    "label": "Edmund de Schweinitz, The Moravian Manual, second edition",
    "lic": "pd",
    "url": "https://archive.org/details/moravianmanualco00desc_0",
-   "publisher": "Moravian Publication Office, Bethlehem, 1869"
+   "publisher": "Moravian Publication Office, Bethlehem, 1869",
+   "inside": [
+    "tradition/moravian-church"
+   ]
   },
   {
    "id": "source/mozarabic-toledo",
@@ -404,7 +413,10 @@
    "label": "History of the Church of Jesus Christ of Latter-day Saints, vol. 2, introduction and notes by B. H. Roberts",
    "lic": "pd",
    "url": "https://archive.org/details/historyofchurcho02robe",
-   "publisher": "Published by the church, Salt Lake City, 1904"
+   "publisher": "Published by the church, Salt Lake City, 1904",
+   "inside": [
+    "tradition/latter-day-saints"
+   ]
   },
   {
    "id": "source/saeki-nestorian-monument",
@@ -502,6 +514,464 @@
    "lic": "cc-by",
    "url": "https://www.scielo.org.za/j/scriptur/a/ztdFthvM9Ph7ZT4vkSdXjxx/?lang=en",
    "publisher": "Scriptura"
+  },
+  {
+   "id": "source/aglipay-biography",
+   "kind": "book",
+   "label": "Documentos interesantes de la Iglesia Filipina Independiente (in Spanish)",
+   "lic": "pd",
+   "url": "https://archive.org/details/ajh3760.0001.001.umich.edu",
+   "publisher": "1906",
+   "inside": [
+    "tradition/philippine-independent-church"
+   ]
+  },
+  {
+   "id": "source/aladura-and-covid",
+   "kind": "article",
+   "label": "Babatunde A. Adedibu and others, The ‘invisible enemy’ COVID-19 and the responses of Aladura churches in South West Nigeria",
+   "lic": "cc-by",
+   "url": "https://theologiaviatorum.org/index.php/tv/article/download/138/368",
+   "publisher": "Theologia Viatorum"
+  },
+  {
+   "id": "source/aladura-articles-of-faith",
+   "kind": "document",
+   "label": "The Church of the Lord (Aladura) Worldwide, Article of Faith",
+   "lic": "read-only",
+   "url": "https://www.aladura.net/faith-statement.html",
+   "publisher": "The Church of the Lord (Aladura)",
+   "inside": [
+    "tradition/aladura-churches"
+   ]
+  },
+  {
+   "id": "source/ame-catechism",
+   "kind": "book",
+   "label": "The Catechism of the A.M.E. Church",
+   "lic": "pd",
+   "url": "https://archive.org/details/29504276.4764.emory.edu",
+   "publisher": "A.M.E. Sunday School Union, 1884",
+   "inside": [
+    "tradition/african-methodist-episcopal-church"
+   ]
+  },
+  {
+   "id": "source/anglican-church-in-nigeria",
+   "kind": "article",
+   "label": "Peter Adelaja Oyebanjo, The Church of Nigeria Anglican Communion",
+   "lic": "cc-by",
+   "url": "https://zenodo.org/records/12574754/files/The%20Church%20of%20Nigeria%20Anglican%20Communion.pdf?download=1",
+   "publisher": "Database of Religious History, 2024"
+  },
+  {
+   "id": "source/anglican-oriental-orthodox-2022",
+   "kind": "document",
+   "label": "The Inheritance of Ecumenical Councils: statement of the Anglican and Oriental Orthodox commission",
+   "lic": "read-only",
+   "url": "https://www.anglicancommunion.org/wp-content/uploads/2026/02/The-Inheritance-of-Ecumenical-Councils-28-October-final-text_AOOIC_021122-1.pdf",
+   "publisher": "Anglican Communion"
+  },
+  {
+   "id": "source/assyrian-church-catechism",
+   "kind": "book",
+   "label": "Catechism of the Assyrian Church of the East, 2025",
+   "lic": "read-only",
+   "url": "https://marandrious.org/documents/Catechism_of_the_Assyrian_Church_of_the_East_revised_2025.pdf",
+   "publisher": "Assyrian Church of the East",
+   "inside": [
+    "tradition/assyrian-church-of-the-east"
+   ]
+  },
+  {
+   "id": "source/begbie-life-of-booth",
+   "kind": "book",
+   "label": "Harold Begbie, The Life of General William Booth, first volume",
+   "lic": "pd",
+   "url": "https://archive.org/details/lifeofgeneralwil01begbuoft",
+   "publisher": "Macmillan, New York, 1920"
+  },
+  {
+   "id": "source/book-of-concord",
+   "kind": "book",
+   "label": "The Book of Concord, or, The Symbolical Books of the Evangelical Lutheran Church",
+   "lic": "pd",
+   "url": "https://archive.org/details/thebookofconcord00unknuoft",
+   "publisher": "United Lutheran Publication House, Philadelphia, 1911",
+   "inside": [
+    "tradition/lutheran-churches"
+   ]
+  },
+  {
+   "id": "source/campbell-christian-system",
+   "kind": "book",
+   "label": "Alexander Campbell, The Christian System",
+   "lic": "pd",
+   "url": "https://archive.org/details/christiansystem010camp",
+   "publisher": "Forrester & Campbell, Pittsburgh, 1839",
+   "inside": [
+    "tradition/churches-of-christ"
+   ]
+  },
+  {
+   "id": "source/cassel-mennonites",
+   "kind": "book",
+   "label": "Daniel K. Cassel, History of the Mennonites",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofmennoni00cass",
+   "publisher": "Philadelphia, 1888",
+   "inside": [
+    "tradition/mennonites"
+   ]
+  },
+  {
+   "id": "source/cherubim-and-seraphim-unification",
+   "kind": "article",
+   "label": "Oluwasegun P. Aluko, Socio-Historical Analysis of the Cherubim and Seraphim Church Unification",
+   "lic": "cc-by-sa",
+   "url": "https://ejournal.insuriponorogo.ac.id/index.php/adabiya/article/download/1490/836",
+   "publisher": "Al-Adabiya 17, no. 1, 2022"
+  },
+  {
+   "id": "source/christ-apostolic-church-about",
+   "kind": "document",
+   "label": "Christ Apostolic Church Worldwide, About Us",
+   "lic": "read-only",
+   "url": "https://cac-worldwide.org/home/about",
+   "publisher": "Christ Apostolic Church",
+   "inside": [
+    "tradition/christ-apostolic-church"
+   ]
+  },
+  {
+   "id": "source/church-of-pentecost-and-trees",
+   "kind": "article",
+   "label": "Christian Tsekpoe and Emmanuel Awudi, Saving Souls and ‘Trees’: An Emerging Model of Pentecostal-Charismatic Eco-Missions in the Church of Pentecost, Ghana",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/16/1/77/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/czech-autocephaly",
+   "kind": "article",
+   "label": "Nikodim O. Pashkov, The Recognition of the Autocephaly of the Orthodox Church of Czechoslovakia by the Orthodox Church of Cyprus (in Russian)",
+   "lic": "cc-by",
+   "url": "https://churchhistory.elpub.ru/jour/article/download/184/253",
+   "publisher": "Russian Journal of Church History 6, no. 2, 2025"
+  },
+  {
+   "id": "source/edinburgh-1910",
+   "kind": "book",
+   "label": "W. H. T. Gairdner, “Edinburgh 1910”: an account and interpretation of the World Missionary Conference",
+   "lic": "pd",
+   "url": "https://archive.org/details/edinburgh1910ana00gairuoft",
+   "publisher": "Oliphant, Anderson & Ferrier, Edinburgh, 1910"
+  },
+  {
+   "id": "source/grubb-mennonites-of-butler-county",
+   "kind": "book",
+   "label": "W. H. Grubb, History of the Mennonites of Butler County, Ohio",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofmennoni00grub",
+   "publisher": "Trenton, Ohio, 1916"
+  },
+  {
+   "id": "source/harrist-church-about",
+   "kind": "document",
+   "label": "Église Harriste, À propos (in French)",
+   "lic": "read-only",
+   "url": "https://egliseharriste.com/corporate/apropos",
+   "publisher": "Église Harriste",
+   "inside": [
+    "tradition/harrist-church"
+   ]
+  },
+  {
+   "id": "source/harrist-worship",
+   "kind": "article",
+   "label": "James R. Krabill, Multilingual Complexities in the Origins and Development of the Harrist Movement and Its Worship Patterns in Ivory Coast",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/15/9/1128/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/hebrew-christian-conference-1903",
+   "kind": "document",
+   "label": "Minutes of the First Hebrew-Christian Conference of the United States, 1903",
+   "lic": "pd",
+   "url": "https://archive.org/details/MN41741ucmf_0",
+   "publisher": "Pittsburgh",
+   "inside": [
+    "tradition/messianic-jews"
+   ]
+  },
+  {
+   "id": "source/history-of-the-church-1",
+   "kind": "book",
+   "label": "History of the Church of Jesus Christ of Latter-day Saints, first volume, introduction and notes by B. H. Roberts",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofchurcho01robe",
+   "publisher": "Published by the church, Salt Lake City, 1902",
+   "inside": [
+    "tradition/latter-day-saints"
+   ]
+  },
+  {
+   "id": "source/holder-quakers",
+   "kind": "book",
+   "label": "Charles F. Holder, The Quakers in Great Britain and America",
+   "lic": "pd",
+   "url": "https://archive.org/details/quakersingreatbr00hold",
+   "publisher": "1913"
+  },
+  {
+   "id": "source/holm-nestorian-monument",
+   "kind": "book",
+   "label": "The Nestorian Monument: An Ancient Record of Christianity in China, edited by Paul Carus",
+   "lic": "pd",
+   "url": "https://archive.org/details/nestorianmonume00holmgoog",
+   "publisher": "1909"
+  },
+  {
+   "id": "source/holsinger-tunkers",
+   "kind": "book",
+   "label": "H. R. Holsinger, History of the Tunkers and the Brethren Church",
+   "desc": "By a member of the Brethren Church",
+   "lic": "pd",
+   "url": "https://archive.org/details/holsingershistor00hols",
+   "publisher": "Pacific Press, Oakland, 1901",
+   "inside": [
+    "tradition/schwarzenau-brethren"
+   ]
+  },
+  {
+   "id": "source/hore-orthodox-church",
+   "kind": "book",
+   "label": "A. H. Hore, Student’s History of the Greek Church",
+   "desc": "By an Anglican",
+   "lic": "pd",
+   "url": "https://archive.org/details/studentshistoryo00hore",
+   "publisher": "1902"
+  },
+  {
+   "id": "source/key-of-truth",
+   "kind": "book",
+   "label": "The Key of Truth, a Manual of the Paulician Church of Armenia, edited by F. C. Conybeare",
+   "lic": "pd",
+   "url": "https://archive.org/details/keyoftruthmanual00paul_0",
+   "publisher": "Clarendon Press, Oxford, 1898"
+  },
+  {
+   "id": "source/lutherans-in-meru",
+   "kind": "article",
+   "label": "Moritz Fischer, “I Die, but I Thank You”: Leipzig Mission at Akeri 1896",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/14/3/371/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/mary-baker-eddy-and-her-book",
+   "kind": "book",
+   "label": "W. D. McCrackan, Mary Baker Eddy and Her Book Science and Health with Key to the Scriptures",
+   "desc": "By a Christian Scientist",
+   "lic": "pd",
+   "url": "https://archive.org/details/mary-baker-eddy-and-her-book-science-and",
+   "publisher": "M. E. Starr, Tamworth, New Hampshire, 1925"
+  },
+  {
+   "id": "source/mccarter-dutch-reformed-church",
+   "kind": "book",
+   "label": "John M’Carter, The Dutch Reformed Church in South Africa: An Historical Sketch",
+   "lic": "pd",
+   "url": "https://archive.org/details/dutchreformedch00mcagoog",
+   "publisher": "1869"
+  },
+  {
+   "id": "source/medical-mission-in-ghana",
+   "kind": "article",
+   "label": "Jacob Kwame Opata, “Medivangelism”: History and Antecedents in Ghana",
+   "lic": "cc-by",
+   "url": "https://noyam.org/wp-content/uploads/2023/12/ERATS20239121.pdf",
+   "publisher": "E-Journal of Religious and Theological Studies, 2023"
+  },
+  {
+   "id": "source/memoirs-of-thomas-campbell",
+   "kind": "book",
+   "label": "Alexander Campbell, Memoirs of Elder Thomas Campbell",
+   "lic": "pd",
+   "url": "https://archive.org/details/memoirsofelderth00campiala",
+   "publisher": "H. S. Bosworth, Cincinnati, 1861"
+  },
+  {
+   "id": "source/moschake-orthodox-catechism",
+   "kind": "book",
+   "label": "Ignatius Moschake, The Catechism of the Orthodox Eastern Church",
+   "desc": "By a teacher of theology in the University of Athens",
+   "lic": "pd",
+   "url": "https://archive.org/details/catechismofortho00mosc",
+   "publisher": "S.P.C.K., London, 1894",
+   "inside": [
+    "tradition/eastern-orthodox-church"
+   ]
+  },
+  {
+   "id": "source/native-churches",
+   "kind": "book",
+   "label": "Henry Hosie Rowland, Native Churches in Foreign Fields",
+   "lic": "pd",
+   "url": "https://archive.org/details/nativechurchesin00rowl",
+   "publisher": "Methodist Book Concern, New York, 1925"
+  },
+  {
+   "id": "source/neatby-plymouth-brethren",
+   "kind": "book",
+   "label": "William Blair Neatby, A History of the Plymouth Brethren",
+   "lic": "pd",
+   "url": "https://archive.org/details/ahistoryoftheply00neatuoft",
+   "publisher": "Hodder and Stoughton, London, 1901"
+  },
+  {
+   "id": "source/olsen-adventists",
+   "kind": "book",
+   "label": "M. Ellsworth Olsen, A History of the Origin and Progress of Seventh-day Adventists, second edition",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyoforiginp00olse",
+   "publisher": "Review and Herald, Washington, 1926",
+   "inside": [
+    "tradition/seventh-day-adventist-church"
+   ]
+  },
+  {
+   "id": "source/racovian-catechism",
+   "kind": "book",
+   "label": "The Racovian Catechism, translated from the Latin by Thomas Rees",
+   "lic": "pd",
+   "url": "https://archive.org/details/racoviancatechis00reesuoft",
+   "publisher": "Longman, London, 1818",
+   "inside": [
+    "tradition/unitarians"
+   ]
+  },
+  {
+   "id": "source/redeemed-church-diakonia",
+   "kind": "article",
+   "label": "Babatunde Aderemi Adedibu, Nigerian Pentecostal Megachurches and Development: A Diaconal Analysis of the Redeemed Christian Church of God",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/14/1/70/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/romanian-greek-catholic-synods",
+   "kind": "article",
+   "label": "Cristian Barta, Synodality of the Romanian Greek-Catholic Church (1964–2024)",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/16/5/579/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/swedish-rite",
+   "kind": "book",
+   "label": "The Swedish Rite: a translation of the Handbok för Svenska kyrkan, by E. E. Yelverton",
+   "lic": "pd",
+   "url": "https://archive.org/details/swedishritetrans00luthuoft",
+   "publisher": "S.P.C.K., London, 1921"
+  },
+  {
+   "id": "source/syro-malankara-lectionary",
+   "kind": "document",
+   "label": "The Syro-Malankara Catholic Church, lectionary for the church year 2025 to 2026",
+   "url": "https://mccna.org/sites/default/files/epl/Panchangom%202025-26%20English.pdf",
+   "lic": "read-only",
+   "publisher": "Syro-Malankara Catholic Church"
+  },
+  {
+   "id": "source/tertullian-against-marcion",
+   "kind": "book",
+   "label": "Tertullian, in The Ante-Nicene Fathers, third volume",
+   "lic": "pd",
+   "url": "https://archive.org/details/antenicenefather03robeuoft",
+   "publisher": "Christian Literature Publishing Company, Buffalo, 1885"
+  },
+  {
+   "id": "source/true-jesus-church-and-the-bible",
+   "kind": "article",
+   "label": "Pan Zhao, The True Jesus Church and the Bible in Republican China",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/11/2/89/pdf",
+   "publisher": "Religions (MDPI), 2020"
+  },
+  {
+   "id": "source/true-jesus-church-beliefs",
+   "kind": "document",
+   "label": "True Jesus Church, Basic Beliefs",
+   "lic": "read-only",
+   "url": "https://tjc.org/basic-beliefs/",
+   "publisher": "International Assembly of True Jesus Church",
+   "inside": [
+    "tradition/true-jesus-church"
+   ]
+  },
+  {
+   "id": "source/true-jesus-church-in-moscow",
+   "kind": "article",
+   "label": "Zhuoran Xie and Sebastjan Jemec, The Holy Spirit and the Ecclesia Among Chinese Migrants in Moscow: An Ethnographic Study of the True Jesus Church",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/17/11/1247/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/truth-commission-report-4",
+   "kind": "document",
+   "label": "Truth and Reconciliation Commission of South Africa, report, fourth volume",
+   "lic": "read-only",
+   "url": "https://sabctrc.saha.org.za/originals/finalreport/volume4/volume4.pdf",
+   "publisher": "Truth and Reconciliation Commission, South Africa"
+  },
+  {
+   "id": "source/unity-of-the-presbyterian-church-of-korea",
+   "kind": "article",
+   "label": "Jaegeon Ha, Unity and catholicity in the Korean Presbyterian Church: An ecumenical Reformed assessment",
+   "lic": "cc-by",
+   "url": "https://verbumetecclesia.org.za/index.php/ve/article/download/1554/2913",
+   "publisher": "Verbum et Ecclesia"
+  },
+  {
+   "id": "source/watch-tower-1909",
+   "kind": "journal",
+   "label": "The Watch Tower and Herald of Christ’s Presence, 1909",
+   "url": "https://archive.org/details/magazines-the-watchtower-and-herald-christ-presence-1909",
+   "lic": "pd",
+   "publisher": "Watch Tower Bible and Tract Society",
+   "inside": [
+    "tradition/jehovahs-witnesses"
+   ]
+  },
+  {
+   "id": "source/women-and-spirits-in-the-sepik",
+   "kind": "article",
+   "label": "Christiane Falck, The Gender of God’s Gifts: Dividual Personhood, Spirits and the Statue of Mother Mary in a Sepik Society, Papua New Guinea",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/12/4/270/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/zions-watch-tower",
+   "kind": "journal",
+   "label": "Zion’s Watch Tower and Herald of Christ’s Presence, 1879",
+   "url": "https://archive.org/details/magazines-zions-watchtower-and-herald-christ-presence-1879",
+   "lic": "pd",
+   "publisher": "C. T. Russell, Pittsburgh",
+   "inside": [
+    "tradition/jehovahs-witnesses"
+   ]
+  },
+  {
+   "id": "source/hkbp-in-malaya",
+   "kind": "article",
+   "label": "Ebeneser Lumban Gaol, Nyanyian Tuhan di Negeri Asing: Batak Christians on the Malay Peninsula, 1908 to 1958 (in Indonesian)",
+   "lic": "cc-by",
+   "url": "https://zenodo.org/records/12587846/files/Nyanyian%20Tuhan%20di%20Negeri%20Asing.pdf?download=1",
+   "publisher": "Vocatio Dei"
   }
  ]
 }
