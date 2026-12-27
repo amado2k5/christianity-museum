@@ -17,7 +17,8 @@ The counts were read on 27 December 2026 from the manifests.
 | Cult of Saints, Oxford | early evidence for saints | 5,671 records | CC0 |
 | National Baptist Convention | yearbooks, 1897 to 1930 without 1906 and 1913 | 32 volumes | public domain |
 | Truth and reconciliation, boarding schools | official reports of Canada and the United States | 15 files | terms of each government |
-| Abuse inquiries | Australia (CC BY 4.0), New Zealand and Ireland (cite only), South Africa's Truth Commission on the churches (cite only) | saved by hand in a browser | see each line |
+| American Religious Ecologies, MIT | US census of religious bodies, 1906 to 1936: denominations, membership in cities and populated places | 7 files; 860 denomination lines, 27,254 city-membership lines, 191,334 place lines | MIT licence, in `LICENSE.txt` |
+| Abuse inquiries | Australia (CC BY 4.0), New Zealand and Ireland (cite only), South Africa's Truth Commission on the churches (cite only) | 80 files | see each line |
 | Articles | thin and Eastern churches | 62 files | CC BY and CC BY-SA; 12 of AOSIS: read and cite only, no text mining |
 | [GregoBase](https://gregobase.selapa.net/) | Latin Gregorian chant: scores, sources and tags | 20,994 chants, 72 sources | CC0 |
 | Church calendars | calendars and rules of the Armenian, Assyrian, Coptic, Syriac Orthodox and three Indian churches; the Aleppo statement on a common Easter | 14 files | cite only |
@@ -61,4 +62,5 @@ Waiting for its turn: a list of pictures on Wikimedia Commons, above all for Eth
 ## What was checked
 
 Every recorded file has the size that its line gives (4,515 files, 27 December). The 178 files recorded after 11:30 UTC also agree with their
-checksums. The pictures were looked at on contact sheets. Nobody has read the books.
+checksums. The abuse-inquiry PDFs have 7,180 pages; their extracted texts were screened in 80 files with 0 hits (`sources/screen-abuse-inquiries.jsonl`).
+The earlier count of 25 pages without text has not been rechecked. The pictures were looked at on contact sheets. Nobody has read the books.
