@@ -1,16 +1,9 @@
-// Feasts: the landing page with one sound, and one feast.
+// Feasts: the landing page, and one feast.
 import { html, row, page, said, ph, src } from '../chrome.mjs';
 import { tt, langName, wd, quote, scroll } from './00-words.mjs';
 
 export default function (ctx) {
   const F = ctx.content('feast').feast;
-  const S = ctx.content('sound').audio[0];
-
-  const sound = html`<figure class="sound" data-ui="sound">
-<figcaption><b>Martyrs prayer, Monday Vespers, Chaldean rite</b> · Sung by the ${S.author} · ${S.date} · ${S.licence}</figcaption>
-<audio controls preload="none" src="/pictures/chaldean-monday-vespers.ogg"></audio>
-<p data-sound-away hidden>The sound cannot be played just now. What we know of it stands below.</p>
-</figure>`;
 
   const landing = html`
 ${row(html`Feasts`, html`<h1>Feasts</h1><p class="lede">A feast is shown with its names, its old witnesses, and the day in the calendars of the churches.</p>`, 'first')}
@@ -19,19 +12,9 @@ ${row(html`In this prototype<small>1 feast</small>`, html`<ul class="ways">
 <li><span class="k">To come</span><p>${ph('Easter, Pascha', 'no table of its dates is on file')}</p></li>
 <li><span class="k">To come</span><p>${ph('the year of each church', 'we have no Coptic, Ethiopian or Armenian church calendar yet')}</p></li>
 </ul>`)}
-${row(html`Sound<small>evening prayer, not a feast</small>`, html`<h2>A prayer from Monday Vespers</h2>
-<p>This is a prayer for an ordinary week: the evening service of a Monday. It is a recording of worship. It plays only if you start it.</p>
-${sound}
-<dl class="facts">
-<dt>Who sings</dt><dd>${S.author}</dd>
-<dt>Tradition</dt><dd>${S.tradition}</dd>
-<dt>When</dt><dd>${S.date}, as the file states</dd>
-<dt>Where</dt><dd>The name of the ensemble places it in Jönköping. ${ph('place of the recording', 'the file does not state it')}</dd>
-<dt>Words</dt><dd>“Attributed to Maruthas of Martyropolis”, says the file. ${ph('the words', 'nobody has written them down for this museum yet')}</dd>
-<dt>Length</dt><dd>5 minutes 46 seconds; a large file of 15 megabytes</dd>
-<dt>Not checked</dt><dd>Nobody who works on this museum has listened to this recording yet. The credit names a page of a web forum as its origin. The ensemble should be asked before the museum opens.</dd>
-</dl>${src({ title: 'Wikimedia Commons, “Chaldean Rite Martyrs prayer - Monday Vespers.ogg”', by: S.author, licence: S.licence, checked: false })}
-<p>${ph('chant of other churches', 'no recording or score of Ethiopian, Coptic, Byzantine, Armenian or Indian chant is on file')}</p>`)}`;
+${row(html`Sound<small>nothing to hear yet</small>`, html`<h2>The sound of prayer</h2>
+<p>We found one recording of a church at prayer. We could not find out whether those who sing in it had agreed to its open licence. So it is not here.</p>
+<p>${ph('chant of the Ethiopian, Coptic, Byzantine, Armenian, East Syriac and Indian churches', 'we have no recording whose singers have clearly agreed')}</p>`)}`;
 
   // ---------- Epiphany ----------
   const W = F.old_witnesses;

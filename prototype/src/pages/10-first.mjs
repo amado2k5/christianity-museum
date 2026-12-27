@@ -17,7 +17,7 @@ ${row(html`Mark 4:26–29<small>four verses</small>`, html`
 <p class="lede">This museum sets the churches beside each other. Each keeps its own words. You see where they agree, and where one stands alone.</p>`, 'first')}
 ${row(html`Set beside<small>choose the columns</small>`, html`
 ${besideTable(passage, { shown: ['grc', 'syc', 'cop', 'en-web'] })}
-<p class="note in">Every verse was copied by a program from a named edition; the edition and its licence stand at the head of each column. No reader of these languages has checked the texts yet. <a href="/texts/mark-4-26-29/">The text page says what is missing and why</a>.</p>`, 'full')}
+<p class="note in">Every verse was copied by a program from a named edition; the edition and its licence stand at the head of each column. No person has checked the texts. <a href="/texts/mark-4-26-29/">The text page says what is missing and why</a>.</p>`, 'full')}
 ${row(html`Four ways in`, html`
 <ul class="ways">
 <li class="e"><span class="k">A church</span>
