@@ -1,0 +1,2747 @@
+{
+ "about": "Councils and creeds with dates as stated and with every statement of acceptance or refusal found.",
+ "plain_answer": "Yes, a few files state it: the United States census of religious bodies of 1916 (public domain) quotes for five bodies, and short descriptions in Wikidata. No file gives a table of council by church. For the Coptic, Ethiopian, Eritrean, Syriac and Malankara churches one by one, for the Assyrian Church in its own words, and for Protestant and Pentecostal churches on councils: not_on_the_drive.",
+ "statements_1916_census": [
+  {
+   "church": "Armenian Church (name in the 1916 United States census of religious bodies)",
+   "quote": "accepts the canons of the first three General Councils of the Primitive Church, held at Nicea, Constantinople, and Ephesus",
+   "pdf_leaf": 37,
+   "printed_page": "37",
+   "words": 19,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Armenian Church (name in the 1916 United States census of religious bodies)",
+   "quote": "not adopted the formulae of the Council of Chalcedon with respect to the two natures of Christ,\" it is \"explicit in teaching that Christ was perfect God and perfect man.",
+   "pdf_leaf": 37,
+   "printed_page": "37",
+   "words": 30,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Armenian Church (name in the 1916 United States census of religious bodies)",
+   "quote": "at a general synod held in 491 A. D., the decrees of the Council of Chalcedon were formally denounced, although the general doctrine of the Armenian Church continued to be in substantial accord with that of the Greek Church.",
+   "pdf_leaf": 36,
+   "printed_page": "36",
+   "words": 39,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Armenian Church (name in the 1916 United States census of religious bodies)",
+   "quote": "The doctrinal system of the Armenian Church is founded on the Nicene Creed without the addition made by the Western Church",
+   "pdf_leaf": 37,
+   "printed_page": "37",
+   "words": 21,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Eastern Orthodox Churches",
+   "quote": "the Niceo-Constantinopolitan Creed in its original wording, without the \"Filioque,\" and hold that the Holy Scriptures should be interpreted strictly in accordance with the teachings of the seven Ecumenical Councils and the Holy Fathers.",
+   "pdf_leaf": 251,
+   "printed_page": "251",
+   "words": 34,
+   "read": "page image read by eye (this leaf has no text layer)",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Lithuanian National Catholic Church",
+   "quote": "the Lithuanian Church accepts the first seven general councils and uses the Niceno-Constantinopolitan creed.",
+   "pdf_leaf": 347,
+   "printed_page": "347",
+   "words": 14,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Polish National Catholic Church of America",
+   "quote": "and the first four Ecumenical councils, and as further interpreted by the synod of the church.",
+   "pdf_leaf": 547,
+   "printed_page": "547",
+   "words": 16,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Roman Catholic Church",
+   "quote": "The Apostles' Creed, the Nicene Creed, and the Athanasian Creed are regarded as containing the essential truths accepted by the church.",
+   "pdf_leaf": 647,
+   "printed_page": "647",
+   "words": 21,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  },
+  {
+   "church": "Jacobite Church (Assyrian) [heading of 1916, today the Syriac Orthodox Church uses another name]",
+   "quote": "Their doctrine is essentially the old Monophysite doctrine",
+   "pdf_leaf": 319,
+   "printed_page": "319",
+   "words": 8,
+   "read": "text layer; the two columns are mixed there, each part was checked",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd",
+   "warning": "An outside label of 1916 that these churches refuse for themselves; do not print it as a description. It names no council."
+  }
+ ],
+ "wikidata_statements": [
+  {
+   "item": "Q3562325",
+   "name_en": "Churches of the two councils",
+   "quote": "ancient Churches which only recognize the first two Ecumenical Councils",
+   "field": "descriptions.en",
+   "about": "Assyrian Church of the East and Ancient Church of the East (claim P527, has part)",
+   "what_it_supports": "These churches receive the first two councils only.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00042.jsonl.gz",
+   "inside": "item Q3562325",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q49377",
+   "name_en": "Oriental Orthodox churches",
+   "quote": "rama del cristianismo oriental que acepta los tres primeros Concilios Ecuménicos",
+   "field": "descriptions.es",
+   "about": "Oriental Orthodox churches (P527 lists Coptic, Syriac, Armenian, Ethiopian, Eritrean, Malankara and others)",
+   "what_it_supports": "These churches accept the first three councils.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00001.jsonl.gz",
+   "inside": "item Q49377",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q187201",
+   "name_en": "Second Council of Nicaea",
+   "quote": "ecumenical council of the Eastern Orthodox Church and the Catholic Church (787 AD)",
+   "field": "descriptions.en",
+   "about": "Eastern Orthodox Church and Catholic Church",
+   "what_it_supports": "Second Council of Nicaea counted as ecumenical by both.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q187201",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q732816",
+   "name_en": "Fourth Council of Constantinople",
+   "quote": "8th ecumenical council of the Catholic Church; held in Constantinople 869 to 870",
+   "field": "descriptions.en",
+   "about": "Catholic Church",
+   "what_it_supports": "Council of 869-870 counted by the Catholic Church as the eighth.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00021.jsonl.gz",
+   "inside": "item Q732816",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q862543",
+   "name_en": "Fourth Council of Constantinople (Eastern Orthodox)",
+   "quote": "synod convoked by Byzantine Emperor Basil I and held in 879–880, confirming the reinstatement of Photius I, regarded as ecumenical by many members of the Eastern Orthodox Church",
+   "field": "descriptions.en",
+   "about": "many members of the Eastern Orthodox Church",
+   "what_it_supports": "Council of 879-880 regarded as ecumenical by many.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00023.jsonl.gz",
+   "inside": "item Q862543",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q172991",
+   "name_en": "Council of Trent",
+   "quote": "19th Ecumenical Council of the Catholic Church",
+   "field": "descriptions.en",
+   "about": "Catholic Church",
+   "what_it_supports": "Trent counted as the nineteenth.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00006.jsonl.gz",
+   "inside": "item Q172991",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q10951",
+   "name_en": "Second Council of Lyon",
+   "quote": "fourteenth ecumenical council of the Catholic Church",
+   "field": "descriptions.en",
+   "about": "Catholic Church",
+   "what_it_supports": "Second Council of Lyon counted as the fourteenth.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00000.jsonl.gz",
+   "inside": "item Q10951",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q543076",
+   "name_en": "Council of Vienne",
+   "quote": "the 15th Catholic ecumenical council (1311–1312), held in Vienne, France",
+   "field": "descriptions.en",
+   "about": "Catholic Church",
+   "what_it_supports": "Vienne counted as the fifteenth.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00017.jsonl.gz",
+   "inside": "item Q543076",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q321032",
+   "name_en": "Council of Florence",
+   "quote": "Ecumenical Council of the Catholic Church (1431–1445)",
+   "field": "descriptions.en",
+   "about": "Catholic Church",
+   "what_it_supports": "Florence counted as ecumenical.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00011.jsonl.gz",
+   "inside": "item Q321032",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q2991988",
+   "name_en": "Synod of Beth Lapat",
+   "quote": "484 council of the Church of the East, held in Gondishapur, Persia",
+   "field": "descriptions.en",
+   "about": "Church of the East",
+   "what_it_supports": "Its own council of 484.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00040.jsonl.gz",
+   "inside": "item Q2991988",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "item": "Q170531",
+   "name_en": "Council of Chalcedon",
+   "claim": [
+    {
+     "property": "P155",
+     "value": {
+      "id": "Q1258045",
+      "label_en": "Second Council of Ephesus"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "P3680": [
+       {
+        "id": "Q49377",
+        "label_en": "Oriental Orthodox churches"
+       }
+      ],
+      "P1310": [
+       {
+        "id": "Q2711500",
+        "label_en": "Chalcedonian Christianity"
+       }
+      ]
+     },
+     "references": "none in the item"
+    }
+   ],
+   "field": "claims.P155 with qualifiers P3680 (statement supported by) and P1310 (statement disputed by)",
+   "what_it_supports": "The Second Council of Ephesus (449) is held by the Oriental Orthodox churches and disputed by Chalcedonian Christianity. No reference in the item.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00006.jsonl.gz",
+   "inside": "item Q170531",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  }
+ ],
+ "councils": [
+  {
+   "id": "Q17012765",
+   "name_en": "North East India Christian Council",
+   "description_en": "Protestant ecumenical council",
+   "date": "not_on_the_drive",
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00055.jsonl.gz",
+   "inside": "item Q17012765",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q2991988",
+   "name_en": "Synod of Beth Lapat",
+   "description_en": "484 council of the Church of the East, held in Gondishapur, Persia",
+   "date": "not_on_the_drive",
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00040.jsonl.gz",
+   "inside": "item Q2991988",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q133331",
+   "name_en": "First Council of Nicaea",
+   "description_en": "council of Christian bishops in Nicaea, 325",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0325-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0325-05-00T00:00:00Z",
+       "precision": "month",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0325-07-00T00:00:00Z",
+       "precision": "month",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q739037",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "Wikimedia import URL (P4656)": [
+        "https://en.wikipedia.org/wiki/Nicaea"
+       ]
+      },
+      {
+       "reference URL (P854)": [
+        "https://english.katholisch.de/artikel/60321-the-lake-the-church-and-the-council-in-the-footsteps-of-nicaea"
+       ],
+       "title (P1476)": [
+        {
+         "language": "de",
+         "text": "The lake, the Church and the Council: In the footsteps of Nicaea"
+        }
+       ],
+       "P407": [
+        {
+         "id": "Q188",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2025-11-29T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Armenian three councils",
+    "Eastern Orthodox seven",
+    "Churches of the two councils",
+    "Oriental Orthodox three",
+    "Lithuanian seven",
+    "Polish four"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00005.jsonl.gz",
+   "inside": "item Q133331",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q179826",
+   "name_en": "First Council of Constantinople",
+   "description_en": "381 AD council of Christian bishops",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0381-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0381-05-00T00:00:00Z",
+       "precision": "month",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "Wikimedia import URL (P4656)": [
+         "https://de.wikipedia.org/wiki/Erstes_Konzil_von_Konstantinopel"
+        ]
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0381-07-00T00:00:00Z",
+       "precision": "month",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "Wikimedia import URL (P4656)": [
+         "https://de.wikipedia.org/wiki/Erstes_Konzil_von_Konstantinopel"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q16869",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Armenian three councils",
+    "Eastern Orthodox seven",
+    "Churches of the two councils",
+    "Oriental Orthodox three",
+    "Lithuanian seven",
+    "Polish four"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q179826",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q184332",
+   "name_en": "First Council of Ephesus",
+   "description_en": "ecumenical council in Ephesus in June–July 431, convened by Emperor Theodosius II",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0431-06-22T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0431-07-31T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q47611",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Armenian three councils",
+    "Eastern Orthodox seven",
+    "Oriental Orthodox three",
+    "Lithuanian seven",
+    "Polish four; the Assyrian Church is not in this list because its item says \"first two\""
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q184332",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q1258045",
+   "name_en": "Second Council of Ephesus",
+   "description_en": "Christian synod in 449 CE",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0449-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q47611",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Oriental Orthodox churches support it, Chalcedonian Christianity disputes it: qualifiers on Q170531 claim P155"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00027.jsonl.gz",
+   "inside": "item Q1258045",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q170531",
+   "name_en": "Council of Chalcedon",
+   "description_en": "council of Christian bishops in Chalcedon, 451",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0451-11-01T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0451-10-08T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0451-11-01T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q337381",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q25404984",
+      "label_en": "Agia Efimia church (Turkey)"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Armenian: not adopted, denounced in 491",
+    "Eastern Orthodox seven",
+    "Lithuanian seven",
+    "Polish four"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00006.jsonl.gz",
+   "inside": "item Q170531",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q205227",
+   "name_en": "Second Council of Constantinople",
+   "description_en": "Council of the Christian church held from held from 5 May to 2 June 553",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0553-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0553-05-05T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "Wikimedia import URL (P4656)": [
+         "https://de.wikipedia.org/wiki/Zweites_Konzil_von_Konstantinopel"
+        ]
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0553-06-02T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "Wikimedia import URL (P4656)": [
+         "https://de.wikipedia.org/wiki/Zweites_Konzil_von_Konstantinopel"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q16869",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "Wikimedia import URL (P4656)": [
+        "https://en.wikipedia.org/wiki/Second_Council_of_Constantinople"
+       ]
+      }
+     ]
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Eastern Orthodox seven",
+    "Lithuanian seven"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q205227",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q208037",
+   "name_en": "Third Council of Constantinople",
+   "description_en": "synod in 680 and 681",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0680-11-07T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0681-09-16T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q16869",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "Wikimedia import URL (P4656)": [
+        "https://en.wikipedia.org/wiki/Third_Council_of_Constantinople"
+       ]
+      }
+     ]
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Eastern Orthodox seven",
+    "Lithuanian seven"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q208037",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q862495",
+   "name_en": "Quinisext Council",
+   "description_en": "synod",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0691-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0692-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00023.jsonl.gz",
+   "inside": "item Q862495",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q187201",
+   "name_en": "Second Council of Nicaea",
+   "description_en": "ecumenical council of the Eastern Orthodox Church and the Catholic Church (787 AD)",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0787-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0787-09-24T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0787-10-23T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q4430013",
+      "label_en": "Hagia Sophia, Iznik"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "Wikimedia import URL (P4656)": [
+        "https://en.wikipedia.org/wiki/Second_Council_of_Nicaea"
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q739037",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "reference URL (P854)": [
+        "https://www.papalencyclicals.net/councils/ecum07.htm"
+       ],
+       "title (P1476)": [
+        {
+         "language": "en",
+         "text": "Second Council of Nicaea – 787 A.D. - Papal Encyclicals"
+        }
+       ],
+       "publication date (P577)": [
+        {
+         "time": "+0787-09-24T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ],
+       "P407": [
+        {
+         "id": "Q1860",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "retrieved (P813)": [
+        {
+         "time": "+2025-11-29T00:00:00Z",
+         "precision": "day",
+         "calendar": "proleptic Gregorian"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "acceptance_or_rejection_supported_by": [
+    "Eastern Orthodox seven",
+    "Lithuanian seven",
+    "Wikidata description"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q187201",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q732816",
+   "name_en": "Fourth Council of Constantinople",
+   "description_en": "8th ecumenical council of the Catholic Church; held in Constantinople 869 to 870",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+0869-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00021.jsonl.gz",
+   "inside": "item Q732816",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q862543",
+   "name_en": "Fourth Council of Constantinople (Eastern Orthodox)",
+   "description_en": "synod convoked by Byzantine Emperor Basil I and held in 879–880, confirming the reinstatement of Photius I, regarded as ecumenical by many members of the Eastern Orthodox Church",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+0879-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+0880-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q16869",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00023.jsonl.gz",
+   "inside": "item Q862543",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q221729",
+   "name_en": "First Council of the Lateran",
+   "description_en": "Roman Catholic synod of 1123",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1123-03-18T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1123-03-27T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     },
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1123-04-06T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00008.jsonl.gz",
+   "inside": "item Q221729",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q243702",
+   "name_en": "Second Council of the Lateran",
+   "description_en": "synod",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1139-04-04T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1139-04-30T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00009.jsonl.gz",
+   "inside": "item Q243702",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q338611",
+   "name_en": "Third Council of the Lateran",
+   "description_en": "synod",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1179-03-05T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1179-03-19T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     },
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1179-03-22T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00012.jsonl.gz",
+   "inside": "item Q338611",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q719992",
+   "name_en": "Fourth Council of the Lateran",
+   "description_en": "synod",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+1215-11-01T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "qualifiers": {
+       "P31": [
+        {
+         "id": "Q1417098",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      },
+      "references": "none in the item"
+     },
+     {
+      "property": "P585",
+      "value": {
+       "time": "+1215-11-11T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     },
+     {
+      "property": "P585",
+      "value": {
+       "time": "+1215-11-20T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     },
+     {
+      "property": "P585",
+      "value": {
+       "time": "+1215-11-30T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1215-11-11T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1215-11-30T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q848394",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00021.jsonl.gz",
+   "inside": "item Q719992",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q831522",
+   "name_en": "First Council of Lyon",
+   "description_en": "synod",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1245-06-26T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1245-07-17T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00023.jsonl.gz",
+   "inside": "item Q831522",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q10951",
+   "name_en": "Second Council of Lyon",
+   "description_en": "fourteenth ecumenical council of the Catholic Church",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1274-05-07T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1274-07-17T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q1521",
+      "label_en": "Lyon Cathedral"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00000.jsonl.gz",
+   "inside": "item Q10951",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q543076",
+   "name_en": "Council of Vienne",
+   "description_en": "the 15th Catholic ecumenical council (1311–1312), held in Vienne, France",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1311-10-16T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1312-05-06T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00017.jsonl.gz",
+   "inside": "item Q543076",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q1076411",
+   "name_en": "Fifth Council of Constantinople",
+   "description_en": "series of ecclesiastical councils (1341–1368) in Constantinople accepted as authoritative by the Orthodox Church",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1341-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1351-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q16869",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00026.jsonl.gz",
+   "inside": "item Q1076411",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q154001",
+   "name_en": "Council of Constance",
+   "description_en": "Catholic ecumenical council (1414–1418) held in Constance that ended the Western Schism and condemned Jan Hus",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1414-11-05T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1418-04-22T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q1285506",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00005.jsonl.gz",
+   "inside": "item Q154001",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q321032",
+   "name_en": "Council of Florence",
+   "description_en": "Ecumenical Council of the Catholic Church (1431–1445)",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1431-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1449-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q2044",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q13362",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00011.jsonl.gz",
+   "inside": "item Q321032",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q542845",
+   "name_en": "Fifth Council of the Lateran",
+   "description_en": "synod",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1512-05-03T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1517-03-16T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00017.jsonl.gz",
+   "inside": "item Q542845",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q172991",
+   "name_en": "Council of Trent",
+   "description_en": "19th Ecumenical Council of the Catholic Church",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1545-12-13T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1563-02-21T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Julian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": [
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q3376",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "start (P580)": [
+       {
+        "time": "+1545-12-13T00:00:00Z",
+        "precision": "day",
+        "calendar": "proleptic Julian"
+       }
+      ],
+      "end (P582)": [
+       {
+        "time": "+1547-03-00T00:00:00Z",
+        "precision": "month",
+        "calendar": "proleptic Julian"
+       }
+      ],
+      "P518": [
+       {
+        "id": "Q138481216",
+        "label_en": "not_on_the_drive"
+       }
+      ],
+      "P131": [
+       {
+        "id": "Q1231403",
+        "label_en": "not_on_the_drive"
+       }
+      ],
+      "P17": [
+       {
+        "id": "Q12548",
+        "label_en": "Holy Roman Empire"
+       }
+      ]
+     },
+     "references": "none in the item"
+    },
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q1891",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "start (P580)": [
+       {
+        "time": "+1547-03-00T00:00:00Z",
+        "precision": "month",
+        "calendar": "proleptic Julian"
+       }
+      ],
+      "end (P582)": [
+       {
+        "time": "+1549-00-00T00:00:00Z",
+        "precision": "year",
+        "calendar": "proleptic Julian"
+       }
+      ],
+      "P518": [
+       {
+        "id": "Q138481216",
+        "label_en": "not_on_the_drive"
+       }
+      ],
+      "P17": [
+       {
+        "id": "Q170174",
+        "label_en": "Papal States"
+       }
+      ]
+     },
+     "references": "none in the item"
+    },
+    {
+     "property": "P276",
+     "value": {
+      "id": "Q3376",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "qualifiers": {
+      "start (P580)": [
+       {
+        "time": "+1551-00-00T00:00:00Z",
+        "precision": "year",
+        "calendar": "proleptic Julian"
+       }
+      ],
+      "end (P582)": [
+       {
+        "time": "+1563-00-00T00:00:00Z",
+        "precision": "year",
+        "calendar": "proleptic Julian"
+       }
+      ],
+      "P518": [
+       {
+        "id": "Q138481241",
+        "label_en": "not_on_the_drive"
+       },
+       {
+        "id": "Q138481246",
+        "label_en": "not_on_the_drive"
+       }
+      ]
+     },
+     "references": "none in the item"
+    }
+   ],
+   "acceptance_or_rejection_supported_by": "see wikidata_statements",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00006.jsonl.gz",
+   "inside": "item Q172991",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q420399",
+   "name_en": "Synod of Diamper",
+   "description_en": "synod",
+   "date": {
+    "P585": [
+     {
+      "property": "P585",
+      "value": {
+       "time": "+1599-00-00T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00013.jsonl.gz",
+   "inside": "item Q420399",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q190857",
+   "name_en": "First Vatican Council",
+   "description_en": "synod of the Catholic church (1869–1870)",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1869-12-08T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "reference URL (P854)": [
+         "https://www.catholic-hierarchy.org/event/ecv1.html"
+        ]
+       }
+      ]
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1870-10-20T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "qualifiers": {
+       "P1534": [
+        {
+         "id": "Q138498852",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      },
+      "references": [
+       {
+        "reference URL (P854)": [
+         "https://www.catholic-hierarchy.org/event/ecv1.html"
+        ]
+       }
+      ]
+     },
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1871-10-20T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P571": [
+     {
+      "property": "P571",
+      "value": {
+       "time": "+1869-01-01T00:00:00Z",
+       "precision": "year",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "P3452": [
+         {
+          "id": "Q8650887",
+          "label_en": "not_on_the_drive"
+         }
+        ],
+        "retrieved (P813)": [
+         {
+          "time": "+2018-11-08T00:00:00Z",
+          "precision": "day",
+          "calendar": "proleptic Gregorian"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "property": "P571",
+      "value": {
+       "time": "+1869-12-08T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "reference URL (P854)": [
+         "https://www.catholic-hierarchy.org/event/ecv1.html"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q190857",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "id": "Q169789",
+   "name_en": "Second Vatican Council",
+   "description_en": "Roman Catholic council, met 1962 to 1965",
+   "date": {
+    "P580": [
+     {
+      "property": "P580",
+      "value": {
+       "time": "+1962-10-11T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ],
+    "P582": [
+     {
+      "property": "P582",
+      "value": {
+       "time": "+1965-12-08T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "place": "not_on_the_drive",
+   "acceptance_or_rejection_supported_by": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00006.jsonl.gz",
+   "inside": "item Q169789",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  }
+ ],
+ "creeds_and_confessions": [
+  {
+   "id": "1695_baptist_catechism.json",
+   "title": "1695 Baptist Catechism",
+   "year_as_stated": "1695",
+   "location": "London, England",
+   "source_url_in_file": "http://access.bl.uk/item/viewer/ark:/81055/vdc_100026931442.0x000001#?#ark:/81055/vdc_100026931451.0x00000a&c=0&m=0&s=0&cv=8&xywh=-64,0,2839,1783",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/1695_baptist_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "abstract_of_principles.json",
+   "title": "Abstract of Principles",
+   "year_as_stated": "1858",
+   "location": "Louisville, Kentucky",
+   "source_url_in_file": "https://www.sbts.edu/about/abstract/",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": {
+    "field": "Metadata.OriginStory",
+    "quote": "In 1858, a year before Southern opened its doors, the convention accepted the Abstract and instituted it as the seminary's official creed."
+   },
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/abstract_of_principles.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "apostles_creed.json",
+   "title": "Apostles' Creed",
+   "year_as_stated": "710",
+   "location": null,
+   "source_url_in_file": "https://www.crcna.org/welcome/beliefs/creeds/apostles-creed",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/apostles_creed.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "athanasian_creed.json",
+   "title": "Athanasian Creed",
+   "year_as_stated": "800",
+   "location": null,
+   "source_url_in_file": "https://www.wikiwand.com/en/Athanasian_Creed",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/athanasian_creed.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "belgic_confession_of_faith.json",
+   "title": "Belgic Confession",
+   "year_as_stated": "1561",
+   "location": "Low Countries",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/belgic_confession.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/belgic_confession_of_faith.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "canons_of_dort.json",
+   "title": "Canons of Dort",
+   "year_as_stated": "1619",
+   "location": "Dordrecht, Netherlands",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/canons-of-dort.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/canons_of_dort.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "catechism_for_young_children.json",
+   "title": "Catechism For Young Children",
+   "year_as_stated": "1840",
+   "location": "Pennsylvania, United States",
+   "source_url_in_file": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/5a84cca971c10b7697dda564/1518652588323/Engles%2C+Joseph+Patterson%2C+Catechism+for+Young+Children.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/catechism_for_young_children.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "chalcedonian_definition.json",
+   "title": "Chalcedonian Definition",
+   "year_as_stated": "451",
+   "location": "Chalcedon, Bithynia",
+   "source_url_in_file": "https://www.ccel.org/ccel/schaff/creeds2.iv.i.iii.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/chalcedonian_definition.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "chicago_statement_on_biblical_inerrancy.json",
+   "title": "Chicago Statement on Biblical Inerrancy",
+   "year_as_stated": "1978",
+   "location": "Chicago, Illinois",
+   "source_url_in_file": "https://library.dts.edu/Pages/TL/Special/ICBI_1.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/chicago_statement_on_biblical_inerrancy.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "christ_hymn_of_colossians.json",
+   "title": "Christ Hymn of Colossians",
+   "year_as_stated": "60",
+   "location": "Rome, Italy",
+   "source_url_in_file": "https://esv.literalword.com/?q=colossians+1%3A15-19",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/christ_hymn_of_colossians.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "christ_hymn_of_philippians.json",
+   "title": "Christ Hymn of Philippians",
+   "year_as_stated": "60",
+   "location": "Rome, Italy",
+   "source_url_in_file": "https://esv.literalword.com/?q=Philippians+2%3A6-10",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/christ_hymn_of_philippians.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "christian_shema.json",
+   "title": "Christian Shema",
+   "year_as_stated": "55",
+   "location": "Ephesus, Roman Empire",
+   "source_url_in_file": "https://esv.literalword.com/?q=1+corinthians+8%3A6",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/christian_shema.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "confession_of_peter.json",
+   "title": "Confession of Peter",
+   "year_as_stated": "30",
+   "location": "",
+   "source_url_in_file": "https://esv.literalword.com/?q=Matthew+16%3A16",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/confession_of_peter.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "consensus_tigurinus.json",
+   "title": "Consensus Tigurinus",
+   "year_as_stated": "1549",
+   "location": "Geneva, Switzerland",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/The-Consenus-Tigurinus-Zurich.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/consensus_tigurinus.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "council_of_orange.json",
+   "title": "Council of Orange",
+   "year_as_stated": "529",
+   "location": "Orange, France",
+   "source_url_in_file": "www.onthewing.org/user/Creed_Council%20of%20Orange%20-%20Pelagianism.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/council_of_orange.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "exposition_of_the_assemblies_catechism.json",
+   "title": "An Exposition of the Assemblies Catechism",
+   "year_as_stated": "1688",
+   "location": "Dartmouth, England",
+   "source_url_in_file": "https://archive.org/details/anexpositionass00flavgoog",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/exposition_of_the_assemblies_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "first_confession_of_basel.json",
+   "title": "First Confession of Basel",
+   "year_as_stated": "1534",
+   "location": "Basel, Switzerland",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/09/The-First-Confession-of-Basel-1534.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/first_confession_of_basel.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "first_helvetic_confession.json",
+   "title": "First Helvetic Confession",
+   "year_as_stated": "1536",
+   "location": "Basel, Switzerland",
+   "source_url_in_file": "https://quod.lib.umich.edu/e/eebo/A13256.0001.001?rgn=main;view=fulltext",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/first_helvetic_confession.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "french_confession_of_faith.json",
+   "title": "French Confession of Faith",
+   "year_as_stated": "1559",
+   "location": "Paris, France",
+   "source_url_in_file": "https://www.ccel.org/ccel/schaff/creeds3.iv.vii.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/french_confession_of_faith.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "gregorys_declaration_of_faith.json",
+   "title": "Gregory's Declaration of Faith",
+   "year_as_stated": "265",
+   "location": "Neocaesarea, Turkey",
+   "source_url_in_file": "https://ccel.org/ccel/gregory_thau/writings/anf06.iii.iii.i.i.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/gregorys_declaration_of_faith.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "heidelberg_catechism.json",
+   "title": "Heidelberg Catechism",
+   "year_as_stated": "1563",
+   "location": "Heidelberg, Germany",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/heidelberg_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "helvetic_consensus.json",
+   "title": "Helvetic Consensus",
+   "year_as_stated": "1675",
+   "location": "Zurich, Switzerland",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/Creed_Helvetic.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/helvetic_consensus.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "ignatius_creed.json",
+   "title": "Ignatius' Creed",
+   "year_as_stated": "110",
+   "location": "Smyrna, Greece",
+   "source_url_in_file": "https://www.ccel.org/ccel/richardson/fathers.vi.ii.iii.iii.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/ignatius_creed.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "irenaeus_rule_of_faith.json",
+   "title": "Irenaeus' Rule of Faith",
+   "year_as_stated": "180",
+   "location": "Lyon, France",
+   "source_url_in_file": "https://ccel.org/ccel/irenaeus/against_heresies_i/anf01.ix.ii.xi.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/irenaeus_rule_of_faith.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "keachs_catechism.json",
+   "title": "Keach's Catechism",
+   "year_as_stated": "1794",
+   "location": "London, England",
+   "source_url_in_file": "http://www.reformedreader.org/ccc/keachcat.htm",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/keachs_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "london_baptist_1689.json",
+   "title": "1689 London Baptist Confession",
+   "year_as_stated": "1677",
+   "location": "London, England",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/London-Baptist-of-Faith-1689.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/london_baptist_1689.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "matthew_henrys_scripture_catechism.json",
+   "title": "Matthew Henry's Scripture Catechism",
+   "year_as_stated": "1703",
+   "location": "Chester, England",
+   "source_url_in_file": "https://archive.org/details/westminsterassem00west/mode/2up",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/matthew_henrys_scripture_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "nicene_creed.json",
+   "title": "Nicene Creed",
+   "year_as_stated": "381",
+   "location": "Constantinople",
+   "source_url_in_file": "http://www.onthewing.org/user/Creed_Nicene.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/nicene_creed.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "puritan_catechism.json",
+   "title": "Puritan Catechism",
+   "year_as_stated": "1855",
+   "location": "London, England",
+   "source_url_in_file": "https://www.blueletterbible.org/study/ccc/chs_puritancatechism.cfm",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/puritan_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "savoy_declaration.json",
+   "title": "Savoy Declaration of Faith",
+   "year_as_stated": "1658",
+   "location": "London, England",
+   "source_url_in_file": "https://github.com/reformed-standards/compendium/blob/master/data/british/savoy.yaml",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/savoy_declaration.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "scots_confession.json",
+   "title": "Scots Confession",
+   "year_as_stated": "1560",
+   "location": "Edinburgh, Scotland",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/Scots_Confession_1560.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/scots_confession.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "second_helvetic_confession.json",
+   "title": "Second Helvetic Confession",
+   "year_as_stated": "1562",
+   "location": "Zurich, Switzerland",
+   "source_url_in_file": "https://www.ccel.org/creeds/helvetic.htm",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/second_helvetic_confession.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "shema_yisrael.json",
+   "title": "Shema Yisrael",
+   "year_as_stated": "-1500",
+   "location": "",
+   "source_url_in_file": "https://esv.literalword.com/?q=deut+6%3A4-5",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/shema_yisrael.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "shorter_catechism_explained.json",
+   "title": "The Assembly's Shorter Catechism Explained",
+   "year_as_stated": "1765",
+   "location": "Glasgow, Scotland",
+   "source_url_in_file": "https://archive.org/details/assemblysshorte00erskgoog/mode/2up",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/shorter_catechism_explained.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "ten_theses_of_berne.json",
+   "title": "Ten Theses of Berne",
+   "year_as_stated": "1528",
+   "location": "Berne, Switzerland",
+   "source_url_in_file": "https://ccel.org/ccel/schaff/hcc8/hcc8.iv.iv.ii.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/ten_theses_of_berne.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "tertullians_rule_of_faith.json",
+   "title": "Tertullian's Rule of Faith",
+   "year_as_stated": "c. 200",
+   "location": "Carthage, Roman Empire",
+   "source_url_in_file": "https://ccel.org/ccel/tertullian/heretics/anf03.v.iii.xiii.html",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/tertullians_rule_of_faith.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "tetrapolitan_confession.json",
+   "title": "Tetrapolitan Confession",
+   "year_as_stated": "1530",
+   "location": "Augsburg, Germany",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/09/tetrapolatan-strasbourg-swabian-confession.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/tetrapolitan_confession.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "waldensian_confession.json",
+   "title": "Waldensian Confession",
+   "year_as_stated": "1120",
+   "location": "Lyon, France",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/waldensian_confession_1120.pdf",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/waldensian_confession.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "westminster_confession_of_faith.json",
+   "title": "Westminster Confession of Faith",
+   "year_as_stated": "1647",
+   "location": "London, England",
+   "source_url_in_file": "https://archive.org/details/humbleadviceofas00west/mode/2up",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/westminster_confession_of_faith.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "westminster_larger_catechism.json",
+   "title": "Westminster Larger Catechism",
+   "year_as_stated": "1647",
+   "location": "London, England",
+   "source_url_in_file": "https://archive.org/details/humbleadviceofas200west/page/108/mode/2up",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/westminster_larger_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "westminster_shorter_catechism.json",
+   "title": "Westminster Shorter Catechism",
+   "year_as_stated": "1647",
+   "location": "London, England",
+   "source_url_in_file": "https://archive.org/details/bim_early-english-books-1641-1700_the-humble-advice-of-the_westminster-assembly-of-_1647_0",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/westminster_shorter_catechism.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "zwinglis_67_articles.json",
+   "title": "Zwingli's 67 Articles",
+   "year_as_stated": "1523",
+   "location": "Zurich, Switzerland",
+   "source_url_in_file": "https://christianhistoryinstitute.org/study/module/zwinglis-sixty-seven-articles/",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/zwinglis_67_articles.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "zwinglis_fidei_ratio.json",
+   "title": "Zwingli's Fidei Ratio",
+   "year_as_stated": "1530",
+   "location": "Zurich, Switzerland",
+   "source_url_in_file": "https://quod.lib.umich.edu/e/eebo2/A15880.0001.001?rgn=main;view=fulltext",
+   "text_licence_in_file": null,
+   "which_churches_accept_or_reject": "not_on_the_drive",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/NonlinearFruit__Creeds.json.tar.gz",
+   "inside": "creeds/zwinglis_fidei_ratio.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "file by file: datasets/git/NonlinearFruit__Creeds.json.licences.tsv"
+  },
+  {
+   "id": "heidelberg-1563.json",
+   "title": "The Heidelberg Catechism",
+   "year_as_stated": 1563,
+   "tradition_as_stated": "reformed",
+   "source_url_in_file": "http://apostles-creed.org/wp-content/uploads/2014/07/Heidelberg-Catechism-with-Intro.pdf",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "catechisms/heidelberg-1563.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "keach-1677.json",
+   "title": "Keach's Catechism",
+   "year_as_stated": 1677,
+   "tradition_as_stated": "baptist",
+   "source_url_in_file": "http://www.reformedreader.org/ccc/keachcat.htm",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "catechisms/keach-1677.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "wlc-1648.json",
+   "title": "The Westminster Larger Catechism",
+   "year_as_stated": 1648,
+   "tradition_as_stated": "reformed",
+   "source_url_in_file": "https://archive.org/details/humbleadviceofas200west/page/108/mode/2up",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "catechisms/wlc-1648.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "wsc-1648.json",
+   "title": "The Westminster Shorter Catechism",
+   "year_as_stated": 1648,
+   "tradition_as_stated": "reformed",
+   "source_url_in_file": "https://opc.org/documents/SCLayout.pdf",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "catechisms/wsc-1648.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "lbcf-1689.json",
+   "title": "1689 London Baptist Confession of Faith",
+   "year_as_stated": 1689,
+   "tradition_as_stated": "baptist",
+   "source_url_in_file": "https://www.the1689confession.com",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "confessions/lbcf-1689.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "wcf-1646.json",
+   "title": "Westminster Confession of Faith",
+   "year_as_stated": 1646,
+   "tradition_as_stated": "reformed",
+   "source_url_in_file": null,
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "confessions/wcf-1646.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "apostles-traditional.json",
+   "title": "The Apostles' Creed",
+   "year_as_stated": 125,
+   "tradition_as_stated": "ecumenical",
+   "source_url_in_file": "https://www.crcna.org/welcome/beliefs/creeds/apostles-creed",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "creeds/apostles-traditional.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "athanasian-traditional.json",
+   "title": "The Athanasian Creed",
+   "year_as_stated": 500,
+   "tradition_as_stated": "ecumenical",
+   "source_url_in_file": "https://www.wikiwand.com/en/Athanasian_Creed",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "creeds/athanasian-traditional.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "chalcedon-451.json",
+   "title": "The Chalcedonian Definition",
+   "year_as_stated": 451,
+   "tradition_as_stated": "ecumenical",
+   "source_url_in_file": "https://www.ccel.org/ccel/schaff/creeds2.iv.i.iii.html",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "creeds/chalcedon-451.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "nicene-381.json",
+   "title": "The Nicene Creed",
+   "year_as_stated": 381,
+   "tradition_as_stated": "ecumenical",
+   "source_url_in_file": "http://www.onthewing.org/user/Creed_Nicene.pdf",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "creeds/nicene-381.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "berne-1528.json",
+   "title": "Ten Theses of Berne",
+   "year_as_stated": 1528,
+   "tradition_as_stated": "reformed",
+   "source_url_in_file": "https://ccel.org/ccel/schaff/hcc8/hcc8.iv.iv.ii.html",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "theses/berne-1528.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "luther-95-1517.json",
+   "title": "Luther's 95 Theses",
+   "year_as_stated": 1517,
+   "tradition_as_stated": "lutheran",
+   "source_url_in_file": "https://www.projectwittenberg.org/pub/resources/text/wittenberg/luther/web/ninetyfive.html",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "theses/luther-95-1517.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  },
+  {
+   "id": "zwingli-67-1523.json",
+   "title": "Zwingli's 67 Articles",
+   "year_as_stated": 1523,
+   "tradition_as_stated": "reformed",
+   "source_url_in_file": "https://christianhistoryinstitute.org/study/module/zwinglis-sixty-seven-articles/",
+   "text_licence_in_file": "public-domain",
+   "which_churches_accept_or_reject": "only the word in field tradition; it is not a statement of reception",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/ReformedDevs__christian-standards.tar.gz",
+   "inside": "theses/zwingli-67-1523.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "mixed",
+   "licence_class": "mixed",
+   "licence_note": "13 documents, each with meta.license public-domain; metadata and schema MIT"
+  }
+ ],
+ "doubts": [
+  "The Apostles' Creed has year 710 in Creeds.json and 125 in christian-standards; do not print either without a scholar.",
+  "Keach's Catechism has 1794 in one file and 1677 in the other.",
+  "The \"1689\" London confession has year 1677 in Creeds.json and 1689 in christian-standards.",
+  "The Waldensian Confession has year 1120 in Creeds.json: doubtful.",
+  "Wikidata Q17012765 (North East India Christian Council) is filed as ecumenical council but is a regional body: leave it out of any list.",
+  "The Nicene Creed files call the text 381; the use with or without the \"Filioque\" must be checked in the text before showing it for an Eastern church.",
+  "The 1916 census is an outside view of its time; the churches should confirm the wording for today.",
+  "Wikidata says two councils for the Assyrian Church. Its own voice is not on the drive."
+ ],
+ "not_opened": "First1KGreek and CSEL packs were not opened for this (no recursive search was allowed). Conciliar acts may lie there: not checked."
+}

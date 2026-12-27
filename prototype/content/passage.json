@@ -1,0 +1,653 @@
+{
+ "passage": "Mark 4:26-29",
+ "book": "The Gospel according to Mark",
+ "reference_system": "chapter and verse; each file keeps its own verse limits",
+ "made_by": "A model helper copied every verse by script from the harvested files. No reader of these languages has checked a text.",
+ "versions": [
+  {
+   "id": "grc",
+   "lang": "grc",
+   "dir": "ltr",
+   "group": "ancient",
+   "language": "Greek",
+   "edition": "SBL Greek New Testament, ed. Michael W. Holmes, 2010",
+   "licence": "CC BY 4.0",
+   "edition_as_in_the_file": "The Greek New Testament: SBL Edition (SBLGNT)",
+   "by_as_in_the_file": "Michael W. Holmes (editor)",
+   "year_as_in_the_file": "2010",
+   "licence_words_in_the_file": "README.md in the pack: \"The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License\"; \"Copyright 2010 by the Society of Biblical Literature and Logos Bible Software.\"",
+   "pack": "datasets/git/Faithlife__SBLGNT.tar.gz",
+   "file_in_pack": "data/sblgnt/text/Mark.txt",
+   "manifest": "harvest_manifest-git.jsonl",
+   "notes": "Stripped the apparatus sigla U+2E00-U+2E0F (they point to the critical apparatus). Editor from About.md, year from the README copyright line.",
+   "verses": [
+    [
+     "26",
+     "Καὶ ἔλεγεν· Οὕτως ἐστὶν ἡ βασιλεία τοῦ θεοῦ ὡς ἄνθρωπος βάλῃ τὸν σπόρον ἐπὶ τῆς γῆς"
+    ],
+    [
+     "27",
+     "καὶ καθεύδῃ καὶ ἐγείρηται νύκτα καὶ ἡμέραν, καὶ ὁ σπόρος βλαστᾷ καὶ μηκύνηται ὡς οὐκ οἶδεν αὐτός."
+    ],
+    [
+     "28",
+     "αὐτομάτη ἡ γῆ καρποφορεῖ, πρῶτον χόρτον, εἶτα στάχυν, εἶτα πλήρης σῖτον ἐν τῷ στάχυϊ."
+    ],
+    [
+     "29",
+     "ὅταν δὲ παραδοῖ ὁ καρπός, εὐθὺς ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός."
+    ]
+   ]
+  },
+  {
+   "id": "la",
+   "lang": "la",
+   "dir": "ltr",
+   "group": "ancient",
+   "language": "Latin",
+   "edition": "Clementine Vulgate, 1598",
+   "licence": "public domain",
+   "edition_as_in_the_file": "Bibbia Vulgata Clementina na 1598",
+   "by_as_in_the_file": "Jerome (as stated: \"Translation by: Jerome\")",
+   "year_as_in_the_file": "1598",
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/latVUC_usfm.zip",
+   "file_in_pack": "71-MRKlatVUC.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. Text of the Clementine Vulgate 1598 as given with the Glossa Ordinaria (Migne 1880). The long glosses are footnotes and were stripped.",
+   "verses": [
+    [
+     "26",
+     "Et dicebat: Sic est regnum Dei, quemadmodum si homo jaciat sementem in terram,"
+    ],
+    [
+     "27",
+     "et dormiat, et exsurgat nocte et die, et semen germinet, et increscat dum nescit ille."
+    ],
+    [
+     "28",
+     "Ultro enim terra fructificat, primum herbam, deinde spicam, deinde plenum frumentum in spica."
+    ],
+    [
+     "29",
+     "Et cum produxerit fructus, statim mittit falcem, quoniam adest messis."
+    ]
+   ]
+  },
+  {
+   "id": "en-web",
+   "lang": "en",
+   "dir": "ltr",
+   "group": "english",
+   "language": "English",
+   "edition": "World English Bible Classic",
+   "licence": "public domain",
+   "edition_as_in_the_file": "World English Bible Classic",
+   "by_as_in_the_file": null,
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/eng-web_usfm.zip",
+   "file_in_pack": "71-MRKeng-web.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "He said, “God’s Kingdom is as if a man should cast seed on the earth,"
+    ],
+    [
+     "27",
+     "and should sleep and rise night and day, and the seed should spring up and grow, though he doesn’t know how."
+    ],
+    [
+     "28",
+     "For the earth bears fruit by itself: first the blade, then the ear, then the full grain in the ear."
+    ],
+    [
+     "29",
+     "But when the fruit is ripe, immediately he puts in the sickle, because the harvest has come.”"
+    ]
+   ]
+  },
+  {
+   "id": "en-kjv",
+   "lang": "en",
+   "dir": "ltr",
+   "group": "english",
+   "language": "English, 1769",
+   "edition": "King James Version, standard text of 1769",
+   "licence": "public domain",
+   "edition_as_in_the_file": "King James (Authorized) Version",
+   "by_as_in_the_file": null,
+   "year_as_in_the_file": "1769 (standardised text, as stated)",
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/eng-kjv2006_usfm.zip",
+   "file_in_pack": "71-MRKeng-kjv2006.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. copr.htm: in the United Kingdom, printing needs permission (letters patent).",
+   "verses": [
+    [
+     "26",
+     "And he said, So is the kingdom of God, as if a man should cast seed into the ground;"
+    ],
+    [
+     "27",
+     "And should sleep, and rise night and day, and the seed should spring and grow up, he knoweth not how."
+    ],
+    [
+     "28",
+     "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear."
+    ],
+    [
+     "29",
+     "But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come."
+    ]
+   ]
+  },
+  {
+   "id": "ar",
+   "lang": "ar",
+   "dir": "rtl",
+   "group": "living",
+   "language": "Arabic",
+   "edition": "Van Dyck translation",
+   "licence": "public domain",
+   "edition_as_in_the_file": "الكتاب المقدس باللغة العربية، فان دايك",
+   "by_as_in_the_file": "Syrian Mission; contributor American Bible Society",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/arb-vd_usfm.zip",
+   "file_in_pack": "71-MRKarb-vd.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. The Van Dyck translation.",
+   "verses": [
+    [
+     "26",
+     "وَقَالَ: «هَكَذَا مَلَكُوتُ ٱللهِ: كَأَنَّ إِنْسَانًا يُلْقِي ٱلْبِذَارَ عَلَى ٱلْأَرْضِ،"
+    ],
+    [
+     "27",
+     "وَيَنَامُ وَيَقُومُ لَيْلًا وَنَهَارًا، وَٱلْبِذَارُ يَطْلُعُ وَيَنْمُو، وَهُوَ لَا يَعْلَمُ كَيْفَ،"
+    ],
+    [
+     "28",
+     "لِأَنَّ ٱلْأَرْضَ مِنْ ذَاتِهَا تَأْتِي بِثَمَرٍ. أَوَّلًا نَبَاتًا، ثُمَّ سُنْبُلًا، ثُمَّ قَمْحًا مَلْآنَ فِي ٱلسُّنْبُلِ."
+    ],
+    [
+     "29",
+     "وَأَمَّا مَتَى أَدْرَكَ ٱلثَّمَرُ، فَلِلْوَقْتِ يُرْسِلُ ٱلْمِنْجَلَ لِأَنَّ ٱلْحَصَادَ قَدْ حَضَرَ»."
+    ]
+   ]
+  },
+  {
+   "id": "yo",
+   "lang": "yo",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Yoruba",
+   "edition": "Bíbélì Mímọ́, Biblica",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "Biblica® ní oore ọ̀fẹ́ láti lo Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní",
+   "by_as_in_the_file": "Biblica, Inc.",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/yor_usfm.zip",
+   "file_in_pack": "47-MRKyor.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "Ó sì tún sọ èyí pé, “Èyí ni a lè fi ìjọba Ọlọ́run wé. Ọkùnrin kan ń fúnrúgbìn sí ilẹ̀."
+    ],
+    [
+     "27",
+     "Lóru àti ní ọ̀sán, bóyá ó sùn tàbí ó dìde, irúgbìn náà hu jáde, ó sì dàgbà, òun kò sì mọ̀ bí ó ti ṣẹlẹ̀."
+    ],
+    [
+     "28",
+     "Nítorí tí ilẹ̀ kọ́kọ́ hù èso jáde fún ara rẹ̀, ó mú èéhù ewé jáde, èyí tí ó tẹ̀lé e ní orí ọkà, ní ìparí, ọkà náà gbó."
+    ],
+    [
+     "29",
+     "Nígbà tí èso bá gbó tán, lẹ́sẹ̀kẹsẹ̀, òun a tẹ dòjé bọ inú ọkà náà, ó sì kórè rẹ̀.”"
+    ]
+   ]
+  },
+  {
+   "id": "ig",
+   "lang": "ig",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Igbo",
+   "edition": "Baịbụlụ Nsọ, Biblica",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "Biblica® Baịbụlụ Nsọ nʼIgbo Ndị Ugbu a nke dịrị onye ọbụla ịgụ",
+   "by_as_in_the_file": "Biblica, Inc.",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/ibo_usfm.zip",
+   "file_in_pack": "47-MRKibo.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "Ọ sịkwara, “Alaeze Chineke yiri ihe dị otu a. Ọ dịka mgbe otu onye ghara mkpụrụ nʼala ubi."
+    ],
+    [
+     "27",
+     "Ehihie na abalị, ma ọ nọ nʼụra ma o tetara, mkpụrụ ahụ na-epupụte na-etokwa, ma ọ maghị ka o si na-eme."
+    ],
+    [
+     "28",
+     "Ala ahụ nʼonwe ya na-eme ka mkpụrụ ahụ puo. Ọ na-epupụte na mbụ, too oko, emesịa isi ọka, nʼikpeazụ ọ mịkwara mkpụrụ kara aka nʼoko ya."
+    ],
+    [
+     "29",
+     "Mgbe ọka ahụ chara ịghọ ya, o na-eji mma iwe ihe ubi ya bịa gbutuo ọka ahụ, ghọrọkwa ogbe ọka laa, nʼihi na oge iwe ihe nʼubi eruola.”"
+    ]
+   ]
+  },
+  {
+   "id": "sw",
+   "lang": "sw",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Swahili",
+   "edition": "Neno: Bibilia Takatifu, Biblica",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "Biblica® Toleo Wazi Neno: Bibilia Takatifu™",
+   "by_as_in_the_file": "Biblica, Inc.",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/swhonen_usfm.zip",
+   "file_in_pack": "47-MRKswhonen.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "Pia akawaambia, “Ufalme wa Mungu unafanana na mtu apandaye mbegu shambani."
+    ],
+    [
+     "27",
+     "Akiisha kuzipanda, usiku na mchana, akiwa amelala au ameamka, mbegu huota na kukua pasipo yeye kujua ikuavyo."
+    ],
+    [
+     "28",
+     "Udongo huifanya iote kuwa mche, halafu suke, kisha nafaka kamili kwenye suke."
+    ],
+    [
+     "29",
+     "Lakini nafaka inapokuwa imekomaa, mara mkulima huingia shambani na mundu wa kuvunia, maana mavuno yamekuwa tayari.”"
+    ]
+   ]
+  },
+  {
+   "id": "ml",
+   "lang": "ml",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Malayalam",
+   "edition": "Sathyavedapusthakam 1910, revised",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "മലയാളം സത്യവേദപുസ്തകം 1910 - പരിഷ്കരിച്ച പതിപ്പ്, സമകാലിക ലിപിയിൽ",
+   "by_as_in_the_file": "British and Foreign Bible Society translation 1898-1907; revised orthography, The Free Bible Foundation",
+   "year_as_in_the_file": "1910",
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/mal2015_usfm.zip",
+   "file_in_pack": "47-MRKmal2015.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. One stray asterisk at the start of verse 29 in the file was removed.",
+   "verses": [
+    [
+     "26",
+     "പിന്നെ അവൻ പറഞ്ഞതു: ദൈവരാജ്യം ഒരു മനുഷ്യൻ മണ്ണിൽ വിത്തു എറിഞ്ഞശേഷം"
+    ],
+    [
+     "27",
+     "രാവും പകലും ഉറങ്ങിയും എഴുന്നേറ്റും ഇരിക്കെ അവൻ അറിയാതെ വിത്തു മുളെച്ചു വളരുന്നതുപോലെ ആകുന്നു."
+    ],
+    [
+     "28",
+     "ഭൂമി സ്വയമായി മുമ്പെ ഞാറും പിന്നെ കതിരും പിന്നെ കതിരിൽ നിറഞ്ഞ മണിയും ഇങ്ങനെ വിളയുന്നു."
+    ],
+    [
+     "29",
+     "ധാന്യം വിളയുമ്പോൾ കൊയ്ത്തായതുകൊണ്ടു അവൻ ഉടനെ അരിവാൾ വെക്കുന്നു."
+    ]
+   ]
+  },
+  {
+   "id": "ta",
+   "lang": "ta",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Tamil",
+   "edition": "Indian Revised Version, Tamil",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) - தமிழ்",
+   "by_as_in_the_file": "Bridge Connectivity Solutions",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/tam2017_usfm.zip",
+   "file_in_pack": "47-MRKtam2017.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "பின்னும் அவர் அவர்களைப் பார்த்து: தேவனுடைய ராஜ்யமானது, ஒரு மனிதன் நிலத்தில் விதையை விதைத்து;"
+    ],
+    [
+     "27",
+     "இரவில் தூங்கி, பகலில் விழிக்க, அவனுக்குத் தெரியாமலேயே, விதை முளைத்துப் பயிராவதற்கு ஒப்பாக இருக்கிறது."
+    ],
+    [
+     "28",
+     "எப்படியென்றால், நிலமானது முதலில் முளையையும், பின்பு கதிரையும், கதிரிலே நிறைந்த தானியத்தையும் பலனாகத் தானாகக் கொடுக்கும்."
+    ],
+    [
+     "29",
+     "பயிர் விளைந்து அறுவடைக்காலம் வந்தவுடனே, அறுக்கிறதற்கு ஆட்களை அனுப்புகிறான் என்றார்."
+    ]
+   ]
+  },
+  {
+   "id": "hi",
+   "lang": "hi",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Hindi",
+   "edition": "Indian Revised Version, Hindi, 2019",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "इंडियन रिवाइज्ड वर्जन (IRV) हिंदी - 2019",
+   "by_as_in_the_file": "Bridge Connectivity Solutions",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/hin2017_usfm.zip",
+   "file_in_pack": "47-MRKhin2017.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. At the end of verse 29 the cross-reference (Joel 3:13) was taken out: it is apparatus, not verse.",
+   "verses": [
+    [
+     "26",
+     "फिर उसने कहा, “परमेश्वर का राज्य ऐसा है, जैसे कोई मनुष्य भूमि पर बीज छींटे,"
+    ],
+    [
+     "27",
+     "और रात को सोए, और दिन को जागे और वह बीज ऐसे उगें और बढ़े कि वह न जाने।"
+    ],
+    [
+     "28",
+     "पृथ्वी आप से आप फल लाती है पहले अंकुर, तब बालें, और तब बालों में तैयार दाना।"
+    ],
+    [
+     "29",
+     "परन्तु जब दाना पक जाता है, तब वह तुरन्त हँसिया लगाता है, क्योंकि कटनी आ पहुँची है।”"
+    ]
+   ]
+  },
+  {
+   "id": "zh",
+   "lang": "zh-Hans",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Chinese",
+   "edition": "Chinese Union Version, new punctuation",
+   "licence": "public domain",
+   "edition_as_in_the_file": "新标点和合本",
+   "by_as_in_the_file": null,
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/cmn-cu89s_usfm.zip",
+   "file_in_pack": "71-MRKcmn-cu89s.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space. The ideographic space before 神 in the file is kept.",
+   "verses": [
+    [
+     "26",
+     "又说：「　神的国如同人把种撒在地上。"
+    ],
+    [
+     "27",
+     "黑夜睡觉，白日起来，这种就发芽渐长，那人却不晓得如何这样。"
+    ],
+    [
+     "28",
+     "地生五谷是出于自然的：先发苗，后长穗，再后穗上结成饱满的子粒；"
+    ],
+    [
+     "29",
+     "谷既熟了，就用镰刀去割，因为收成的时候到了。」"
+    ]
+   ]
+  },
+  {
+   "id": "ko",
+   "lang": "ko",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Korean",
+   "edition": "Korean Bible, 1910",
+   "licence": "public domain",
+   "edition_as_in_the_file": "한국어 성경",
+   "by_as_in_the_file": "레널즈, 이승두, 김정삼 (listed as contributors)",
+   "year_as_in_the_file": "1910",
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/kor_usfm.zip",
+   "file_in_pack": "71-MRKkor.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "또 가라사대 `하나님의 나라는 사람이 씨를 땅에 뿌림과 같으니"
+    ],
+    [
+     "27",
+     "저가 밤낮 자고 깨고 하는 중에 씨가 나서 자라되 그 어떻게 된 것을 알지 못하느니라"
+    ],
+    [
+     "28",
+     "땅이 스스로 열매를 맺되 처음에는 싹이요 다음에는 이삭이요 그 다음에는 이삭에 충실한 곡식이라"
+    ],
+    [
+     "29",
+     "열매가 익으면 곧 낫을 대나니 이는 추수 때가 이르렀음이니라'"
+    ]
+   ]
+  },
+  {
+   "id": "tl",
+   "lang": "tl",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Tagalog",
+   "edition": "Banal na Bibliya, Door43",
+   "licence": "CC BY-SA",
+   "edition_as_in_the_file": "banal na Bibliya",
+   "by_as_in_the_file": "Door43 World Missions Community",
+   "year_as_in_the_file": null,
+   "licence_words_in_the_file": "CC BY-SA",
+   "pack": "datasets/ebible/usfm/tglulb_usfm.zip",
+   "file_in_pack": "71-MRKtglulb.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "At sinabi niya, “Ang kaharian ng Diyos ay tulad ng isang taong naghasik ng kaniyang binhi sa lupa."
+    ],
+    [
+     "27",
+     "Sa gabi siya ay natutulog at sa umaga siya ay bumabangon, at ang binhi ay sumisibol at tumutubo, ngunit hindi niya alam kung paano."
+    ],
+    [
+     "28",
+     "Ang lupa sa sarili niya ay namumunga ng butil: una ang sibol, sunod ang mga tangkay, sunod ang mga hinog na butil sa tangkay."
+    ],
+    [
+     "29",
+     "At kapag nahinog na ang butil, agad niyang ipinadadala ang panggapas sapagkat dumating na ang anihan.”"
+    ]
+   ]
+  },
+  {
+   "id": "es",
+   "lang": "es",
+   "dir": "ltr",
+   "group": "living",
+   "language": "Spanish",
+   "edition": "Reina-Valera, 1909",
+   "licence": "public domain",
+   "edition_as_in_the_file": "Santa Biblia — Reina Valera 1909",
+   "by_as_in_the_file": "Reina y Valera (as stated)",
+   "year_as_in_the_file": "1909",
+   "licence_words_in_the_file": "public domain",
+   "pack": "datasets/ebible/usfm/spaRV1909_usfm.zip",
+   "file_in_pack": "71-MRKspaRV1909.usfm",
+   "manifest": "harvest_manifest-ebible.jsonl",
+   "notes": "Stripped USFM markers, \\w wrappers with Strong numbers, footnotes, cross references, section headings, pilcrows; runs of spaces and line breaks made one space.",
+   "verses": [
+    [
+     "26",
+     "Decía más: Así es el reino de Dios, como si un hombre echa simiente en la tierra;"
+    ],
+    [
+     "27",
+     "Y duerme, y se levanta de noche y de día, y la simiente brota y crece como él no sabe."
+    ],
+    [
+     "28",
+     "Porque de suyo fructifica la tierra, primero hierba, luego espiga, después grano lleno en la espiga;"
+    ],
+    [
+     "29",
+     "Y cuando el fruto fuere producido, luego se mete la hoz, porque la siega es llegada."
+    ]
+   ]
+  },
+  {
+   "id": "syc",
+   "lang": "syc",
+   "dir": "rtl",
+   "group": "ancient",
+   "language": "Syriac",
+   "edition": "Peshitta, British and Foreign Bible Society, 1905 (via Digital Syriac Corpus)",
+   "licence": "CC BY",
+   "edition_as_in_the_file": "The New Testament in Syriac, British and Foreign Bible Society, London (digital edition: Digital Syriac Corpus no. 119, The Peshitta New Testament)",
+   "by_as_in_the_file": "G. H. Gwilliam, J. Pinkerton, John Gwynn (editors); transcription George A. Kiraz; TEI James E. Walters",
+   "year_as_in_the_file": "1905",
+   "licence_words_in_the_file": "File header: \"The Syriac base text is in the public domain. The TEI XML edition is copyrighted by James E. Walters and is released under a Creative Commons Attribution 4.0 International Public License (CC BY 4.0).\"",
+   "pack": "datasets/git/srophe__syriac-corpus.tar.gz",
+   "file_in_pack": "data/tei/119.xml",
+   "manifest": "harvest_manifest-git.jsonl",
+   "notes": "Stripped XML tags; line wrapping and indentation made one space. Vocalisation points and punctuation kept.",
+   "verses": [
+    [
+     "26",
+     "ܘܶܐܡܰܪ ܗ̱ܘܳܐ ܂ ܗܳܟ݂ܰܢܳܐ ܗ̱ܝ ܡܰܠܟ݁ܽܘܬ݂ܳܐ ܕ݁ܰܐܠܳܗܳܐ ܆ ܐܰܝܟ݂ ܐ̱ܢܳܫ ܕ݁ܢܰܪܡܶܐ ܙܰܪܥܳܐ ܒ݁ܰܐܪܥܳܐ ܇"
+    ],
+    [
+     "27",
+     "ܘܢܶܕ݂ܡܰܟ݂ ܘܰܢܩܽܘܡ ܒ݁ܠܺܠܝܳܐ ܘܒ݂ܺܐܝܡܳܡܳܐ ܇ ܘܙܰܪܥܳܐ ܢܶܪܒ݁ܶܐ ܘܢܺܐܪܰܟ݂ ܂ ܟ݁ܰܕ݂ ܗܽܘ ܠܳܐ ܝܳܕ݂ܰܥ ."
+    ],
+    [
+     "28",
+     "ܐܰܪܥܳܐ ܓ݁ܶܝܪ ܡܰܝܬ݁ܝܳܐ ܠܶܗ ܠܦ݂ܺܐܪܳܐ . ܘܠܽܘܩܕ݂ܰܡ ܗܳܘܶܐ ܥܶܣܒ݁ܳܐ . ܘܒ݂ܳܬ݂ܪܶܗ ܫܶܒ݁ܠܳܐ . ܐ̱ܚܪܳܝܰܬ݂ ܕ݁ܶܝܢ ܚܶܛܬ݂ܳܐ ܡܫܰܡܠܰܝܬ݁ܳܐ ܂ ܒ݁ܫܶܒ݁ܠܳܐ ."
+    ],
+    [
+     "29",
+     "ܡܳܐ ܕ݁ܰܫܡܶܢ ܕ݁ܶܝܢ ܦ݁ܺܐܪܳܐ ܆ ܡܶܚܕ݂ܳܐ ܐܳܬ݂ܝܳܐ ܡܰܓ݁ܠܳܐ ܂ ܕ݁ܡܰܛܺܝ ܚܨܳܕ݂ܳܐ ܀"
+    ]
+   ]
+  },
+  {
+   "id": "cop",
+   "lang": "cop",
+   "dir": "ltr",
+   "group": "ancient",
+   "language": "Coptic (Bohairic)",
+   "edition": "Coptic Scriptorium, bohairic.mark, after Horner 1898",
+   "licence": "CC BY",
+   "edition_as_in_the_file": "Coptic Scriptorium, bohairic.mark; text via the Marcion project, \"likely ultimately\" from G. W. Horner, The Coptic Version of the New Testament in the Northern Dialect (Clarendon Press 1898)",
+   "by_as_in_the_file": "Horner (printed edition); annotation Amir Zeldes (file metadata)",
+   "year_as_in_the_file": "1898 (printed edition, as stated)",
+   "licence_words_in_the_file": "Coptic text is in public domain. Annotations and complete files are licensed <a href='https://creativecommons.org/licenses/by/4.0/'>CC-BY 4.0</a>",
+   "pack": "datasets/texts/coptic-scriptorium-corpora.tar.gz",
+   "file_in_pack": "corpora-master/bohairic.mark/bohairic.mark_TT/bohairic.Mark_04.tt",
+   "manifest": "harvest_manifest-copies.jsonl",
+   "notes": "Text is the orig_group values (bound word groups) of each verse joined with a space; annotation layers stripped. The file says Scriptorium has not consulted the printed edition or manuscripts.",
+   "verses": [
+    [
+     "26",
+     "ⲟⲩⲟϩ ⲛⲁϥϫⲱ ⲙⲙⲟⲥ ϫⲉ ⲡⲁⲓⲣⲏϯ ⲡⲉ ϯⲙⲉⲧⲟⲩⲣⲟ ⲛⲧⲉⲫⲛⲟⲩϯ ⲙⲫⲣⲏϯ ⲛⲟⲩⲣⲱⲙⲓ ⲉϥϩⲓⲟⲩⲓ ⲙⲡⲉϥϫⲣⲟϫ ϩⲓϫⲉⲛⲡⲓⲕⲁϩⲓ ."
+    ],
+    [
+     "27",
+     "ⲟⲩⲟϩ ⲛⲧⲉϥⲛⲕⲟⲧ ⲟⲩⲟϩ ϣⲁϥⲧⲱⲛϥ ⲙⲡⲓⲉϫⲱⲣϩ ⲛⲉⲙⲡⲓⲉϩⲟⲟⲩ ⲟⲩⲟϩ ϣⲁⲣⲉⲡⲓϫⲣⲟϫ ⲑⲏⲛⲓ ⲟⲩⲟϩ ϣⲁϥϣⲓⲏ ϩⲱⲥ ⲛϥⲉⲙⲓ ⲁⲛ ⲛⲑⲟϥ"
+    ],
+    [
+     "28",
+     "ϣⲁⲣⲉⲡⲓⲕⲁϩⲓ ⲙⲙⲁⲩⲁⲧϥ ϯⲟⲩⲧⲁϩ ⲛϣⲟⲣⲡ ⲛⲟⲩⲥⲓⲙ ⲓⲧⲁ ⲟⲩϧⲉⲙⲥ ⲓⲧⲁ ϣⲁϥⲙⲟϩ ⲛϫⲉⲫⲏ ⲉⲧϧⲉⲛⲡⲓϧⲉⲙⲥ"
+    ],
+    [
+     "29",
+     "ⲉϣⲱⲡ ⲇⲉ ⲁϥϣⲁⲛⲫⲟϩ ⲛϫⲉⲡⲓⲟⲩⲧⲁϩ ⲥⲁⲧⲟⲧϥ ϣⲁϥⲟⲩⲱⲣⲡ ⲙⲡⲓⲟⲥϧ ϫⲉⲟⲩⲏⲓ ⲅⲁⲣ ⲁϥⲓ ⲛϫⲉⲡⲓⲱⲥϧ"
+    ]
+   ]
+  }
+ ],
+ "held_back": [
+  {
+   "language": "Portuguese (Brazil)",
+   "edition": "Bíblia Portuguesa Mundial",
+   "why": "the publisher calls this translation a draft still under revision"
+  },
+  {
+   "language": "Ge'ez",
+   "edition": "Beta maṣāḥǝft, work LIT2711Mark, Gospel of Mark (\"Text of the EOTC printed Bible\")",
+   "why": "the rights of the printed edition behind this file are not stated"
+  }
+ ],
+ "not_on_the_drive": [
+  {
+   "what": "Sahidic Coptic, sahidica.mark (Coptic Scriptorium)",
+   "reason": "file metadata: \"(c)2000-2006 by J Warren Wells, for academic use only\""
+  },
+  {
+   "what": "Bohairic Coptic, eBible copbhc",
+   "reason": "eBible marks it Public Domain, but copr.htm says it is J. Warren Wells's standardised \"Bohairica\" edition (altered from Horner). Cautious: not used; the Scriptorium Bohairic text is used instead."
+  },
+  {
+   "what": "Coptic, eBible copcnt",
+   "reason": "eBible marks it Public Domain, but the source is an internet forum citing \"Deir Anba Bishoi\": provenance doubtful."
+  },
+  {
+   "what": "Old Church Slavonic, Codex Marianus (cltk__old_church_slavonic_ccmh, ascii/codex_marianus.txt)",
+   "reason": "Public Domain Mark set by the copier, not by Helsinki; HARVEST-STATUS says compare with the corpus terms first (not done: no web requests). Also 7-bit ASCII transliteration, not Cyrillic or Glagolitic."
+  },
+  {
+   "what": "Church Slavonic, slavonic__cu-md-sandbox Evangelie1984/chapters/2mk.md",
+   "reason": "edition after 1931; books of 1981 to 2018 are not reused. No pre-1931 gospel book in the pack by its folder list (the pre-1931 books are service books; not searched for this pericope)."
+  },
+  {
+   "what": "Armenian, armantark__arm-bible-translations",
+   "reason": "the pack holds no gospel (only Genesis, Psalms, Wisdom, 2 Esdras, Prayer of Manasseh); classical column rights not stated."
+  },
+  {
+   "what": "Old Georgian, UD_Old_Georgian-GLC",
+   "reason": "licence CC BY-SA 4.0, but the treebank has no gospel text (its texts are listed in README.md)."
+  },
+  {
+   "what": "Gothic",
+   "reason": "not found: no Gothic edition among the harvested eBible files or open-bibles."
+  },
+  {
+   "what": "Amharic, eBible amh",
+   "reason": "translations.csv says \"Copyright © 1962, 2003 United Bible Societies\"; not harvested, no manifest line."
+  }
+ ]
+}

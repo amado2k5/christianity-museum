@@ -1,0 +1,931 @@
+{
+ "not_on_the_drive": [
+  "a table of Easter or Pascha dates, or a computus with rules in a data file",
+  "a Coptic, Ethiopian or Armenian church calendar as data",
+  "the lectionary of the Western churches as data",
+  "a printed Typikon to check the Typikon sets"
+ ],
+ "datasets": [
+  {
+   "dataset": "Typikon corpus: signs",
+   "records": 457,
+   "what": "rank of each fixed day: date, month, name, sign",
+   "fields": [
+    "_id",
+    "createdAt",
+    "date",
+    "isDefault",
+    "month",
+    "name",
+    "needsReview",
+    "order",
+    "sign",
+    "signConditional",
+    "source",
+    "sourceUrl",
+    "updatedAt"
+   ],
+   "example": {
+    "_id": "6a83279a13bc0a5b12dcfc13",
+    "createdAt": "2026-08-17T15:24:10.690Z",
+    "date": 1,
+    "isDefault": true,
+    "month": 9,
+    "name": "Начало индикта, сиречь новаго лета. И память преподобнаго отца нашего Симеона столпника, и архимандрита",
+    "needsReview": false,
+    "order": 0,
+    "sign": "POLYELEOS",
+    "signConditional": false,
+    "source": "typikon",
+    "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/tipikon/48_1#48_1_1",
+    "updatedAt": "2026-08-17T15:24:10.690Z"
+   },
+   "tradition": "Russian Orthodox use (Church Slavonic), as the readme says \"по Типикону\"",
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+   "inside": "typikon-corpus-2026-12-14/corpus/signs.jsonl.gz",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "Typikon corpus: memories",
+   "records": 1898,
+   "what": "commemorations by day and month, or by distance from Pascha (paschaOffset)",
+   "fields": [
+    "_id",
+    "address",
+    "addressBy",
+    "addressRefused",
+    "book",
+    "category",
+    "chin",
+    "day",
+    "dneslovId",
+    "feastCycle",
+    "importedAt",
+    "label",
+    "memoryId",
+    "month",
+    "paschaOffset",
+    "serviceRefs",
+    "sign",
+    "tone",
+    "variantOf",
+    "weekday"
+   ],
+   "example": {
+    "_id": "dop-01-01-1",
+    "address": "memory:orth-ru/m01-01/saint/plato-revel",
+    "addressBy": "date",
+    "addressRefused": null,
+    "book": "menaion",
+    "category": null,
+    "chin": null,
+    "day": 1,
+    "dneslovId": null,
+    "feastCycle": null,
+    "importedAt": "2026-10-08T21:01:56.636Z",
+    "label": "новосвященномученику Платону, епископу Ревельскому",
+    "memoryId": "dop-01-01-1",
+    "month": 1,
+    "paschaOffset": null,
+    "serviceRefs": [],
+    "sign": null,
+    "tone": null,
+    "variantOf": null,
+    "weekday": null
+   },
+   "tradition": "Russian Orthodox use (Church Slavonic), as the readme says \"по Типикону\"",
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+   "inside": "typikon-corpus-2026-12-14/corpus/memories.jsonl.gz",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+   "licence_class": "cc-by",
+   "movable_feasts_with_paschaOffset": 116,
+   "movable_example": {
+    "_id": "triod-c-p000",
+    "address": "memory:orth-ru/p+0/triodion/pascha",
+    "addressBy": "pascha",
+    "addressRefused": null,
+    "book": "triod-tsvetnaya",
+    "category": null,
+    "chin": null,
+    "day": null,
+    "dneslovId": null,
+    "feastCycle": null,
+    "importedAt": "2026-10-08T21:01:56.637Z",
+    "label": "Пасха. Светлое Христово Воскресение",
+    "memoryId": "triod-c-p000",
+    "month": null,
+    "paschaOffset": 0,
+    "serviceRefs": [],
+    "sign": null,
+    "tone": null,
+    "variantOf": null,
+    "weekday": null
+   }
+  },
+  {
+   "dataset": "Typikon corpus: pericopes",
+   "records": 1079,
+   "what": "Gospel and Epistle readings with the days they are read",
+   "fields": [
+    "_id",
+    "bookSlug",
+    "compositeTriodionKey",
+    "holyWeek",
+    "label",
+    "lentenWeekday",
+    "liturgicalEnding",
+    "liturgicalSourceUrl",
+    "liturgicalText",
+    "number",
+    "occasions",
+    "pentecostarionAuditKey",
+    "ranges",
+    "source",
+    "updatedAt",
+    "variant"
+   ],
+   "example": {
+    "_id": "32e582c960f2aeb47850c787",
+    "bookSlug": "isaii",
+    "compositeTriodionKey": "asc-isaiah-2",
+    "label": "Ис.2:2–3а — паремия Вознесения",
+    "liturgicalSourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/sluzhby-shestoj-sedmitsy-po-pashe/5",
+    "liturgicalText": "{\"content\": \"Та́ко глаго́лет Госпо́дь: бу́дет в после́дния дни́ явле́на гора́ Госпо́дня, и до́м Бо́жий на версе́х го́р, и Вознесе́тся превы́ше холмо́в, и прии́дут на ню́ вси́ язы́цы. И по́йдут лю́дие мно́зи, и реку́т: прииди́те взы́дем на го́ру Госпо́дню, и в до́м Бо́га Иа́ковля, и возвести́т на́м пу́ть Сво́й, и по́йдем по нему́.\", \"language\": \"cs\", \"referencesOnly\": true, \"sourceTitle\": \"Цветная  …[cut]",
+    "occasions": [
+     "Вознесение Господне"
+    ],
+    "ranges": [
+     {
+      "chapterFrom": 2,
+      "chapterTo": 2,
+      "verseFrom": 2,
+      "verseTo": 3
+     }
+    ],
+    "source": "paremia",
+    "updatedAt": "2026-10-30T22:11:23.008Z"
+   },
+   "tradition": "Russian Orthodox use (Church Slavonic), as the readme says \"по Типикону\"",
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+   "inside": "typikon-corpus-2026-12-14/corpus/pericopes.jsonl.gz",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "Typikon corpus: dedications",
+   "records": 263,
+   "what": "dedications of churches, tied to feasts",
+   "fields": [
+    "_id",
+    "canonized",
+    "createdAt",
+    "feasts",
+    "kind",
+    "label",
+    "patterns",
+    "saintCandidates",
+    "saints",
+    "short",
+    "slug",
+    "updatedAt"
+   ],
+   "example": {
+    "_id": "6a95d98bf4a7d662d0b61eb1",
+    "createdAt": "2026-08-31T19:44:11.653Z",
+    "feasts": [
+     {
+      "memoryId": "triod-c-p000",
+      "memoryLabel": "Пасха. Светлое Христово Воскресение",
+      "note": "Пасха",
+      "paschaOffset": 0,
+      "sign": null
+     },
+     {
+      "day": 13,
+      "memoryId": "mineya-09-13-1",
+      "memoryLabel": "Па́мять обновле́ния хра́ма свята́го Христа́ и Бо́га на́шего Воскресе́ния",
+      "month": 9,
+      "note": "обновление храма Воскресения",
+      "sign": "slavoslovie"
+     }
+    ],
+    "kind": "gospodskiy",
+    "label": "Воскресе́ния Христо́ва",
+    "patterns": [
+     "воскресени[яе] христов",
+     "воскресенск",
+     "спаса на крови",
+     "храм воскресения",
+     "αναστασ",
+     "invierea",
+     "vaskrsenj",
+     "uskrs",
+     "resurrection",
+     "holy sepulchre"
+    ],
+    "saintCandidates": [],
+    "saints": [],
+    "short": "Воскресение Христово",
+    "slug": "voskresenie",
+    "updatedAt": "2026-10-08T21:02:13.432Z"
+   },
+   "tradition": "Russian Orthodox use (Church Slavonic), as the readme says \"по Типикону\"",
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+   "inside": "typikon-corpus-2026-12-14/corpus/dedications.jsonl.gz",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "A Malankara Proto-Synaxarium (V1.25)",
+   "what": "table of fixed days: Date, Name, Description, Locus (or Tomb)",
+   "fields": [
+    "Date",
+    "Name",
+    "Description",
+    "Locus (or Tomb)"
+   ],
+   "example": {
+    "Date": "January 3",
+    "Name": "Coonan Cross Oath",
+    "Description": "Event"
+   },
+   "warning": "The author calls it an unofficial draft; no entry for Epiphany was found in it.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/malankara-synaxarium/A Malankara Proto-Synaxarium (V1.25).pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 24709709, DOI 10.5281/zenodo.24709709)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "Reule 2026, appendix on fragments of the Ethiopic synaxarion",
+   "what": "workbook, sheets Legend, FrW, FrÖ, FrQ, FrH, FrM; texts in Arabic and Geʿez by day (for example \"17 Maggābit\")",
+   "fields": "columns not studied in full",
+   "warning": "A scholar's collation of fragments: not a calendar of today.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/early-ethiopic-synaxarion/Reule_2026_Hagiography_Fragments_Appendix.xlsx",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 23889021, DOI 10.5281/zenodo.23889021)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "typikon-chants-2026-12-14",
+   "files": [
+    "typikon-chants-2026-12-14/chant-witnesses/witness-works.jsonl.gz",
+    "typikon-chants-2026-12-14/chant-witnesses/witness-sources.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-editions.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-positions.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-groups.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-canons.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-akathists.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-prayers.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-items.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-rubrics.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-links.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-incipits.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-source-keys.jsonl.gz",
+    "typikon-chants-2026-12-14/chants/chant-coverage.jsonl.gz"
+   ],
+   "fields": [
+    "aliases",
+    "canonicalCode",
+    "genre",
+    "id"
+   ],
+   "example_from": "typikon-chants-2026-12-14/chant-witnesses/witness-works.jsonl.gz",
+   "example": {
+    "aliases": [
+     "!!!",
+     "Свт.Петру"
+    ],
+    "canonicalCode": "!!!",
+    "genre": "unspecified",
+    "id": "znamen:!!!"
+   },
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-chants/typikon-chants-2026-12-14.zip",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 25199576, DOI 10.5281/zenodo.25199576)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "typikon-fathers-2026-12-14",
+   "files": [
+    "typikon-fathers-2026-12-14/fathers/books.jsonl.gz",
+    "typikon-fathers-2026-12-14/fathers/texts.jsonl.gz",
+    "typikon-fathers-2026-12-14/fathers/sources.jsonl.gz",
+    "typikon-fathers-2026-12-14/fathers/readings.jsonl.gz",
+    "typikon-fathers-2026-12-14/fathers/readiness.jsonl.gz"
+   ],
+   "fields": [
+    "_id",
+    "alias",
+    "aliases",
+    "author",
+    "category",
+    "description",
+    "fileId",
+    "language",
+    "name",
+    "order",
+    "texts",
+    "translator",
+    "updatedAt"
+   ],
+   "example_from": "typikon-fathers-2026-12-14/fathers/books.jsonl.gz",
+   "example": {
+    "_id": "63c96645e99d9f4d9010c5ad",
+    "alias": "sbornik-slov-grigoriya-bogoslova",
+    "aliases": [
+     "sbornik-slov-grigoriya-bogoslova"
+    ],
+    "author": "Григорий Богослов",
+    "category": "patristic",
+    "description": "",
+    "fileId": null,
+    "language": "cu_gr",
+    "name": "Сборник слов Григория Богослова",
+    "order": 15,
+    "texts": [
+     "63c9638ce99d9f4d9010c598",
+     "63c9978de99d9f4d9010c5c0",
+     "63ea5e106e96992d0c2efaab",
+     "63f283910e015c2211094989",
+     "63f4f22d3f71d33cda1d9f3a",
+     "6928b6fc8c99ffcd617d44d6"
+    ],
+    "translator": "Епифаний Славинецкий",
+    "updatedAt": "2026-11-01T18:29:42.522Z"
+   },
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-fathers/typikon-fathers-2026-12-14.zip",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+   "licence": "cc-by-4.0 (Zenodo record 25198823, DOI 10.5281/zenodo.25198823)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "typikon-temples-2026-12-14",
+   "files": [
+    "typikon-temples-2026-12-14/temples/temples.jsonl.gz"
+   ],
+   "fields": [
+    "_id",
+    "church",
+    "churchSource",
+    "country",
+    "createdAt",
+    "kind",
+    "latitude",
+    "location",
+    "longitude",
+    "name",
+    "orthodox",
+    "place",
+    "prestoly",
+    "slug",
+    "source",
+    "sourceUrl",
+    "updatedAt",
+    "ustav",
+    "wikidataId",
+    "year"
+   ],
+   "example_from": "typikon-temples-2026-12-14/temples/temples.jsonl.gz",
+   "example": {
+    "_id": "6a95db3af4a7d662d0b620c5",
+    "church": "rus",
+    "churchSource": "country",
+    "country": "RU",
+    "createdAt": "2026-08-31T19:51:22.920Z",
+    "kind": "church",
+    "latitude": 57.4417,
+    "location": {
+     "coordinates": [
+      42.184,
+      57.4417
+     ],
+     "type": "Point"
+    },
+    "longitude": 42.184,
+    "name": "Храм Успения Пресвятой Богородицы (Кинешма)",
+    "orthodox": true,
+    "place": "Кинешма",
+    "prestoly": "[{\"approvedAt\": \"2026-10-07T11:03:47.478Z\", \"approvedBy\": \"auto:0.7\", \"confidence\": 0.9, \"dedication\": \"uspenie\", \"isMain\": true, \"kind\": \"bogorodichen\", \"label\": \"Успе́ния Пресвяты́я Богоро́дицы\", \"matchedAt\": \"2026-10-06T10:58:11.338Z\", \"memoryIds\" …[cut]",
+    "slug": "hram-uspeniya-presvyatoy-bogorodicy-kineshma-kineshma",
+    "source": "wikidata",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q100056988",
+    "updatedAt": "2026-08-31T19:51:22.920Z",
+    "ustav": "jerusalem/rus-synodal",
+    "wikidataId": "Q100056988",
+    "year": 1747
+   },
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\". ODbL: keep it apart from all other sets.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-temples/typikon-temples-2026-12-14.zip",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-files.jsonl",
+   "licence": "ODbL 1.0 (record page): credit, share a derived database alike, keep apart from CC BY-SA data",
+   "licence_class": "cc-by-sa"
+  },
+  {
+   "dataset": "DOAJ records on the Easter computus",
+   "records": 4,
+   "what": "article titles and abstracts only: no table of dates",
+   "titles": [
+    "The “Third letter” of Nicholas Rhabdas: An Autograph Easter Computus",
+    "Anania Širakac‘i's k‘nnikon Reconsidered",
+    "Des tables pascales aux tables astronomiques et retour",
+    "The problem field of calendars in different cultures"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/easter-computus.jsonl",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+   "licence": "CC0 (article-level metadata of DOAJ)",
+   "licence_class": "cc0"
+  }
+ ],
+ "feast": {
+  "chosen": "Epiphany / Theophany (6 January)",
+  "wikidata_item": "Q132001",
+  "description_en": "Christian feast, public holiday in some countries",
+  "names": {
+   "pl": "Objawienie Pańskie",
+   "sw": "Epifania",
+   "el": "Θεοφάνια",
+   "ar": "عيد الظهور الإلهي",
+   "pt": "Epifania do Senhor",
+   "ru": "Богоявление",
+   "mk": "Водици",
+   "uk": "Богоявлення",
+   "ko": "주현절",
+   "fr": "Épiphanie",
+   "it": "Epifania",
+   "de": "Erscheinung des Herrn",
+   "ja": "公現祭",
+   "ro": "Boboteaza",
+   "la": "Sollemnitas Epiphaniae Domini",
+   "bg": "Богоявление",
+   "fa": "خاج‌شویان",
+   "ka": "ნათლისღება",
+   "zh": "主顯節",
+   "sr": "Богојављење",
+   "ml": "ദനഹാ പെരുന്നാൾ",
+   "arz": "عيد الغطاس",
+   "hy": "Հայտնություն",
+   "es": "Epifanía",
+   "en": "Epiphany",
+   "hyw": "Յայտնութիւն"
+  },
+  "all_label_languages": 106,
+  "aliases": {
+   "zh": [
+    "主显日",
+    "顯現日",
+    "第十二日",
+    "第12天",
+    "公現節"
+   ],
+   "pl": [
+    "Trzech Króli",
+    "Uroczystość Objawienia Pańskiego",
+    "Święto Trzech Króli"
+   ],
+   "ar": [
+    "عيد الظهور",
+    "عيد الظهور الإلهى",
+    "عيد الظهور الالهى"
+   ],
+   "pt": [
+    "Epifania",
+    "Epifania de Jesus"
+   ],
+   "ru": [
+    "Эпифания",
+    "Богоявление Господне",
+    "Водокрещи"
+   ],
+   "sr": [
+    "Богојављање",
+    "Επιφανεια"
+   ],
+   "uk": [
+    "Епіфанія"
+   ],
+   "ko": [
+    "공현",
+    "주님 공현 대축일",
+    "예수 공현 대축일",
+    "주의 공현대축일",
+    "예수 공현 축일",
+    "공현절"
+   ],
+   "fr": [
+    "Jour des rois",
+    "Epiphanie",
+    "Fête des rois"
+   ],
+   "it": [
+    "Epifania del Signore"
+   ],
+   "de": [
+    "Epiphaniasfest",
+    "Dreikönig",
+    "Erscheinungsfest",
+    "Heilig Drei König",
+    "Weihnachtszwölfer",
+    "Epiphanias",
+    "Dreikönigsfest",
+    "Dreikönigstag",
+    "Heilige Drei Könige"
+   ],
+   "ja": [
+    "エピファニー",
+    "御公現の祝日",
+    "御公現祭",
+    "顕現節",
+    "Epifania",
+    "公現節",
+    "エピファニア",
+    "顕現日",
+    "顕現祭",
+    "主顕節",
+    "エピファニーア"
+   ],
+   "ro": [
+    "Epifania Domnului nostru Isus Cristos",
+    "Epifania",
+    "Botezul Domnului",
+    "Bobotează"
+   ],
+   "fa": [
+    "خاج شویان"
+   ],
+   "el": [
+    "Επιφάνεια",
+    "Ἐπιφάνεια"
+   ],
+   "ml": [
+    "പ്രത്യക്ഷീകരണ തിരുനാൾ",
+    "ദനഹാ"
+   ],
+   "es": [
+    "Día de Reyes",
+    "Dia de Reyes",
+    "Epifanía del Señor",
+    "Bajada de Reyes",
+    "Epifania"
+   ],
+   "en": [
+    "Three Kings' Day",
+    "Epiphany (holiday)"
+   ]
+  },
+  "names_missing": "No label in Amharic, Tigrinya or classical Syriac in this item (missing keys are missing in the file). The Ethiopian name Timkat/Ṭǝmqat was not found in any file opened: not_on_the_drive.",
+  "dates_in_wikidata": [
+   {
+    "property": "P837",
+    "value": {
+     "id": "Q2221",
+     "label_en": "not_on_the_drive"
+    },
+    "rank": "normal",
+    "qualifiers": {
+     "P361": [
+      {
+       "id": "Q13012667",
+       "label_en": "not_on_the_drive"
+      }
+     ],
+     "start (P580)": [
+      {
+       "time": "+1970-01-01T00:00:00Z",
+       "precision": "day",
+       "calendar": "proleptic Gregorian"
+      }
+     ],
+     "P9002": [
+      {
+       "id": "Q1621783",
+       "label_en": "not_on_the_drive"
+      }
+     ]
+    },
+    "references": [
+     {
+      "stated in (P248)": [
+       {
+        "id": "Q98782022",
+        "label_en": "not_on_the_drive"
+       }
+      ],
+      "pages (P304)": [
+       "23"
+      ]
+     }
+    ]
+   },
+   {
+    "property": "P837",
+    "value": {
+     "id": "Q2266",
+     "label_en": "not_on_the_drive"
+    },
+    "rank": "normal",
+    "qualifiers": {
+     "P361": [
+      {
+       "id": "Q1142865",
+       "label_en": "Eastern Orthodox liturgical calendar"
+      }
+     ],
+     "P518": [
+      {
+       "id": "Q159",
+       "label_en": "not_on_the_drive"
+      },
+      {
+       "id": "Q12138",
+       "label_en": "not_on_the_drive"
+      }
+     ]
+    },
+    "references": "none in the item"
+   },
+   {
+    "property": "P837",
+    "value": {
+     "id": "Q2221",
+     "label_en": "not_on_the_drive"
+    },
+    "rank": "normal",
+    "qualifiers": {
+     "P361": [
+      {
+       "id": "Q1142865",
+       "label_en": "Eastern Orthodox liturgical calendar"
+      }
+     ],
+     "P518": [
+      {
+       "id": "Q211004",
+       "label_en": "Ecumenical Patriarchate of Constantinople"
+      },
+      {
+       "id": "Q1930146",
+       "label_en": "not_on_the_drive"
+      }
+     ],
+     "P9002": [
+      {
+       "id": "Q1402000",
+       "label_en": "not_on_the_drive"
+      }
+     ]
+    },
+    "references": "none in the item"
+   }
+  ],
+  "dates_note": "The value items (such as Q2221) have no label on the drive. Only the days that another source states in words are safe: see below.",
+  "wikidata_source": {
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00005.jsonl.gz",
+   "inside": "item Q132001",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  "orthodox_russian_use": {
+   "day": {
+    "record": {
+     "_id": "6a83279a13bc0a5b12dcfcd0",
+     "createdAt": "2026-08-17T15:24:10.690Z",
+     "date": 6,
+     "isDefault": true,
+     "month": 1,
+     "name": "Святое Богоявление Господа Бога и Спаса нашего Иисуса Христа.",
+     "needsReview": false,
+     "order": 0,
+     "sign": "GREAT_VIGIL",
+     "signConditional": false,
+     "source": "typikon",
+     "sourceUrl": "https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzhenie/tipikon/48_5#48_5_6",
+     "updatedAt": "2026-08-17T15:24:10.690Z"
+    },
+    "field": "month 1, date 6, sign GREAT_VIGIL",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+    "inside": "typikon-corpus-2026-12-14/corpus/signs.jsonl.gz",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+    "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+    "licence_class": "cc-by"
+   },
+   "commemoration": {
+    "record": {
+     "_id": "mineya-01-06-1",
+     "address": "memory:orth-ru/m01-06/feast/theophany",
+     "addressBy": "date",
+     "addressRefused": null,
+     "book": "menaion",
+     "category": null,
+     "chin": null,
+     "day": 6,
+     "dneslovId": null,
+     "feastCycle": null,
+     "importedAt": "2026-10-08T21:01:56.636Z",
+     "label": "Свято́е Богоявле́ние. Крещение Го́спода Бо́га и Спа́са на́шего Иису́са Христа́",
+     "memoryId": "mineya-01-06-1",
+     "month": 1,
+     "paschaOffset": null,
+     "serviceRefs": [],
+     "sign": "{\"book\": \"velikiy\", \"bookAbsence\": null, \"default\": \"velikiy\", \"evidence\": \"Месяцеслов, 01-06: 🕀 Святое Богоявление Господа Бога и Спаса нашего Иисуса Христа.\", \"heuristic\": \"bez-znaka\", \"method\": \"tipikon\", \"sources\": [{\"evidence\": \"Соборник, 01-06: напечатан знак\", \"method\": \"book\", \"sign\": \"velikiy\", \"sourceBook\": \"obshaya-mineya\", \"sourceUrl\": \"https://azbyka.ru/otechnik/Pravoslavnoe_Bogosluzh …[cut]",
+     "tone": null,
+     "variantOf": null,
+     "weekday": null
+    },
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+    "inside": "typikon-corpus-2026-12-14/corpus/memories.jsonl.gz",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+    "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+    "licence_class": "cc-by"
+   },
+   "gospel_reading": {
+    "record": {
+     "_id": "6a820cb93f7812bfa7c4f47e",
+     "bookSlug": "matfeya",
+     "label": "Мф. 6",
+     "number": 6,
+     "occasions": [
+      "9-й час в навечерие Богоявления, литургия на Богоявление"
+     ],
+     "ranges": [
+      {
+       "chapterFrom": 3,
+       "chapterTo": 3,
+       "verseFrom": 13,
+       "verseTo": 17
+      }
+     ],
+     "source": "gospel",
+     "updatedAt": "2026-08-16T19:17:13.397Z",
+     "variant": null
+    },
+    "plain": "Matthew 3:13-17, read at the ninth hour of the eve and at the Liturgy of the feast",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+    "inside": "typikon-corpus-2026-12-14/corpus/pericopes.jsonl.gz",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+    "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+    "licence_class": "cc-by"
+   },
+   "dedication_of_churches": {
+    "record": {
+     "_id": "6a95d98bf4a7d662d0b61ec1",
+     "createdAt": "2026-08-31T19:44:11.672Z",
+     "feasts": [
+      {
+       "day": 6,
+       "memoryId": "mineya-01-06-1",
+       "memoryLabel": "Свято́е Богоявле́ние. Крещение Го́спода Бо́га и Спа́са на́шего Иису́са Христа́",
+       "month": 1,
+       "sign": "velikiy"
+      }
+     ],
+     "kind": "gospodskiy",
+     "label": "Богоявле́ния Госпо́дня",
+     "patterns": [
+      "богоявленск",
+      "богоявлени",
+      "крещения господ",
+      "крещенск",
+      "theophany",
+      "epiphany",
+      "baptism of (christ|the lord)"
+     ],
+     "saintCandidates": [],
+     "saints": [],
+     "short": "Богоявление",
+     "slug": "bogoyavlenie",
+     "updatedAt": "2026-10-08T21:02:13.432Z"
+    },
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/typikon-readings/typikon-corpus-2026-12-14.zip",
+    "inside": "typikon-corpus-2026-12-14/corpus/dedications.jsonl.gz",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+    "licence": "cc-by-4.0 (Zenodo record 25199431, DOI 10.5281/zenodo.25199431)",
+    "licence_class": "cc-by"
+   },
+   "warning": "HARVEST-STATUS: \"the Typikon sets are by one project, dated December 2026: check samples against a printed edition\". No file says on which day of the civil calendar this falls today: that churches count by two calendars is not stated here."
+  },
+  "old_witnesses": [
+   {
+    "record": "E00164",
+    "quote": "Tybi 11th at Phoibammon’s, [Epiphany of Christ] (Mon 7 (6) Jan)",
+    "about": "Oxyrhynchus, Egypt, Greek calendar of church services, year 536; the words in brackets are supplied by the editor",
+    "doi": "10.25446/oxford.13795856.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13795856",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   },
+   {
+    "record": "E01405",
+    "quote": "ܒܝܘܡ ܕܢܚܗ ܕܡܪܢ ܝܫܘܥ",
+    "about": "Syriac Martyrology, Edessa, no later than 411 (E00465): the Syriac words of the day",
+    "doi": "10.25446/oxford.13807193.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13807193",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   },
+   {
+    "record": "E01405",
+    "quote": "on the day of the Epiphany of our Lord Jesus",
+    "about": "the same, translation by Sergey Minov (translation may keep its own rights)",
+    "doi": "10.25446/oxford.13807193.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13807193",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   },
+   {
+    "record": "E04589",
+    "quote": "The Martyrologium Hieronymianum commemorates on 6 January the following feasts: The Epiphany of the Lord Jesus Christ",
+    "about": "Latin martyrology, 6th/7th century recension",
+    "doi": "10.25446/oxford.13860116.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13860116",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   },
+   {
+    "record": "E05482",
+    "quote": "Leo admonishes the bishops of Sicily for conducting baptisms on the feast of the Epiphany, and not Easter.",
+    "about": "Rome, letter 16, year 447: two customs of baptism in the West",
+    "doi": "10.25446/oxford.13870955.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13870955",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   },
+   {
+    "record": "E05840",
+    "quote": "6 - Epiphany of the Lord",
+    "about": "Calendar of Willibrord, Latin",
+    "doi": "10.25446/oxford.13875443.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13875443",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   },
+   {
+    "record": "E02260",
+    "quote": "the church celebrated the Baptism of Christ (Epiphany)",
+    "about": "John Chrysostom, homily on Loukianos (summary by the record)",
+    "doi": "10.25446/oxford.13818908.v1",
+    "field": "description",
+    "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/cult-of-saints/records.jsonl",
+    "inside": "record id 13818908",
+    "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-cult-of-saints.jsonl",
+    "licence": "CC0 1.0 (each record)",
+    "licence_class": "cc0",
+    "care": "quoted modern translations may keep their own rights: read the source line of each record"
+   }
+  ],
+  "syriac_service_books": {
+   "files_with_the_word_Epiphany": 95,
+   "dataset": "British Library Syriac manuscripts (Wright), srophe__britishLibrary-data",
+   "example_file": "data/tei/1034.xml",
+   "example_heading": "The Epiphany ܛܟ̣ܣܐ ܕܕܢܚ̣ܐ ܐܘܟܝܬ ܥܐܕܐ ܩܕܝܫܐ ܕܢܘܼܗܪ̈ܐ ܕܥܡ̇ܕܗ ܕܡܪܢ",
+   "example_shelfmark": "London, BL, Add. 17,245 (13th century)",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__britishLibrary-data.tar.gz",
+   "inside": "data/tei/1034.xml",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+   "licence": "CC BY 3.0",
+   "licence_class": "cc-by"
+  },
+  "what_no_file_states": [
+   "which churches keep the day on 6 January and which on 19 January or another day of the civil calendar",
+   "what the feast means in the Western and in the Eastern churches today, side by side",
+   "the practice of the Armenian Church",
+   "the practice of the Ethiopian and Eritrean churches"
+  ],
+  "use": "Epiphany can be shown with names in many scripts and six records of old witnesses (Egypt, Edessa, Latin calendars, Rome, a Greek homily). The living feast needs a source from the churches."
+ }
+}

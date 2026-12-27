@@ -1,0 +1,18 @@
+[
+ {"id": "lalibela", "file": "lalibela-biete-giyorgis.jpg", "w": 1400, "h": 1050,
+  "title": "Biete Giyorgis, Lalibela, Ethiopia", "alt": "A church cut downward into red rock, seen from above. Its roof has the shape of a cross. Trees and a hillside stand behind it.",
+  "kept": null, "by": "Ji-Elle", "licence": "CC BY-SA 3.0", "source": "Wikimedia Commons; list of religions-ground-work, sources/design-pictures.json",
+  "care": [], "first_screen": "yes", "looked_at": "religions-ground-work (contact-sheet size) and religions-build (520 px): two small people far off, no face to be recognised",
+  "original": "/Volumes/LaCie/christianity-museum-raw/images/design/lalibela-biete-giyorgis.jpg", "change": "made smaller; the same licence applies"},
+ {"id": "samoa", "file": "falealupo-church-samoa.jpg", "w": 1400, "h": 787,
+  "title": "Village church, Falealupo, Samoa", "alt": "A plain white church with a porch of six columns stands on pale sand under a wide sky with clouds.",
+  "kept": null, "by": "Rickard Törnblad", "licence": "CC BY-SA 4.0", "source": "Wikimedia Commons; list of religions-ground-work, sources/design-pictures.json",
+  "care": [], "first_screen": "yes", "looked_at": "religions-ground-work and religions-build (520 px): no person",
+  "original": "/Volumes/LaCie/christianity-museum-raw/images/design/falealupo-church-samoa.jpg", "change": "made smaller; the same licence applies"},
+ {"id": "khachkar", "file": "goshavank-khachkar.jpg", "w": 1050, "h": 1400,
+  "title": "Cross stone (khachkar) at Goshavank, Armenia", "alt": "A tall stone slab set against a church wall. A cross is carved in its middle, with fine lace-like patterns all around it.",
+  "kept": null, "by": "Pandukht", "licence": "CC0", "source": "Wikimedia Commons; list of religions-ground-work, sources/design-pictures.json",
+  "care": [], "first_screen": "yes", "looked_at": "religions-ground-work and religions-build (520 px): no figure",
+  "original": "/Volumes/LaCie/christianity-museum-raw/images/design/goshavank-khachkar.jpg", "change": "made smaller"},
+ {"id": "coptic-homily", "file": "coptic-homily-leaves.jpg", "w": 1247, "h": 1400, "title": "Leaves from a Christian Homily, 500s-600s", "alt": "One leaf of brown, stained vellum with torn edges. Two columns of dark Coptic letters stand on it, with a few small red marks. There is no picture on the leaf.", "kept": "The Cleveland Museum of Art, Cleveland, OH", "by": "The Cleveland Museum of Art", "licence": "CC0", "source": "The Cleveland Museum of Art Open Access, object 132025, https://clevelandart.org/art/1954.590", "care": [], "first_screen": "no: not considered", "looked_at": "religions-build (500 px, and a part at full size): writing only, no figure, no person", "original": "/Volumes/LaCie/christianity-museum-raw/images/museums/cleveland/132025.jpg", "change": "made smaller"}
+]

@@ -1,0 +1,1352 @@
+{
+ "about": "Seven churches: what the harvest states.",
+ "richest_for_one_prototype_page": {
+  "answer": "Ethiopian Orthodox Tewahedo Church",
+  "why": [
+   "2392 person records of Beta maṣāḥǝft state this faith, with names in Geʿez script, dates and roles, women included; the same project gives places.",
+   "91 article records on the church and 69 on Lalibela in the DOAJ lists.",
+   "Museum objects with open licence exist (see objects.json)."
+  ],
+  "what_is_still_missing": "a dated membership figure, a sourced founding date and the coordinates of the headquarters",
+  "second": "Armenian Apostolic Church: far more buildings with coordinates in Wikidata and a public-domain chapter on doctrine in the 1916 census, but few person records with text.",
+  "poorest": "Kimbanguist Church and Redeemed Christian Church of God"
+ },
+ "churches": [
+  {
+   "wikidata": "Q179829",
+   "name_to_use": "Ethiopian Orthodox Tewahedo Church",
+   "labels": {
+    "fr": "Église éthiopienne orthodoxe",
+    "ml": "എത്യോപ്യൻ ഓർത്തഡോക്സ്‌ സഭ",
+    "am": "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን",
+    "ar": "كنيسة التوحيد الأرثوذكسية الإثيوبية",
+    "en": "Ethiopian Orthodox Tewahedo Church",
+    "hy": "Եթովպական ուղղափառ միաբնակ եկեղեցի",
+    "hyw": "Եթովպիական Ուղղափառ Եկեղեցի"
+   },
+   "aliases_en": [],
+   "names_in_own_language": {
+    "P1705 native label": [
+     {
+      "property": "P1705",
+      "value": {
+       "language": "am",
+       "text": "የኢትዮጵያ:ኦርቶዶክስ:ተዋሕዶ:ቤተ:ክርስቲያን"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "number_of_label_languages": 85,
+   "inception": [
+    {
+     "property": "P571",
+     "value": {
+      "time": "+0341-00-00T00:00:00Z",
+      "precision": "year",
+      "calendar": "proleptic Julian"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "founder_as_stated": [
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q251060",
+      "label_en": "Frumentius"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q206855",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "Wikimedia import URL (P4656)": [
+        "https://ru.wikipedia.org/?oldid=115064822"
+       ]
+      }
+     ]
+    }
+   ],
+   "headquarters": [
+    {
+     "property": "P159",
+     "value": {
+      "id": "Q3624",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item",
+     "coordinates": "not_on_the_drive (the item of the headquarters is not harvested)"
+    }
+   ],
+   "own_coordinates_P625": null,
+   "membership": [
+    {
+     "property": "P2124",
+     "value": "+60000000",
+     "rank": "normal",
+     "qualifiers": {
+      "point in time (P585)": [
+       "somevalue"
+      ]
+     },
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "Wikimedia import URL (P4656)": [
+        "https://en.wikipedia.org/w/index.php?title=Ethiopian_Orthodox_Tewahedo_Church&oldid=1387427403"
+       ]
+      }
+     ]
+    }
+   ],
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q179829; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 91,
+    "by_property": {
+     "P140": 73,
+     "P1535": 2,
+     "P2389": 1,
+     "P361": 6,
+     "P527": 1,
+     "P807": 2,
+     "P921": 6
+    },
+    "people": 54,
+    "people_women": 15,
+    "places_with_coordinates": 17,
+    "other": 20,
+    "places_most_labels_first": [
+     {
+      "id": "Q7971367",
+      "name_en": "Church of Saint George",
+      "coordinates": {
+       "latitude": 12.031625,
+       "longitude": 39.041147222222,
+       "precision": null
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00050.jsonl.gz"
+     },
+     {
+      "id": "Q1150986",
+      "name_en": "Church of Our Lady Mary of Zion",
+      "coordinates": {
+       "latitude": 14.130277777778,
+       "longitude": 38.719444444444,
+       "precision": null
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00026.jsonl.gz"
+     },
+     {
+      "id": "Q2599114",
+      "name_en": "Holy Trinity Cathedral",
+      "coordinates": {
+       "latitude": 9.030799,
+       "longitude": 38.766562,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00037.jsonl.gz"
+     },
+     {
+      "id": "Q641447",
+      "name_en": "St. George's Cathedral",
+      "coordinates": {
+       "latitude": 9.036691,
+       "longitude": 38.751415,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00019.jsonl.gz"
+     },
+     {
+      "id": "Q20626624",
+      "name_en": "Abuna Yemata Guh",
+      "coordinates": {
+       "latitude": 13.9152603,
+       "longitude": 39.343071,
+       "precision": 1e-07
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00057.jsonl.gz"
+     }
+    ],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "Beta maṣāḥǝft Persons",
+     "count": 2392,
+     "what": "person records with faith type \"EOTC\"; women among them (sex=\"2\"): 296",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Persons.tar.gz",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "Beta maṣāḥǝft Places",
+     "count": 6768,
+     "what": "place records (all places, not only of this church)",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/BetaMasaheft__Places.tar.gz",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY-SA 4.0",
+     "licence_class": "cc-by-sa"
+    },
+    {
+     "dataset": "DOAJ article records ethiopian-orthodox",
+     "records": 91,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/ethiopian-orthodox.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records lalibela",
+     "records": 69,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/lalibela.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records zema-chant-ethiopian",
+     "records": 2,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/zema-chant-ethiopian.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "Article on African churches (Religions)",
+     "count": 1,
+     "what": "CC BY article",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/east/african-churches-identity.pdf",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-articles.jsonl",
+     "licence": "CC BY 4.0 (article page)",
+     "licence_class": "cc-by",
+     "quote": "the EthOC established the Archdiocese for the Western Hemisphere already in 1972"
+    },
+    {
+     "dataset": "Fragments of an early Ethiopic synaxarion (Reule 2026)",
+     "count": 1,
+     "what": "appendix table",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/early-ethiopic-synaxarion/Reule_2026_Hagiography_Fragments_Appendix.xlsx",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+     "licence": "cc-by-4.0 (Zenodo record 23889021, DOI 10.5281/zenodo.23889021)",
+     "licence_class": "cc-by"
+    }
+   ],
+   "doubts": [
+    "P571 gives 341 with no reference; P2124 gives 60,000,000 taken from English Wikipedia with an unknown date. Neither may be printed without another source.",
+    "The headquarters (Q3624) has no label and no coordinates on the drive."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q179829",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "wikidata": "Q203179",
+   "name_to_use": "Assyrian Church of the East",
+   "labels": {
+    "fr": "Église apostolique assyrienne de l'Orient",
+    "ml": "കിഴക്കിന്റെ അസ്സീറിയൻ സഭ",
+    "en": "Assyrian Church of the East",
+    "ar": "كنيسة المشرق الآشورية",
+    "hy": "Արևելքի ասորական եկեղեցի",
+    "arc": "ܥܕܬܐ ܕܡܕܢܚܐ ܕܐܬܘܪܝܐ"
+   },
+   "aliases_en": [
+    "ACotE",
+    "Assyrian Church"
+   ],
+   "names_in_own_language": {
+    "P1705 native label": [
+     {
+      "property": "P1705",
+      "value": {
+       "language": "syr",
+       "text": "ܥܕܬܐ ܕܡܕܢܚܐ ܕܐܬܘܖ̈ܝܐ"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "number_of_label_languages": 66,
+   "inception": "not_on_the_drive",
+   "founder_as_stated": [
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q43669",
+      "label_en": "Thomas the Apostle"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q43982",
+      "label_en": "Bartholomew the Apostle"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q2478007",
+      "label_en": "Thaddeus of Edessa"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q2707959",
+      "label_en": "Saint Mari"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    },
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q33923",
+      "label_en": "Saint Peter"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q206855",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "Wikimedia import URL (P4656)": [
+        "https://ru.wikipedia.org/?oldid=144974475"
+       ]
+      }
+     ]
+    },
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q43945",
+      "label_en": "Jude the Apostle"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q206855",
+         "label_en": "not_on_the_drive"
+        }
+       ],
+       "Wikimedia import URL (P4656)": [
+        "https://ru.wikipedia.org/?oldid=144974475"
+       ]
+      }
+     ]
+    }
+   ],
+   "headquarters": [
+    {
+     "property": "P159",
+     "value": {
+      "id": "Q132754",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item",
+     "coordinates": "not_on_the_drive (the item of the headquarters is not harvested)"
+    }
+   ],
+   "own_coordinates_P625": null,
+   "membership": [
+    {
+     "property": "P2124",
+     "value": "+500000",
+     "rank": "normal",
+     "references": [
+      {
+       "reference URL (P854)": [
+        "http://www.britannica.com/EBchecked/topic/409819/Nestorians",
+        "http://www.syriacstudies.com/2012/10/05/the-church-of-the-east-mark-dickens/"
+       ]
+      }
+     ]
+    }
+   ],
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q203179; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 41,
+    "by_property": {
+     "P1049": 1,
+     "P140": 32,
+     "P156": 1,
+     "P1889": 1,
+     "P361": 1,
+     "P463": 1,
+     "P527": 1,
+     "P807": 2,
+     "P921": 1
+    },
+    "people": 18,
+    "people_women": 0,
+    "places_with_coordinates": 12,
+    "other": 11,
+    "places_most_labels_first": [
+     {
+      "id": "Q1475704",
+      "name_en": "Rabban Hormizd Monastery",
+      "coordinates": {
+       "latitude": 36.749167,
+       "longitude": 43.114444,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00030.jsonl.gz"
+     },
+     {
+      "id": "Q5945244",
+      "name_en": "Saint Mary Assyrian Church",
+      "coordinates": {
+       "latitude": 37.54427778,
+       "longitude": 45.06777778,
+       "precision": 0.0003497112491652
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00048.jsonl.gz"
+     },
+     {
+      "id": "Q96627368",
+      "name_en": "Cathedral of Our Lady",
+      "coordinates": {
+       "latitude": 36.511153,
+       "longitude": 40.737801,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00061.jsonl.gz"
+     },
+     {
+      "id": "Q128802230",
+      "name_en": "St Mary's Assyrian Church",
+      "coordinates": {
+       "latitude": 34.1787,
+       "longitude": -118.52812,
+       "precision": 1e-05
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00064.jsonl.gz"
+     },
+     {
+      "id": "Q95500228",
+      "name_en": "no English label",
+      "coordinates": {
+       "latitude": 36.6386666,
+       "longitude": 40.3688173,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00061.jsonl.gz"
+     }
+    ],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "Dioceses of the Church of the East (Zenodo)",
+     "count": 11,
+     "what": "sees of this church in the 2025 cross-section; the table has 34 rows, most of them of the Chaldean Catholic Church",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/church-of-the-east-sees/CSV_files_Church_of_the_East.zip",
+     "inside": "CSV_files_Church_of_the_East/church_of_the_east_2025.csv",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+     "licence": "cc-by-4.0 (Zenodo record 22734751, DOI 10.5281/zenodo.22734751)",
+     "licence_class": "cc-by",
+     "record": {
+      "id": "2025-001",
+      "historical_name": "Erbil (Arbil)",
+      "syriac_name": "ܐܪܒܝܠ",
+      "latin_name": "Arbela",
+      "modern_name": "Erbil",
+      "type": "Patriarchal See",
+      "status": "Active",
+      "importance": "—",
+      "ici": "—",
+      "ici_scope": "outside analytical window (410-1500)",
+      "ici_c1_persistence": "—",
+      "ici_c2_network_centrality": "—",
+      "ici_c3_evidence_strength": "—",
+      "ecclesiastical_province": "Assyrian Church of the East",
+      "historical_region": "Adiabene",
+      "current_country": "Iraq",
+      "lat": "36.1900",
+      "lon": "44.0100",
+      "coordinate_precision": "Urban center",
+      "start_date": "2015",
+      "end_date": "—",
+      "evidence_type": "Contemporary",
+      "primary_source": "Assyrian Church of the East (official sources)",
+      "secondary_sources": "C. Baumer, The Church of the East (2006)",
+      "notes": "See of catholicos-patriarch Mar Awa III (elected 2021); the patriarchate returned to Erbil from Chicago."
+     }
+    },
+    {
+     "dataset": "Syriaca.org",
+     "count": 1993,
+     "what": "files that contain the words \"Church of the East\": the historical church, and many are only bibliography",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "DOAJ article records assyrian-church-of-the-east",
+     "records": 6,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/assyrian-church-of-the-east.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records church-of-the-east-syriac",
+     "records": 17,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/church-of-the-east-syriac.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    }
+   ],
+   "doubts": [
+    "The historical Church of the East is the common past of several churches: do not give all of it to this church alone.",
+    "No date for the membership figure: do not print it as a current number.",
+    "Wikidata has no inception.",
+    "The headquarters claim (Q132754) has no label on the drive; the Zenodo table names Erbil with coordinates and says the patriarchate returned there from Chicago."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz",
+   "inside": "item Q203179",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "wikidata": "Q683724",
+   "name_to_use": "Armenian Apostolic Church",
+   "labels": {
+    "en": "Armenian Apostolic Church",
+    "ar": "كنيسة الأرمن الأرثوذكس",
+    "fr": "Église apostolique arménienne",
+    "hy": "Հայ Առաքելական Եկեղեցի",
+    "ml": "അർമീനിയൻ ഓർത്തഡോക്സ് സഭ",
+    "ta": "ஆர்மீனிய திருத்தூதர் திருச்சபை",
+    "hyw": "Հայ Առաքելական Եկեղեցի"
+   },
+   "aliases_en": [
+    "Armenian Church"
+   ],
+   "names_in_own_language": {
+    "P1705 native label": [
+     {
+      "property": "P1705",
+      "value": {
+       "language": "hy",
+       "text": "Հայ Առաքելական Եկեղեցի"
+      },
+      "rank": "normal",
+      "references": "none in the item"
+     }
+    ]
+   },
+   "number_of_label_languages": 84,
+   "inception": [
+    {
+     "property": "P571",
+     "value": {
+      "time": "+0001-00-00T00:00:00Z",
+      "precision": "century",
+      "calendar": "proleptic Julian"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "founder_as_stated": [
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q309953",
+      "label_en": "Gregory the Illuminator"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "headquarters": [
+    {
+     "property": "P159",
+     "value": {
+      "id": "Q1294648",
+      "label_en": "Etchmiadzin Cathedral"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q1975217",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ],
+     "coordinates": [
+      {
+       "property": "P625",
+       "value": {
+        "latitude": 40.16186111111111,
+        "longitude": 44.291,
+        "precision": 2.777777777777778e-05
+       },
+       "rank": "normal",
+       "references": [
+        {
+         "imported from (P143)": [
+          {
+           "id": "Q328",
+           "label_en": "not_on_the_drive"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "coordinates_source": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00028.jsonl.gz"
+    }
+   ],
+   "own_coordinates_P625": null,
+   "membership": [
+    {
+     "property": "P2124",
+     "value": "+9000000",
+     "rank": "normal",
+     "references": [
+      {
+       "reference URL (P854)": [
+        "https://www.armenianchurch.org/index.jsp?sid=1&id=16769&pid=1&lng=en"
+       ]
+      }
+     ]
+    }
+   ],
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q683724; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 1107,
+    "by_property": {
+     "P1001": 4,
+     "P108": 4,
+     "P140": 1094,
+     "P1416": 1,
+     "P2389": 1,
+     "P3075": 2,
+     "P31": 3,
+     "P361": 6,
+     "P527": 1,
+     "P708": 2,
+     "P749": 1,
+     "P807": 2,
+     "P945": 1
+    },
+    "people": 215,
+    "people_women": 14,
+    "places_with_coordinates": 733,
+    "other": 159,
+    "places_most_labels_first": [
+     {
+      "id": "Q12560",
+      "name_en": "Ottoman Empire",
+      "coordinates": {
+       "latitude": 41,
+       "longitude": 29,
+       "precision": 1
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00000.jsonl.gz"
+     },
+     {
+      "id": "Q187702",
+      "name_en": "Church of the Holy Sepulchre",
+      "coordinates": {
+       "latitude": 31.778444444444,
+       "longitude": 35.22975,
+       "precision": 0.0002777777777777778
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00007.jsonl.gz"
+     },
+     {
+      "id": "Q139670",
+      "name_en": "First Republic of Armenia",
+      "coordinates": {
+       "latitude": 40.17611111111111,
+       "longitude": 44.51416666666667,
+       "precision": 0.0002777777777777778
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00005.jsonl.gz"
+     },
+     {
+      "id": "Q335088",
+      "name_en": "Armenian Kingdom of Cilicia",
+      "coordinates": {
+       "latitude": 37,
+       "longitude": 35.5,
+       "precision": 0.1
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00012.jsonl.gz"
+     },
+     {
+      "id": "Q1294648",
+      "name_en": "Etchmiadzin Cathedral",
+      "coordinates": {
+       "latitude": 40.16186111111111,
+       "longitude": 44.291,
+       "precision": 2.777777777777778e-05
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00028.jsonl.gz"
+     }
+    ],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "Religious Bodies 1916, Part II",
+     "count": 1,
+     "what": "chapter \"Armenian Church\": history, doctrine, polity, tables",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+     "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+     "licence_class": "pd",
+     "printed_pages": "36-37",
+     "quotes_in": "councils.json"
+    },
+    {
+     "dataset": "DOAJ article records armenian-apostolic-church",
+     "records": 41,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/armenian-apostolic-church.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records khachkar",
+     "records": 12,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/khachkar.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records armenian-genocide-church",
+     "records": 11,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/armenian-genocide-church.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "Article on deaconesses in the Armenian Apostolic Church",
+     "count": 1,
+     "what": "CC BY article in Russian with an English part",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/east/armenian-deaconesses.pdf",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-articles.jsonl",
+     "licence": "CC BY 4.0 (article page)",
+     "licence_class": "cc-by"
+    }
+   ],
+   "doubts": [
+    "P571 gives \"1st century\" with no reference; the 1916 census tells the founding story with Gregory \"about the year 285 A. D.\" (p. 36). Two different claims: tell both as what each source says.",
+    "No date for the membership figure: do not print it as a current number."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00020.jsonl.gz",
+   "inside": "item Q683724",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "wikidata": "Q532662",
+   "name_to_use": "Malankara Orthodox Syrian Church",
+   "labels": {
+    "en": "Malankara Orthodox Syrian Church",
+    "fr": "Église malankare orthodoxe",
+    "ml": "മലങ്കര ഓർത്തഡോക്സ് സുറിയാനി സഭ",
+    "hi": "मलंकारा रूढ़िवादी सीरियाई गिरजा",
+    "hy": "Մալանկարա ասորի ուղղափառ եկեղեցի"
+   },
+   "aliases_en": [],
+   "names_in_own_language": "only the labels above",
+   "number_of_label_languages": 35,
+   "inception": "not_on_the_drive",
+   "founder_as_stated": "not_on_the_drive",
+   "headquarters": [
+    {
+     "property": "P159",
+     "value": {
+      "id": "Q1353354",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item",
+     "coordinates": "not_on_the_drive (the item of the headquarters is not harvested)"
+    }
+   ],
+   "own_coordinates_P625": null,
+   "membership": "not_on_the_drive",
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q532662; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 46,
+    "by_property": {
+     "P140": 42,
+     "P1889": 1,
+     "P361": 2,
+     "P527": 1,
+     "P807": 1
+    },
+    "people": 7,
+    "people_women": 0,
+    "places_with_coordinates": 10,
+    "other": 29,
+    "places_most_labels_first": [
+     {
+      "id": "Q256178",
+      "name_en": "Syro-Malankara Catholic Church",
+      "coordinates": {
+       "latitude": 8.5250136,
+       "longitude": 76.9374597,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00009.jsonl.gz"
+     },
+     {
+      "id": "Q7141209",
+      "name_en": "Parumala Church(St Peters & St Paul Orthodox Church, Parumala)",
+      "coordinates": {
+       "latitude": 9.3247,
+       "longitude": 76.5369,
+       "precision": 0.0001
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00049.jsonl.gz"
+     },
+     {
+      "id": "Q26258339",
+      "name_en": "Arthat St. Mary's Cathedral",
+      "coordinates": {
+       "latitude": 10.628992,
+       "longitude": 76.056609,
+       "precision": 9.139975230495798e-05
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00058.jsonl.gz"
+     },
+     {
+      "id": "Q5278948",
+      "name_en": "Diocese of Northeast America",
+      "coordinates": {
+       "latitude": 40.81111111111111,
+       "longitude": -73.53611111111111,
+       "precision": 0.0002777777777777778
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00047.jsonl.gz"
+     },
+     {
+      "id": "Q17032378",
+      "name_en": "Thiruvananthapuram Orthodox Diocese",
+      "coordinates": {
+       "latitude": 8.52662,
+       "longitude": 76.92843,
+       "precision": 0.090813477615726
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00055.jsonl.gz"
+     }
+    ],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "A Malankara Proto-Synaxarium (V1.25)",
+     "count": 1,
+     "what": "calendar of commemorated persons and events: date, name, description, tomb",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/zenodo/malankara-synaxarium/A Malankara Proto-Synaxarium (V1.25).pdf",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-east-zenodo.jsonl",
+     "licence": "cc-by-4.0 (Zenodo record 24709709, DOI 10.5281/zenodo.24709709)",
+     "licence_class": "cc-by",
+     "quote": "The official Pañchāṅgam of the Malankara Orthodox Syrian Church",
+     "warning": "\"unofficial\" draft by one author, in its own words; it leaves out prelates of the other side of a division, as it says itself."
+    },
+    {
+     "dataset": "Syriaca.org",
+     "count": 4,
+     "what": "files with the word Malankara",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/git/srophe__syriaca-data.tar.gz",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-git.jsonl",
+     "licence": "CC BY 4.0",
+     "licence_class": "cc-by"
+    },
+    {
+     "dataset": "DOAJ article records malankara-church",
+     "records": 40,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/malankara-church.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records saint-thomas-christians",
+     "records": 1,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/saint-thomas-christians.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    }
+   ],
+   "doubts": [
+    "No inception, no membership, headquarters item (Q1353354) without label on the drive."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00016.jsonl.gz",
+   "inside": "item Q532662",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "wikidata": "Q1089816",
+   "name_to_use": "Church of South India",
+   "labels": {
+    "fr": "Église Anglicane de l'Inde du Sud",
+    "en": "Anglican Church of South India",
+    "ml": "ചർച്ച് ഓഫ് സൗത്ത് ഇന്ത്യ",
+    "ta": "தென்னிந்தியத் திருச்சபை",
+    "te": "6th saying by jesus on cross",
+    "hi": "दक्षिण भारत का गिरजाघर"
+   },
+   "aliases_en": [
+    "CSI"
+   ],
+   "names_in_own_language": "only the labels above",
+   "number_of_label_languages": 18,
+   "inception": [
+    {
+     "property": "P571",
+     "value": {
+      "time": "+1947-09-03T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q328",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "founder_as_stated": "not_on_the_drive",
+   "headquarters": "not_on_the_drive",
+   "own_coordinates_P625": null,
+   "membership": [
+    {
+     "property": "P2124",
+     "value": "+3800000",
+     "rank": "normal",
+     "qualifiers": {
+      "P1480": [
+       {
+        "id": "Q5727902",
+        "label_en": "not_on_the_drive"
+       }
+      ],
+      "point in time (P585)": [
+       "somevalue"
+      ]
+     },
+     "references": [
+      {
+       "reference URL (P854)": [
+        "https://www.cwmission.org/member-church-feature-church-of-south-india-csi/"
+       ]
+      }
+     ]
+    }
+   ],
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q1089816; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 13,
+    "by_property": {
+     "P140": 10,
+     "P361": 1,
+     "P527": 2
+    },
+    "people": 2,
+    "people_women": 0,
+    "places_with_coordinates": 6,
+    "other": 5,
+    "places_most_labels_first": [
+     {
+      "id": "Q7588113",
+      "name_en": "St. George's Church, Hyderabad",
+      "coordinates": {
+       "latitude": 17.393346,
+       "longitude": 78.477131,
+       "precision": 1e-06
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00008.jsonl.gz"
+     },
+     {
+      "id": "Q19898473",
+      "name_en": "St. Bartholomew's Church, Mysore",
+      "coordinates": {
+       "latitude": 12.3101,
+       "longitude": 76.6573,
+       "precision": 0.0091945539649943
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00021.jsonl.gz"
+     },
+     {
+      "id": "Q7567607",
+      "name_en": "Diocese of South Kerala of the Church of South India",
+      "coordinates": {
+       "latitude": 8.5098845,
+       "longitude": 76.9524976,
+       "precision": 1e-07
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00008.jsonl.gz"
+     },
+     {
+      "id": "Q117846047",
+      "name_en": "CSI Cathedral Church, Kozhikode",
+      "coordinates": {
+       "latitude": 11.25599,
+       "longitude": 75.78122,
+       "precision": 1e-08
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00030.jsonl.gz"
+     },
+     {
+      "id": "Q130352732",
+      "name_en": "Wesley Cathedral, Mysore",
+      "coordinates": {
+       "latitude": 12.31024617003364,
+       "longitude": 76.65921470701622,
+       "precision": 1e-08
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00033.jsonl.gz"
+     }
+    ],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "DOAJ article records church-of-south-india",
+     "records": 2,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/church-of-south-india.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    }
+   ],
+   "doubts": [
+    "The English label in Wikidata is \"Anglican Church of South India\": wrong for a united church; the item itself describes a \"union of Anglican and Protestant churches\". Use the name Church of South India.",
+    "The Telugu label is nonsense (\"6th saying by jesus on cross\"): never show it.",
+    "Inception 1947-09-03 comes from English Wikipedia by import: check the day.",
+    "The membership figure cites a cwmission.org page and has no usable date.",
+    "No headquarters claim."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00026.jsonl.gz",
+   "inside": "item Q1089816",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "wikidata": "Q1549204",
+   "name_to_use": "Kimbanguist Church",
+   "labels": {
+    "kg": "Dibundu ya Kimbangu",
+    "fr": "Église kimbanguiste",
+    "en": "Kimbanguist Church",
+    "ln": "Kimbángu"
+   },
+   "aliases_en": [
+    "Kimbanguist church",
+    "Jesus Christ's Church on Earth by his special envoy Simon Kimbangu",
+    "Kimbanguism"
+   ],
+   "names_in_own_language": "only the labels above",
+   "number_of_label_languages": 27,
+   "inception": [
+    {
+     "property": "P571",
+     "value": {
+      "time": "+1921-04-06T00:00:00Z",
+      "precision": "day",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q169514",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "founder_as_stated": [
+    {
+     "property": "P112",
+     "value": {
+      "id": "Q742357",
+      "label_en": "Simon Kimbangu"
+     },
+     "rank": "normal",
+     "references": "none in the item"
+    }
+   ],
+   "headquarters": [
+    {
+     "property": "P159",
+     "value": {
+      "id": "Q21079582",
+      "label_en": "not_on_the_drive"
+     },
+     "rank": "normal",
+     "references": "none in the item",
+     "coordinates": "not_on_the_drive (the item of the headquarters is not harvested)"
+    }
+   ],
+   "own_coordinates_P625": null,
+   "membership": "not_on_the_drive",
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q1549204; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 2,
+    "by_property": {
+     "P140": 2
+    },
+    "people": 2,
+    "people_women": 1,
+    "places_with_coordinates": 0,
+    "other": 0,
+    "places_most_labels_first": [],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "DOAJ article records kimbanguist",
+     "records": 5,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/kimbanguist.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records african-instituted-churches",
+     "records": 6,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/african-instituted-churches.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    }
+   ],
+   "doubts": [
+    "The Wikidata description calls it a \"new religious movement\": an outside label, do not use it.",
+    "No membership and no coordinates; the headquarters item (Q21079582) has no label on the drive.",
+    "No source from inside the church is on the drive."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00031.jsonl.gz",
+   "inside": "item Q1549204",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  },
+  {
+   "wikidata": "Q846770",
+   "name_to_use": "Redeemed Christian Church of God",
+   "labels": {
+    "en": "Redeemed Christian Church of God",
+    "fr": "Église chrétienne des rachetés de Dieu",
+    "ig": "Redeemed Christian Church of God",
+    "ha": "Cocin Redeemed Christian Church of God",
+    "yo": "Redeemed Christian Church of God"
+   },
+   "aliases_en": [
+    "RCCG"
+   ],
+   "names_in_own_language": {
+    "P1448 official name": [
+     {
+      "property": "P1448",
+      "value": {
+       "language": "en",
+       "text": "Redeemed Christian Church of God"
+      },
+      "rank": "normal",
+      "references": [
+       {
+        "reference URL (P854)": [
+         "http://rccg.org/"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "number_of_label_languages": 14,
+   "inception": [
+    {
+     "property": "P571",
+     "value": {
+      "time": "+1952-01-01T00:00:00Z",
+      "precision": "year",
+      "calendar": "proleptic Gregorian"
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "imported from (P143)": [
+        {
+         "id": "Q169514",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "founder_as_stated": "not_on_the_drive",
+   "headquarters": "not_on_the_drive",
+   "own_coordinates_P625": [
+    {
+     "property": "P625",
+     "value": {
+      "latitude": 6.8288718752420685,
+      "longitude": 3.4619215168544297,
+      "precision": 1e-08
+     },
+     "rank": "normal",
+     "references": [
+      {
+       "stated in (P248)": [
+        {
+         "id": "Q12013",
+         "label_en": "not_on_the_drive"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "membership": "not_on_the_drive",
+   "coordinate_order": "latitude, then longitude (WGS 84)",
+   "related_items": {
+    "method": "all harvested Wikidata items with any claim whose value is Q846770; people = P31 Q5; places = not a person and with P625 (mostly churches and monasteries, a few dioceses, schools or villages)",
+    "items": 4,
+    "by_property": {
+     "P140": 2,
+     "P361": 1,
+     "P749": 1
+    },
+    "people": 1,
+    "people_women": 1,
+    "places_with_coordinates": 1,
+    "other": 2,
+    "places_most_labels_first": [
+     {
+      "id": "Q19290983",
+      "name_en": "St Luke's",
+      "coordinates": {
+       "latitude": 52.4677583,
+       "longitude": -1.900889,
+       "precision": 1e-07
+      },
+      "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities-low/part-00021.jsonl.gz"
+     }
+    ],
+    "note_people": "People are counted, not listed: many may be living and private."
+   },
+   "other_datasets": [
+    {
+     "dataset": "DOAJ article records redeemed-christian-church-of-god",
+     "records": 26,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/redeemed-christian-church-of-god.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    },
+    {
+     "dataset": "DOAJ article records neo-pentecostal-nigeria",
+     "records": 8,
+     "count_field": "manifest line",
+     "source_path": "/Volumes/LaCie/christianity-museum-raw/articles/doaj/neo-pentecostal-nigeria.jsonl",
+     "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-doaj.jsonl",
+     "licence": "CC0 (article-level metadata of DOAJ)",
+     "licence_class": "cc0"
+    }
+   ],
+   "doubts": [
+    "No membership figure and no headquarters claim; P625 is a point of the church item itself.",
+    "The Yoruba, Igbo and Hausa labels are almost only the English name.",
+    "Inception 1952 by import from Wikipedia."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/wikidata/entities/part-00023.jsonl.gz",
+   "inside": "item Q846770",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-wikidata.jsonl",
+   "licence": "CC0 1.0 (Wikidata)",
+   "licence_class": "cc0"
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "plain_answer": "No world figure for all Christians is on the drive in a usable table. The Fides table gives Catholics by continent. National tables exist for Finland, Norway, Ireland, England and Wales, and Scotland: all in northern and western Europe. For Africa, Asia, Latin America and Oceania there is no census: not_on_the_drive.",
+ "safe_sentence_shape": "Say \"the Catholic Church counts … (2024)\" with the table, and give national figures with their year. Do not compare the tables with each other: some count members, some count answers in a census.",
+ "not_used": [
+  {
+   "path": "/Volumes/LaCie/christianity-museum-raw/datasets/census/georgia-2014-religion-regions.xls",
+   "why": "license_class unknown in the manifest"
+  }
+ ],
+ "not_opened": [
+  "/Volumes/LaCie/christianity-museum-raw/datasets/statistics/ssb-norway-06326.json",
+  "/Volumes/LaCie/christianity-museum-raw/datasets/statistics/ssb-norway-08531.json",
+  "/Volumes/LaCie/christianity-museum-raw/datasets/census/england-wales-2021-ts031.zip",
+  "/Volumes/LaCie/christianity-museum-raw/datasets/census/england-wales-2021-religion-fig1.xlsx",
+  "/Volumes/LaCie/christianity-museum-raw/datasets/census/england-wales-2021-religion-fig2.xlsx",
+  "/Volumes/LaCie/christianity-museum-raw/reports/fides/catholic-church-statistics-2025.pdf",
+  "/Volumes/LaCie/christianity-museum-raw/reports/fides/catholic-church-statistics-2024.pdf"
+ ],
+ "tables": [
+  {
+   "dataset": "Population 31.12. by Religious community, Sex, Age, Year and Information",
+   "country": "Finland",
+   "year": 2025,
+   "updated": "2026-04-01T05:00:00Z",
+   "field": "data.value at uskontokunta_10_20190101 = each code, sex SSS, age SSS, timeperiod_y 2025",
+   "values": {
+    "TOTAL": 5652881,
+    "INDIGENEOUS RELIGIONS AND NEO-PAGANISM": 65,
+    "BUDDHISM": 1845,
+    "HINDUISM": 1072,
+    "ISLAM": 28512,
+    "JUDAISM": 1013,
+    "CHRISTIANITY": 3569853,
+    "Adventism": 3067,
+    "Anglican churches": 208,
+    "Baptism": 2266,
+    "Evangelical Lutheran free congregations": 759,
+    "Pentecostalism": 14129,
+    "Roman Catholic Church": 16783,
+    "Methodism": 1226,
+    "Greek Orthodox Church": 58073,
+    "Evangelical Lutheran Church of Finland": 3457125,
+    "Free churches": 14175,
+    "Other Christian": 2042,
+    "OTHER RELIGIOUS GROUPS": 20030,
+    "Bahá'í communities": 620,
+    "Jehovah's Witnesses": 15447,
+    "Church of Jesus Christ of Latter-day Saints": 3034,
+    "Christian Community of Finland": 260,
+    "Liberal Catholic Church": 102,
+    "Others": 567,
+    "PERSONS NOT MEMBERS OF ANY RELIGIOUS COMMUNITY": 2030491
+   },
+   "series_years": "1990-2025",
+   "limit": "Registered members, not belief.",
+   "source_note": [
+    "<A HREF='https://stat.fi/en/statistics/documentation/vaerak' TARGET=_blank>Documentation of statistics</A>",
+    "Starting from 1750 Population statistics have been digitised into PDF format in the National Library's Doria service:\r\n <A HREF=http://www.doria.fi/handle/10024/67161 TARGET=_blank>  Publications on Population structure and Vital statistics in Doria (in Finnish)</A>\r\n <A HREF=http://www.doria.fi/handle/10024/67160 TARGET=_blank>  Publications on Population censuses in Doria (in Finnish)</A>\r\n \r\n ---"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/statistics/finland-stat-11rx.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-statistics.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "06339: Members of Christian communities outside the Church of Norway, by religious communities, contents and year",
+   "country": "Norway, communities outside the Church of Norway",
+   "year": 2026,
+   "updated": "2026-06-10T06:00:00Z",
+   "field": "data.value at Trussamfunn = each code, ContentsCode Medlemmer, Tid 2026",
+   "values": {
+    "All members in Christian communities": 391292,
+    "Adventists": 4704,
+    "The Free Evangelican Congregation": 2066,
+    "The Evangelical Lutheran Free Church of Norway": 18535,
+    "The Finnish Evangelical Lutheran Congregation": 2473,
+    "The Icelandic Evangelical Lutheran Congregation in Norway": 5157,
+    "The Christian Church": 9453,
+    "The Orthodox Church": 43347,
+    "The Roman Catholic Church": 170983,
+    "The Evangelical Lutheran Church Community": 3319,
+    "The Norwegian Baptist Union": 10598,
+    "Church of Norway Mission Convenant": 11785,
+    "Jehovahs Witness": 12768,
+    "The Christian Community": 2232,
+    "Christian centres": 2885,
+    "The Methodist Church in Norway": 8619,
+    "Pentecostal Congregations": 41440,
+    "Church of Sweden": 12100,
+    "Others": 28828
+   },
+   "limit": "Members of communities that receive public support.",
+   "source_note": [
+    "Including only for whom government susidy is received. \nOther religions include Bahài, Judaism, Sikhism and other religious  communities. \nThe figures for Oslo 2006 include 57 members living abroad, figures for 2007 include 85 members, figures for 2008 include 76 members, figures for 2009 include 82 living abroad.",
+    ". = Category not applicable. Figures do not exist at this time, because the category was not in use when the figures were collected."
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/statistics/ssb-norway-06339.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-statistics.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "06929: Church of Norway, members, church ceremonies and services, by diocese, contents and year",
+   "country": "Norway, Church of Norway",
+   "year": [
+    2024,
+    2025
+   ],
+   "field": "data.value at ContentsCode Medlemmer, by Bispedomme (diocese)",
+   "values": {
+    "2024": {
+     "Oslo diocese": 425844,
+     "Borg diocese": 454221,
+     "Hamar diocese": 286703,
+     "Tunsberg diocese": 319805,
+     "Agder og Telemark diocese": 310899,
+     "Stavanger diocese": 316273,
+     "Bjørgvin diocese": 445913,
+     "Møre bispedømme": 198605,
+     "Nidaros bispedømme": 338336,
+     "Sør-Hålogaland bispedømme": 178404,
+     "Nord-Hålogaland diocese": 174010,
+     "Unknown diocese": 3666
+    },
+    "2025": {
+     "Oslo diocese": 423667,
+     "Borg diocese": 450195,
+     "Hamar diocese": 284916,
+     "Tunsberg diocese": 316967,
+     "Agder og Telemark diocese": 308882,
+     "Stavanger diocese": 315102,
+     "Bjørgvin diocese": 444038,
+     "Møre bispedømme": 197442,
+     "Nidaros bispedømme": 336840,
+     "Sør-Hålogaland bispedømme": 176593,
+     "Nord-Hålogaland diocese": 173015,
+     "Unknown diocese": 3566
+    }
+   },
+   "note": "The table has no total line; nothing was added up here.",
+   "source_note": [
+    "The 2023-figures were corrected 02.05.2025, except members, enrolled, resigned and baptized.",
+    "Unknown diocese do not include members living aboard.",
+    "A duplicate scheme in the year 2005 for the municipality number 1630  is found.\n"
+   ],
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/statistics/ssb-norway-06929.json",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-statistics.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "F5051 Population usually resident and present in the State",
+   "country": "Ireland",
+   "year": [
+    2011,
+    2016,
+    2022
+   ],
+   "field": "VALUE where County and City = State, Sex = Both sexes",
+   "values": {
+    "2011": {
+     "All religions": 4525281,
+     "Roman Catholic": 3831187,
+     "Church of Ireland, England, Anglican, Episcopalian": 124445,
+     "Islam": 48130,
+     "Orthodox (Greek, Coptic, Russian)": 44003,
+     "Christian (Not Specified)": 39652,
+     "Presbyterian": 22835,
+     "Hindu": 10302,
+     "Apostolic or Pentecostal": 13876,
+     "Evangelical": 3972,
+     "Buddhist": 8355,
+     "Lapsed (Roman) Catholic": 1268,
+     "Atheist": 3751,
+     "Jehovah's Witness": 6024,
+     "Methodist, Wesleyan": 6280,
+     "Agnostic": 3393,
+     "Lutheran": 5048,
+     "Protestant": 4263,
+     "Baptist": 3219,
+     "Spiritualist": 0,
+     "Pagan, Pantheist": 1883,
+     "Born Again Christian": 0,
+     "Other stated religion (nec)": 17897,
+     "No religion": 256830,
+     "Not stated": 68668
+    },
+    "2016": {
+     "All religions": 4689921,
+     "Roman Catholic": 3696644,
+     "Church of Ireland, England, Anglican, Episcopalian": 122612,
+     "Islam": 62032,
+     "Orthodox (Greek, Coptic, Russian)": 60777,
+     "Christian (Not Specified)": 35996,
+     "Presbyterian": 22188,
+     "Hindu": 13729,
+     "Apostolic or Pentecostal": 13193,
+     "Evangelical": 9368,
+     "Buddhist": 9358,
+     "Lapsed (Roman) Catholic": 8094,
+     "Atheist": 7477,
+     "Jehovah's Witness": 6264,
+     "Methodist, Wesleyan": 5847,
+     "Agnostic": 5006,
+     "Lutheran": 4549,
+     "Protestant": 4269,
+     "Baptist": 3642,
+     "Spiritualist": 2922,
+     "Pagan, Pantheist": 2645,
+     "Born Again Christian": 2565,
+     "Other stated religion (nec)": 19454,
+     "No religion": 451941,
+     "Not stated": 119349
+    },
+    "2022": {
+     "All religions": 5084879,
+     "Roman Catholic": 3515861,
+     "Church of Ireland, England, Anglican, Episcopalian": 124749,
+     "Islam": 81930,
+     "Orthodox (Greek, Coptic, Russian)": 100165,
+     "Christian (Not Specified)": 37370,
+     "Presbyterian": 22699,
+     "Hindu": 33043,
+     "Apostolic or Pentecostal": 13500,
+     "Evangelical": 8646,
+     "Buddhist": 9053,
+     "Lapsed (Roman) Catholic": 3254,
+     "Atheist": 942,
+     "Jehovah's Witness": 6332,
+     "Methodist, Wesleyan": 5106,
+     "Agnostic": 2881,
+     "Lutheran": 3391,
+     "Protestant": 4657,
+     "Baptist": 4068,
+     "Spiritualist": 3293,
+     "Pagan, Pantheist": 3809,
+     "Born Again Christian": 3138,
+     "Other stated religion (nec)": 21220,
+     "No religion": 736210,
+     "Not stated": 339562
+    }
+   },
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/statistics/ireland-F5051.csv",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-small.jsonl",
+   "licence": "CC BY 4.0 (data.gov.ie)",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "TS030 Religion, Census 2021",
+   "country": "England; Wales; England and Wales",
+   "year": 2021,
+   "field": "columns \"Religion: …\"",
+   "values": [
+    {
+     "date": "2021",
+     "geography": "England",
+     "geography code": "E92000001",
+     "Religion: Total: All usual residents": "56490048",
+     "Religion: No religion": "20715664",
+     "Religion: Christian": "26167899",
+     "Religion: Buddhist": "262433",
+     "Religion: Hindu": "1020533",
+     "Religion: Jewish": "269283",
+     "Religion: Muslim": "3801186",
+     "Religion: Sikh": "520092",
+     "Religion: Other religion": "332410",
+     "Religion: Not answered": "3400548"
+    },
+    {
+     "date": "2021",
+     "geography": "England and Wales",
+     "geography code": "K04000001",
+     "Religion: Total: All usual residents": "59597540",
+     "Religion: No religion": "22162062",
+     "Religion: Christian": "27522672",
+     "Religion: Buddhist": "272508",
+     "Religion: Hindu": "1032775",
+     "Religion: Jewish": "271327",
+     "Religion: Muslim": "3868133",
+     "Religion: Sikh": "524140",
+     "Religion: Other religion": "348334",
+     "Religion: Not answered": "3595589"
+    },
+    {
+     "date": "2021",
+     "geography": "Wales",
+     "geography code": "W92000004",
+     "Religion: Total: All usual residents": "3107494",
+     "Religion: No religion": "1446398",
+     "Religion: Christian": "1354773",
+     "Religion: Buddhist": "10075",
+     "Religion: Hindu": "12242",
+     "Religion: Jewish": "2044",
+     "Religion: Muslim": "66947",
+     "Religion: Sikh": "4048",
+     "Religion: Other religion": "15926",
+     "Religion: Not answered": "195041"
+    }
+   ],
+   "limit": "All Christians are one column: no churches. The same pack holds regions and small areas.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/census/england-wales-2021-ts030.zip",
+   "inside": "census2021-ts030-ctry.csv",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-west2.jsonl",
+   "licence": "Open Government Licence v3.0",
+   "licence_class": "ogl"
+  },
+  {
+   "dataset": "Scotland's Census 2022, data for figure 2",
+   "country": "Scotland",
+   "year": [
+    2011,
+    2022
+   ],
+   "field": "sheet \"Figure 2\", column Percentage (%)",
+   "values": [
+    {
+     "year": "2022",
+     "religion": "No religion",
+     "percent": 51.12
+    },
+    {
+     "year": "2022",
+     "religion": "Church of Scotland",
+     "percent": 20.36
+    },
+    {
+     "year": "2022",
+     "religion": "Roman Catholic",
+     "percent": 13.3
+    },
+    {
+     "year": "2022",
+     "religion": "Other Christian",
+     "percent": 5.13
+    },
+    {
+     "year": "2022",
+     "religion": "Muslim",
+     "percent": 2.2
+    },
+    {
+     "year": "2022",
+     "religion": "Hindu",
+     "percent": 0.55
+    },
+    {
+     "year": "2022",
+     "religion": "Buddhist",
+     "percent": 0.28
+    },
+    {
+     "year": "2022",
+     "religion": "Sikh",
+     "percent": 0.2
+    },
+    {
+     "year": "2022",
+     "religion": "Jewish",
+     "percent": 0.11
+    },
+    {
+     "year": "2022",
+     "religion": "Pagan",
+     "percent": 0.35
+    },
+    {
+     "year": "2022",
+     "religion": "Another religion",
+     "percent": 0.23
+    },
+    {
+     "year": "2022",
+     "religion": "Not stated",
+     "percent": 6.16
+    },
+    {
+     "year": "2011",
+     "religion": "No religion",
+     "percent": 36.66
+    },
+    {
+     "year": "2011",
+     "religion": "Church of Scotland",
+     "percent": 32.44
+    },
+    {
+     "year": "2011",
+     "religion": "Roman Catholic",
+     "percent": 15.88
+    },
+    {
+     "year": "2011",
+     "religion": "Other Christian",
+     "percent": 5.5
+    },
+    {
+     "year": "2011",
+     "religion": "Muslim",
+     "percent": 1.45
+    },
+    {
+     "year": "2011",
+     "religion": "Hindu",
+     "percent": 0.31
+    },
+    {
+     "year": "2011",
+     "religion": "Buddhist",
+     "percent": 0.24
+    },
+    {
+     "year": "2011",
+     "religion": "Sikh",
+     "percent": 0.17
+    },
+    {
+     "year": "2011",
+     "religion": "Jewish",
+     "percent": 0.11
+    },
+    {
+     "year": "2011",
+     "religion": "Pagan",
+     "percent": null
+    },
+    {
+     "year": "2011",
+     "religion": "Another religion",
+     "percent": 0.29
+    },
+    {
+     "year": "2011",
+     "religion": "Not stated",
+     "percent": 6.95
+    }
+   ],
+   "limit": "Percentages only in this file.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/datasets/census/scotland-2022-religion-charts.xlsx",
+   "inside": "xl/worksheets/sheet5.xml (Figure 2)",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-west2.jsonl",
+   "licence": "Open Government Licence v3.0",
+   "licence_class": "ogl"
+  },
+  {
+   "dataset": "Catholic Church Statistics 2026, Fides News Agency (Luca Mainoldi), from the Church's Book of Statistics",
+   "country": "world, by continent",
+   "year": 2024,
+   "field": "table \"World population/Catholics\", PDF leaf 6",
+   "values": {
+    "Africa": 288312000,
+    "America": 678869000,
+    "Asia": 156166000,
+    "Europe": 287240000,
+    "Oceania": 11557000,
+    "TOTAL": 1422144000
+   },
+   "world_population_in_the_same_table": 7995573000,
+   "percentage_in_table": "17,8%",
+   "quotation": {
+    "quote": "To June 30, 2024, Catholics in the world numbered 1.422.144.000 units",
+    "pdf_leaf": 3
+   },
+   "limit": "The Catholic Church counting its own baptised members. It is not a figure for all Christians.",
+   "doubt": "Leaf 3 says the numbers of baptised Catholics \"are updated to December 31, 2024\"; the table and the sentence say June 30, 2024. Write \"2024\".",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/fides/catholic-church-statistics-2026.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-west2.jsonl",
+   "licence": "CC BY 4.0",
+   "licence_class": "cc-by"
+  },
+  {
+   "dataset": "Religious Bodies 1916, Part II, Separate Denominations",
+   "country": "United States",
+   "year": 1916,
+   "field": "one chapter for each denomination: history, doctrine, polity, work, tables by state",
+   "example": {
+    "quote": "15 organizations, with 748 members.",
+    "about": "Jacobite Church (Assyrian), first reported in 1916 (name of the time)",
+    "printed_page": "319",
+    "pdf_leaf": 319
+   },
+   "limit": "Historical only: it cannot support a sentence about today. Part I and the two volumes of 1906 are on the drive and were not opened.",
+   "source_path": "/Volumes/LaCie/christianity-museum-raw/reports/us-religious-bodies/1916-religious-bodies-part-2.pdf",
+   "manifest_file": "/Volumes/LaCie/christianity-museum-raw/manifests/harvest_manifest-chr-census.jsonl",
+   "licence": "us-gov public domain (US Census Bureau, 1919; archives.gov/global-pages/privacy.html)",
+   "licence_class": "pd"
+  }
+ ]
+}
