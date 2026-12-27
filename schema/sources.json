@@ -96,6 +96,412 @@
    "lic": "cc0",
    "url": "https://github.com/amado2k5/christianity-museum",
    "publisher": "Side by Side"
+  },
+  {
+   "id": "source/geonames",
+   "kind": "gazetteer",
+   "label": "GeoNames",
+   "desc": "A gazetteer of the places of the world; the daily extract of 26 December 2026",
+   "lic": "cc-by",
+   "url": "https://download.geonames.org/export/dump/",
+   "publisher": "GeoNames"
+  },
+  {
+   "id": "source/african-missionary-heroes",
+   "kind": "book",
+   "label": "H. K. W. Kumm, African Missionary Heroes and Heroines",
+   "lic": "pd",
+   "url": "https://archive.org/details/africanmissiona00kummgoog",
+   "publisher": "Macmillan, New York, 1917"
+  },
+  {
+   "id": "source/armstrong-melanesian-mission",
+   "kind": "book",
+   "label": "E. S. Armstrong, The History of the Melanesian Mission",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofmelanes00arms",
+   "publisher": "Isbister, London, 1900"
+  },
+  {
+   "id": "source/baptist-encyclopaedia",
+   "kind": "encyclopedia",
+   "label": "William Cathcart (editor), The Baptist Encyclopaedia, volume 1 of the work",
+   "lic": "pd",
+   "url": "https://archive.org/details/baptistencyclope01cathuoft",
+   "publisher": "Louis H. Everts, Philadelphia, 1881"
+  },
+  {
+   "id": "source/baptist-women-in-orissa",
+   "kind": "article",
+   "label": "Ian Randall, General Baptist Women in Orissa, India: Initiatives in Female Education, 1860s–1880s",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/15/4/450/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/basel-mission-gold-coast",
+   "kind": "book",
+   "label": "Otto Schott, The Basel Mission on the Gold-Coast, Western Africa, on the 1st January, 1879",
+   "lic": "pd",
+   "url": "https://archive.org/details/baselmissionongo00scho",
+   "publisher": "1879"
+  },
+  {
+   "id": "source/brief-history-of-missions",
+   "kind": "book",
+   "label": "A Brief History of Missionary Enterprise: lecture memoranda",
+   "lic": "pd",
+   "url": "https://archive.org/details/briefhistoryofmi00worl",
+   "publisher": "World Missionary Conference, Edinburgh, 1910"
+  },
+  {
+   "id": "source/butler-coptic-churches",
+   "kind": "book",
+   "label": "Alfred J. Butler, The Ancient Coptic Churches of Egypt, volume 1 of the work",
+   "lic": "pd",
+   "url": "https://archive.org/details/ancientcopticchu01butliala",
+   "publisher": "Clarendon Press, Oxford, 1884"
+  },
+  {
+   "id": "source/catholic-encyclopedia",
+   "kind": "encyclopedia",
+   "label": "The Catholic Encyclopedia, 1907 to 1922",
+   "url": "https://archive.org/details/catholicencyclop01herbuoft",
+   "desc": "A Catholic work: it tells other churches as Catholics saw them then",
+   "lic": "pd",
+   "publisher": "Robert Appleton Company, New York"
+  },
+  {
+   "id": "source/christ-apostolic-prayer-mountains",
+   "kind": "article",
+   "label": "Enoch Olujide Gbadegesin and Elizabeth Ayoola Adeyemi-Adejolu, Women and the Exclusionary Practices of the Christ Apostolic Church Prayer Mountains",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/13/12/1205/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/church-of-makuria",
+   "kind": "article",
+   "label": "Short history of the Church of Makuria (mid-6th–early 12th century)",
+   "lic": "cc-by",
+   "url": "https://pam-journal.pl/issues/27-vol-27-issue-1-regular-issue/short-history-of-the-church-of-makuria-mid-6th-early-12th-century/pdf/019cd9b2-276f-72be-9617-4f3712648eca",
+   "publisher": "Polish Archaeology in the Mediterranean 27/1"
+  },
+  {
+   "id": "source/dictionary-of-hymnology",
+   "kind": "encyclopedia",
+   "label": "John Julian (editor), A Dictionary of Hymnology",
+   "lic": "pd",
+   "url": "https://archive.org/details/bub_gb_I-0sAAAAYAAJ",
+   "publisher": "Charles Scribner’s Sons, New York, 1892"
+  },
+  {
+   "id": "source/du-bois-negro-church",
+   "kind": "book",
+   "label": "W. E. B. Du Bois (editor), The Negro Church",
+   "lic": "pd",
+   "url": "https://archive.org/details/negrochurchrepor00dubo",
+   "publisher": "Atlanta University Press, 1903"
+  },
+  {
+   "id": "source/dyson-samoan-methodism",
+   "kind": "book",
+   "label": "Martin Dyson, My Story of Samoan Methodism",
+   "lic": "pd",
+   "url": "https://archive.org/details/mystorysamoanme00dysogoog",
+   "publisher": "Melbourne, 1875"
+  },
+  {
+   "id": "source/eritrean-orthodox-berlin",
+   "kind": "article",
+   "label": "Susanna Trotta, Service Provision as Part of Religious Life in an Eritrean Orthodox Community in Berlin, Germany",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/15/12/1471/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/farmer-tonga",
+   "kind": "book",
+   "label": "Sarah S. Farmer, Tonga and the Friendly Islands",
+   "lic": "pd",
+   "url": "https://archive.org/details/tongafriendlyisl00farm",
+   "publisher": "Hamilton, Adams, 1855"
+  },
+  {
+   "id": "source/fifteen-years-among-the-top-knots",
+   "kind": "book",
+   "label": "Lillias H. Underwood, Fifteen Years among the Top-Knots, or Life in Korea",
+   "lic": "pd",
+   "url": "https://archive.org/details/fifteenyearsamon1908unde",
+   "publisher": "American Tract Society, New York, 1908"
+  },
+  {
+   "id": "source/fortescue-orthodox-eastern-church",
+   "kind": "book",
+   "label": "Adrian Fortescue, The Orthodox Eastern Church, second edition",
+   "desc": "By a Catholic priest",
+   "lic": "pd",
+   "url": "https://archive.org/details/orthodoxeasternc00fortuoft",
+   "publisher": "Catholic Truth Society, London, 1908"
+  },
+  {
+   "id": "source/gift-of-tongues-1909",
+   "kind": "article",
+   "label": "Frederick G. Henke, The Gift of Tongues and Related Phenomena at the Present Day",
+   "lic": "pd",
+   "url": "https://archive.org/details/jstor-3155190",
+   "publisher": "The American Journal of Theology, 1909"
+  },
+  {
+   "id": "source/hill-diatessaron",
+   "kind": "book",
+   "label": "J. Hamlyn Hill, A Dissertation on the Gospel Commentary of S. Ephraem the Syrian",
+   "lic": "pd",
+   "url": "https://archive.org/details/adissertationont00hilluoft",
+   "publisher": "T. & T. Clark, Edinburgh, 1896"
+  },
+  {
+   "id": "source/hkbp-architecture",
+   "kind": "article",
+   "label": "Fitry Hanna Hutagalung, Arsitektur Gereja yang Kontekstual (on the churches of the HKBP, in Indonesian)",
+   "lic": "cc-by-sa",
+   "url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/1355/463",
+   "publisher": "Dunamis 9, no. 1, 2024"
+  },
+  {
+   "id": "source/iglesia-ni-cristo-in-greece",
+   "kind": "article",
+   "label": "Pinelopi Topali, Silent Bodies in Religion and Work: Migrant Filipinas and the Construction of Relational Power",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/4/4/621/pdf",
+   "publisher": "Religions 4, 2013"
+  },
+  {
+   "id": "source/kimbanguist-europe",
+   "kind": "article",
+   "label": "Ana Paula Poll, Do Congo ao Coração da Europa, outros discursos para antigas diferenças raciais (in Portuguese)",
+   "lic": "cc-by",
+   "url": "https://www.scielo.br/j/sant/a/TM5cwyjNstq8fjjn5GXBTvc/?lang=pt&format=pdf",
+   "publisher": "SciELO, 2021"
+  },
+  {
+   "id": "source/kirishitan-villages",
+   "kind": "article",
+   "label": "Tinka Delakorda Kawashima, The Authenticity of the Hidden Christians’ Villages in Nagasaki",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2071-1050/13/8/4387/pdf",
+   "publisher": "Sustainability (MDPI)"
+  },
+  {
+   "id": "source/knanaya-christians",
+   "kind": "article",
+   "label": "Sinu Rose, Endogamy and Religious Boundaries in a Transnational Context: The Case of Knanaya Christians in North America",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/16/10/1242/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/lovedale-institution",
+   "kind": "book",
+   "label": "James Stewart, Lovedale Missionary Institution, South Africa",
+   "lic": "pd",
+   "url": "https://archive.org/details/lovedalemissiona00stew",
+   "publisher": "1894"
+  },
+  {
+   "id": "source/mekane-yesus-pastor-or-prophet",
+   "kind": "book",
+   "label": "Teshome Amenu and Tomas Sundnes Drønen, Pastor or Prophet? Leadership and Pentecostalisation in Ethiopia",
+   "lic": "cc-by",
+   "url": "https://zenodo.org/api/records/24915501/files/124f8fee-4901-46f4-938b-740c81410e30_book.pdf/content",
+   "publisher": "UJ Press, Johannesburg"
+  },
+  {
+   "id": "source/moravian-history-de-schweinitz",
+   "kind": "book",
+   "label": "Edmund de Schweinitz, The History of the Church known as the Unitas Fratrum, second edition",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofchurchk00desc",
+   "publisher": "Moravian Publication Concern, Bethlehem, Pennsylvania, 1901"
+  },
+  {
+   "id": "source/moravian-liturgy-and-hymns",
+   "kind": "book",
+   "label": "Liturgy and Hymns of the Moravian Church or Unitas Fratrum",
+   "lic": "pd",
+   "url": "https://archive.org/details/liturgyandhymns00unknuoft",
+   "publisher": "Moravian Church, 1908"
+  },
+  {
+   "id": "source/moravian-manual",
+   "kind": "book",
+   "label": "Edmund de Schweinitz, The Moravian Manual, second edition",
+   "lic": "pd",
+   "url": "https://archive.org/details/moravianmanualco00desc_0",
+   "publisher": "Moravian Publication Office, Bethlehem, 1869"
+  },
+  {
+   "id": "source/mozarabic-toledo",
+   "kind": "article",
+   "label": "Nathan P. Chase, Crisis, Liturgy, and Communal Identity: The Celebration of the Hispano-Mozarabic Rite in Toledo, Spain",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/13/3/216/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/ormanian-church-of-armenia",
+   "kind": "book",
+   "label": "Malachia Ormanian, The Church of Armenia",
+   "desc": "By a former Armenian patriarch of Constantinople",
+   "lic": "pd",
+   "url": "https://archive.org/details/thechurchofarmen00ormauoft",
+   "publisher": "A. R. Mowbray, London, 1912"
+  },
+  {
+   "id": "source/payne-history-of-the-ame-church",
+   "kind": "book",
+   "label": "Daniel A. Payne, History of the African Methodist Episcopal Church",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofafrican00payn",
+   "publisher": "A.M.E. Sunday-School Union, Nashville, 1891"
+  },
+  {
+   "id": "source/pentecostal-magazines-chile",
+   "kind": "article",
+   "label": "Luis Orellana and others, Las revistas pentecostales en Chile como objeto sociohistórico, 1909–1932 (in Spanish)",
+   "lic": "cc-by",
+   "url": "https://www.scielo.cl/scielo.php?pid=S0718-47272024000100213&script=sci_arttext",
+   "publisher": "2024"
+  },
+  {
+   "id": "source/pilgrims-text-society",
+   "kind": "book",
+   "label": "The Library of the Palestine Pilgrims’ Text Society, volume 3 of the work",
+   "lic": "pd",
+   "url": "https://archive.org/details/libraryofpalesti03paleuoft",
+   "publisher": "Palestine Pilgrims’ Text Society, 1896"
+  },
+  {
+   "id": "source/portal-uganda-1893",
+   "kind": "book",
+   "label": "Gerald Portal, The British Mission to Uganda in 1893",
+   "lic": "pd",
+   "url": "https://archive.org/details/britishmissionto00portuoft",
+   "publisher": "Edward Arnold, London, 1894"
+  },
+  {
+   "id": "source/religious-freedom-report-2023",
+   "kind": "reference",
+   "label": "2023 Report on International Religious Freedom",
+   "desc": "A government report. It names religious groups and gives estimates of their size, country by country",
+   "lic": "pd",
+   "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/",
+   "publisher": "United States Department of State"
+  },
+  {
+   "id": "source/roberts-history-of-the-church",
+   "kind": "book",
+   "label": "History of the Church of Jesus Christ of Latter-day Saints, vol. 2, introduction and notes by B. H. Roberts",
+   "lic": "pd",
+   "url": "https://archive.org/details/historyofchurcho02robe",
+   "publisher": "Published by the church, Salt Lake City, 1904"
+  },
+  {
+   "id": "source/saeki-nestorian-monument",
+   "kind": "book",
+   "label": "P. Y. Saeki, The Nestorian Monument in China",
+   "lic": "pd",
+   "url": "https://archive.org/details/nestorianmove00saekuoft",
+   "publisher": "S.P.C.K., London, 1916"
+  },
+  {
+   "id": "source/saints-in-the-slavic-world",
+   "kind": "book",
+   "label": "Saints in the Slavic Christian World, edited by Emil Hilton Saggau, Wawrzyniec Kowalski and Mihai Dragnea",
+   "lic": "cc-by",
+   "url": "https://www.peterlang.com/free_download?document_id=1400384&product_form=ebook&publication_type=pdf",
+   "publisher": "Peter Lang"
+  },
+  {
+   "id": "source/semirechye-epitaphs",
+   "kind": "article",
+   "label": "Philip Slavin, A rise and fall of a Chaghadaid community: demographic growth and crisis in late-medieval Semirech’ye, circa 1248–1345",
+   "lic": "cc-by",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/328726EC789C13B91E33C8587298B899/S135618632200044Xa.pdf/div-class-title-a-rise-and-fall-of-a-chaghadaid-community-demographic-growth-and-crisis-in-late-medieval-semirech-ye-zhetysu-em-class-italic-circa-em-1248-1345-div.pdf",
+   "publisher": "Journal of the Royal Asiatic Society 33, 2023"
+  },
+  {
+   "id": "source/seven-ecumenical-councils",
+   "kind": "book",
+   "label": "The Seven Ecumenical Councils of the Undivided Church, edited by Henry R. Percival",
+   "lic": "pd",
+   "url": "https://archive.org/details/selectlibraryofn14scha",
+   "publisher": "Nicene and Post-Nicene Fathers, second series, vol. 14"
+  },
+  {
+   "id": "source/shembe-hymns",
+   "kind": "article",
+   "label": "Nkosinathi Sithole, Beyond African nationalism: Isaiah Shembe’s hymns and African literature",
+   "lic": "cc-by",
+   "url": "https://literator.org.za/index.php/literator/article/download/1069/1582",
+   "publisher": "Literator"
+  },
+  {
+   "id": "source/subbotin-belokrinitsa",
+   "kind": "book",
+   "label": "N. I. Subbotin, Istoriya Belokrinitskoi ierarkhii (History of the Belokrinitsa hierarchy), vol. 1, in Russian",
+   "desc": "By a writer of the Russian state church, an opponent of the Old Believers",
+   "lic": "pd",
+   "url": "https://archive.org/details/istoriabielokri00subbgoog",
+   "publisher": "Moscow, 1874"
+  },
+  {
+   "id": "source/ugcc-diaspora",
+   "kind": "article",
+   "label": "Anatolii Babynskyi, The Quest for Unity and Autonomy: The Ukrainian Greek Catholic Church in the Diaspora",
+   "lic": "cc-by",
+   "url": "https://www.mdpi.com/2077-1444/16/4/518/pdf",
+   "publisher": "Religions (MDPI)"
+  },
+  {
+   "id": "source/underwood-of-korea",
+   "kind": "book",
+   "label": "Lillias H. Underwood, Underwood of Korea",
+   "lic": "pd",
+   "url": "https://archive.org/details/underwoodofkorea00unde",
+   "publisher": "Fleming H. Revell, New York, 1918"
+  },
+  {
+   "id": "source/waldensian-church-in-piedmont",
+   "kind": "book",
+   "label": "Jane Louisa Willyams, The Waldensian Church in the Valleys of Piedmont",
+   "lic": "pd",
+   "url": "https://archive.org/details/thewaldensianchu00willuoft",
+   "publisher": "Religious Tract Society, 1878"
+  },
+  {
+   "id": "source/watt-town-pilgrimage",
+   "kind": "article",
+   "label": "David Brown, Cultural Interruption and the 2003 UNESCO Convention: The Case of the Pilgrimage to Watt Town, St. Ann (Jamaica)",
+   "lic": "cc-by",
+   "url": "https://antropologiaeteatro.unibo.it/article/download/23577/20420",
+   "publisher": "Antropologia e Teatro"
+  },
+  {
+   "id": "source/white-great-controversy",
+   "kind": "book",
+   "label": "Ellen G. White, The Great Controversy",
+   "lic": "pd",
+   "url": "https://archive.org/details/greatcontroversy00whitrich",
+   "publisher": "Pacific Press, 1888"
+  },
+  {
+   "id": "source/zionism-and-scripture",
+   "kind": "article",
+   "label": "African Zionism and its contribution to African Christianity in South Africa",
+   "lic": "cc-by",
+   "url": "https://www.scielo.org.za/j/scriptur/a/ztdFthvM9Ph7ZT4vkSdXjxx/?lang=en",
+   "publisher": "Scriptura"
   }
  ]
 }

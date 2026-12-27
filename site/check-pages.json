@@ -18,7 +18,8 @@
   "sounds": "/sounds/",
   "about": "/about/",
   "method": "/about/method/",
-  "search": "/search/"
+  "search": "/search/",
+  "connections": "/churches/christianity/i-related-to/"
  },
  "also": [
   "/about/support/"
