@@ -19,6 +19,8 @@ The counts were read on 27 December 2026 from the manifests.
 | Truth and reconciliation, boarding schools | official reports of Canada and the United States | 15 files | terms of each government |
 | Abuse inquiries | Australia (CC BY 4.0), New Zealand and Ireland (cite only), South Africa's Truth Commission on the churches (cite only) | saved by hand in a browser | see each line |
 | Articles | thin and Eastern churches | 62 files | CC BY and CC BY-SA; 12 of AOSIS: read and cite only, no text mining |
+| [GregoBase](https://gregobase.selapa.net/) | Latin Gregorian chant: scores, sources and tags | 20,994 chants, 72 sources | CC0 |
+| Church calendars | calendars and rules of the Armenian, Assyrian, Coptic, Syriac Orthodox and three Indian churches; the Aleppo statement on a common Easter | 14 files | cite only |
 | [DOAJ](https://doaj.org/) | records of open articles with abstracts | 6,115 | CC0 for the records; the article's own licence is read before use |
 | Wikidata | churches, people, orders, feasts, councils | in 111 packed files | CC0 |
 | The Met, Cleveland, National Gallery of Art | pictures of objects | 1,504 looked at, 1,338 to use | CC0 |
@@ -51,7 +53,8 @@ Waiting for its turn: a list of pictures on Wikimedia Commons, above all for Eth
 | African Instituted Churches in their own words before 1931 | the Internet Archive has nothing. Statements of four such churches are saved, cite only |
 | a first-hand paper of the Azusa Street revival; Iglesia ni Cristo | the Internet Archive, two source lists |
 | the Ancient Church of the East, Ethiopian and Eritrean Catholics, the Serbian and Czech Orthodox: an inside source | the Eastern source list |
-| chant that may be reused | the Eastern source list |
+| chant of the Eastern churches that may be reused | the Eastern source list; the Latin chant is held |
+| the Ethiopian and Eritrean churches' own calendar; which Orthodox church keeps which calendar | a web search: its results contradict each other, so nothing was taken |
 | museum objects of Armenia, Georgia, South India, Ethiopia and Southeast Asia | five museum catalogues: nine or fewer from each |
 | founding years of churches | a first table from open leads only, not checked for every church |
 
