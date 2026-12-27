@@ -37,6 +37,7 @@ ${said('witness', 'a person who was there', html`<p>What a person who lived thro
 ${said('record', 'a named record or report', html`<p>What a record, a census or a commission states. Established crimes are stated as facts.</p>`)}`)}
 ${row(html`Sacred texts`, html`<p>No verse on these pages was typed, completed or corrected from memory. Each was copied by a program from a named edition, and the column head names the edition and its licence. A translation names its translator where the file does.</p>`)}
 ${row(html`Pictures`, html`<p>A picture stands with its maker, its licence and, for an object, its holder. Each picture was looked at before use. A picture of a holy figure is shown only with a note, never on the first screen and never in a link preview.</p>`)}
+${row(html`Write to us`, html`<p><a href="mailto:christianity@islam.museum">christianity@islam.museum</a></p>`)}
 ${row(html`Not yet here`, html`<ul class="plain">
 <li>${ph('numbers', 'we have no world figure for all Christians in a usable table; for a few countries we have national tables')}</li>
 <li>${ph('the churches’ own voices', 'no file we hold states in a church’s own words which councils it receives')}</li>

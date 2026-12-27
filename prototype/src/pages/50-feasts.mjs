@@ -12,8 +12,8 @@ ${row(html`In this prototype<small>1 feast</small>`, html`<ul class="ways">
 <li><span class="k">To come</span><p>${ph('Easter, Pascha', 'no table of its dates is on file')}</p></li>
 <li><span class="k">To come</span><p>${ph('the year of each church', 'we have no Coptic, Ethiopian or Armenian church calendar yet')}</p></li>
 </ul>`)}
-${row(html`Sound<small>nothing to hear yet</small>`, html`<h2>The sound of prayer</h2>
-<p>We found one recording of a church at prayer. We could not find out whether those who sing in it had agreed to its open licence. So it is not here.</p>
+${row(html`Sound`, html`<h2>The sound of prayer</h2>
+<p>We found one recording of a church at prayer. It is not kept here. The <a href="/sounds/">sounds library</a> says where you can hear it.</p>
 <p>${ph('chant of the Ethiopian, Coptic, Byzantine, Armenian, East Syriac and Indian churches', 'we have no recording whose singers have clearly agreed')}</p>`)}`;
 
   // ---------- Epiphany ----------
