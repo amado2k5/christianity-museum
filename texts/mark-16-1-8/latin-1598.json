@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "id": "latin-1598",
+ "lang": "la",
+ "dir": "ltr",
+ "edition": "Clementine Vulgate, 1598",
+ "translator": "Jerome (as stated)",
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/clementine-vulgate",
+ "url": "https://ebible.org/details.php?id=latVUC",
+ "from": {
+  "file": "texts/mark-16-1-8.json",
+  "version": 1
+ },
+ "hash": "e0f3c7ff38deb47bf44243ee13f4f224582b29563b0709630a7d7e52b0cde414",
+ "lines": [
+  [
+   "16:1",
+   "Et cum transisset sabbatum, Maria Magdalene, et Maria Jacobi, et Salome emerunt aromata ut venientes ungerent Jesum."
+  ],
+  [
+   "16:2",
+   "Et valde mane una sabbatorum, veniunt ad monumentum, orto jam sole."
+  ],
+  [
+   "16:3",
+   "Et dicebant ad invicem: Quis revolvet nobis lapidem ab ostio monumenti?"
+  ],
+  [
+   "16:4",
+   "Et respicientes viderunt revolutum lapidem. Erat quippe magnus valde."
+  ],
+  [
+   "16:5",
+   "Et introëuntes in monumentum viderunt juvenem sedentem in dextris, coopertum stola candida, et obstupuerunt."
+  ],
+  [
+   "16:6",
+   "Qui dicit illis: Nolite expavescere: Jesum quæritis Nazarenum, crucifixum: surrexit, non est hic, ecce locus ubi posuerunt eum."
+  ],
+  [
+   "16:7",
+   "Sed ite, dicite discipulis ejus, et Petro, quia præcedit vos in Galilæam: ibi eum videbitis, sicut dixit vobis."
+  ],
+  [
+   "16:8",
+   "At illæ exeuntes, fugerunt de monumento: invaserat enim eas tremor et pavor: et nemini quidquam dixerunt: timebant enim."
+  ]
+ ]
+}

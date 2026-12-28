@@ -57,6 +57,403 @@
     "Copied by a program. No reader of these languages has checked a text.",
     "The Greek is shown without the signs that point to the notes of its edition."
    ]
+  },
+  {
+   "passage": "passage/matthew-6-9-13",
+   "file": "texts/matthew-6-9-13.json",
+   "versions": [
+    {
+     "id": "greek-sbl",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/sblgnt",
+     "note": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License"
+    },
+    {
+     "id": "latin-1598",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/clementine-vulgate",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "syriac-1905",
+     "version": 2,
+     "lic": "cc-by",
+     "source": "source/peshitta-1905",
+     "note": "CC BY 4.0 (statement in the file)"
+    },
+    {
+     "id": "coptic-bohairic",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/coptic-new-testament",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "arabic-van-dyck",
+     "version": 4,
+     "lic": "pd",
+     "source": "source/van-dyck",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "russian-synodal",
+     "version": 5,
+     "lic": "pd",
+     "source": "source/russian-synodal-bible",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "korean-1910",
+     "version": 6,
+     "lic": "pd",
+     "source": "source/korean-bible-1910",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "hawaiian-1868",
+     "version": 7,
+     "lic": "pd",
+     "source": "source/hawaiian-bible-1868",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "tongan-west",
+     "version": 8,
+     "lic": "pd",
+     "source": "source/tongan-bible",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "english-web",
+     "version": 9,
+     "lic": "pd",
+     "source": "source/world-english-bible",
+     "note": "public domain (statement of eBible.org)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "greek-sbl",
+      "latin-1598",
+      "syriac-1905",
+      "coptic-bohairic",
+      "arabic-van-dyck",
+      "russian-synodal",
+      "korean-1910",
+      "hawaiian-1868",
+      "tongan-west",
+      "english-web"
+     ],
+     "why": "Each of the 10 editions prints the numbers 9 to 13 of chapter 6 beside these words. They are matched by verse, never word by word.",
+     "source": "source/world-english-bible"
+    }
+   ],
+   "notes": [
+    "Copied by a program. No reader of these languages has checked a text.",
+    "The Greek is shown without the signs that point to the notes of its edition."
+   ]
+  },
+  {
+   "passage": "passage/luke-2-1-14",
+   "file": "texts/luke-2-1-14.json",
+   "versions": [
+    {
+     "id": "greek-sbl",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/sblgnt",
+     "note": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License"
+    },
+    {
+     "id": "latin-1598",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/clementine-vulgate",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "syriac-1905",
+     "version": 2,
+     "lic": "cc-by",
+     "source": "source/peshitta-1905",
+     "note": "CC BY 4.0 (statement in the file)"
+    },
+    {
+     "id": "coptic-bohairic",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/coptic-new-testament",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "english-web",
+     "version": 4,
+     "lic": "pd",
+     "source": "source/world-english-bible",
+     "note": "public domain (statement of eBible.org)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "greek-sbl",
+      "latin-1598",
+      "syriac-1905",
+      "coptic-bohairic",
+      "english-web"
+     ],
+     "why": "Each of the 5 editions prints the numbers 1 to 14 of chapter 2 beside these words. They are matched by verse, never word by word.",
+     "source": "source/world-english-bible"
+    }
+   ],
+   "notes": [
+    "Copied by a program. No reader of these languages has checked a text.",
+    "The Greek is shown without the signs that point to the notes of its edition."
+   ]
+  },
+  {
+   "passage": "passage/mark-16-1-8",
+   "file": "texts/mark-16-1-8.json",
+   "versions": [
+    {
+     "id": "greek-sbl",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/sblgnt",
+     "note": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License"
+    },
+    {
+     "id": "latin-1598",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/clementine-vulgate",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "syriac-1905",
+     "version": 2,
+     "lic": "cc-by",
+     "source": "source/peshitta-1905",
+     "note": "CC BY 4.0 (statement in the file)"
+    },
+    {
+     "id": "arabic-van-dyck",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/van-dyck",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "english-web",
+     "version": 4,
+     "lic": "pd",
+     "source": "source/world-english-bible",
+     "note": "public domain (statement of eBible.org)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "greek-sbl",
+      "latin-1598",
+      "syriac-1905",
+      "arabic-van-dyck",
+      "english-web"
+     ],
+     "why": "Each of the 5 editions prints the numbers 1 to 8 of chapter 16 beside these words. They are matched by verse, never word by word.",
+     "source": "source/world-english-bible"
+    }
+   ],
+   "notes": [
+    "Copied by a program. No reader of these languages has checked a text.",
+    "The Greek is shown without the signs that point to the notes of its edition."
+   ]
+  },
+  {
+   "passage": "passage/acts-2-1-11",
+   "file": "texts/acts-2-1-11.json",
+   "versions": [
+    {
+     "id": "greek-sbl",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/sblgnt",
+     "note": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License"
+    },
+    {
+     "id": "latin-1598",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/clementine-vulgate",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "russian-synodal",
+     "version": 2,
+     "lic": "pd",
+     "source": "source/russian-synodal-bible",
+     "note": "public domain (statement of eBible.org)"
+    },
+    {
+     "id": "english-web",
+     "version": 3,
+     "lic": "pd",
+     "source": "source/world-english-bible",
+     "note": "public domain (statement of eBible.org)"
+    }
+   ],
+   "aligned": [
+    {
+     "versions": [
+      "greek-sbl",
+      "latin-1598",
+      "russian-synodal",
+      "english-web"
+     ],
+     "why": "Each of the 4 editions prints the numbers 1 to 11 of chapter 2 beside these words. They are matched by verse, never word by word.",
+     "source": "source/world-english-bible"
+    }
+   ],
+   "notes": [
+    "Copied by a program. No reader of these languages has checked a text.",
+    "The Greek is shown without the signs that point to the notes of its edition."
+   ]
+  },
+  {
+   "passage": "passage/nicene-creed",
+   "file": "texts/nicene-creed.json",
+   "versions": [
+    {
+     "id": "english-percival",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/seven-ecumenical-councils",
+     "note": "public domain (published before 1931)"
+    },
+    {
+     "id": "english-western",
+     "version": 1,
+     "lic": "pd",
+     "source": "source/creeds-json",
+     "note": "Public Domain (statement of the file)"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "The first text is the creed as the council of 381 gave it. The second is the western text: it says that the Spirit proceeds from the Father \"and the Son\".",
+    "The two texts are not matched line by line. The numbers are made by this museum.",
+    "The first text was read by a machine from a printed book; the signs of its notes are left out."
+   ]
+  },
+  {
+   "passage": "passage/didache-9",
+   "file": "texts/didache-9.json",
+   "versions": [
+    {
+     "id": "greek-lake",
+     "version": 0,
+     "lic": "cc-by-sa",
+     "source": "source/first1kgreek-didache",
+     "note": "CC BY-SA 4.0 (statement in the file)"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "The notes of the editor are left out. The file writes the raised point of Greek as a colon.",
+    "No translation with an open licence is on file yet."
+   ]
+  },
+  {
+   "passage": "passage/ephrem-nativity-1-1-8",
+   "file": "texts/ephrem-nativity-1-1-8.json",
+   "versions": [
+    {
+     "id": "syriac-beck",
+     "version": 0,
+     "lic": "cc-by",
+     "source": "source/ephrem-nativity",
+     "note": "CC BY 4.0 (statement in the file)"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "The answer of the choir, which the edition prints in brackets after the first stanza, is left out.",
+    "No translation with an open licence is on file yet."
+   ]
+  },
+  {
+   "passage": "passage/lenten-prayer-of-ephrem",
+   "file": "texts/lenten-prayer-of-ephrem.json",
+   "versions": [
+    {
+     "id": "slavonic-1915",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/lenten-triodion-1915",
+     "note": "public domain: the edition is of 1915; the pack of the transcription is under the MIT licence"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "The book gives the prayer the name of Ephrem the Syrian.",
+    "The numbers are made by this museum."
+   ]
+  },
+  {
+   "passage": "passage/french-confession-1-4",
+   "file": "texts/french-confession-1-4.json",
+   "versions": [
+    {
+     "id": "english-butler",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/creeds-json",
+     "note": "Public Domain (statement of the file)"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "Article 3, the list of the books of the Bible, is left out here."
+   ]
+  },
+  {
+   "passage": "passage/michael-row-9-13",
+   "file": "texts/michael-row-9-13.json",
+   "versions": [
+    {
+     "id": "english-1867",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/slave-songs-1867",
+     "note": "public domain (published before 1931)"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "The words are written as the collectors of 1867 heard and spelled them. After each line people sang \"Hallelujah\".",
+    "The text was read by a machine and compared with the picture of page 23 by an AI model."
+   ]
+  },
+  {
+   "passage": "passage/moravian-easter-litany",
+   "file": "texts/moravian-easter-litany.json",
+   "versions": [
+    {
+     "id": "english-1908",
+     "version": 0,
+     "lic": "pd",
+     "source": "source/moravian-liturgy-and-hymns",
+     "note": "public domain (published before 1931)"
+    }
+   ],
+   "notes": [
+    "Copied by a program.",
+    "The numbers are made by this museum.",
+    "The text was read by a machine and compared with the picture of page xxxii by an AI model."
+   ]
   }
  ]
 }

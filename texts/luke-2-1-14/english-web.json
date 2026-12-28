@@ -1,0 +1,75 @@
+{
+ "v": 1,
+ "id": "english-web",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "World English Bible Classic",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/world-english-bible",
+ "url": "https://ebible.org/details.php?id=eng-web",
+ "from": {
+  "file": "texts/luke-2-1-14.json",
+  "version": 4
+ },
+ "hash": "fee4b8f8d8e081ea1eba7fe6a440592fe00de8925582dd19a31e99dce00de0ac",
+ "lines": [
+  [
+   "2:1",
+   "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled."
+  ],
+  [
+   "2:2",
+   "This was the first enrollment made when Quirinius was governor of Syria."
+  ],
+  [
+   "2:3",
+   "All went to enroll themselves, everyone to his own city."
+  ],
+  [
+   "2:4",
+   "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,"
+  ],
+  [
+   "2:5",
+   "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant."
+  ],
+  [
+   "2:6",
+   "While they were there, the day had come for her to give birth."
+  ],
+  [
+   "2:7",
+   "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn."
+  ],
+  [
+   "2:8",
+   "There were shepherds in the same country staying in the field, and keeping watch by night over their flock."
+  ],
+  [
+   "2:9",
+   "Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified."
+  ],
+  [
+   "2:10",
+   "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people."
+  ],
+  [
+   "2:11",
+   "For there is born to you today, in David’s city, a Savior, who is Christ the Lord."
+  ],
+  [
+   "2:12",
+   "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”"
+  ],
+  [
+   "2:13",
+   "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying,"
+  ],
+  [
+   "2:14",
+   "“Glory to God in the highest, on earth peace, good will toward men.”"
+  ]
+ ]
+}

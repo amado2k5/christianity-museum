@@ -972,6 +972,111 @@
    "lic": "cc-by",
    "url": "https://zenodo.org/records/12587846/files/Nyanyian%20Tuhan%20di%20Negeri%20Asing.pdf?download=1",
    "publisher": "Vocatio Dei"
+  },
+  {
+   "id": "source/coptic-new-testament",
+   "kind": "scripture",
+   "label": "The New Testament in Coptic",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=copcnt",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/coptic-orthodox-church"
+   ]
+  },
+  {
+   "id": "source/creeds-json",
+   "kind": "dataset",
+   "label": "Creeds.json, a pack of creeds and confessions",
+   "desc": "Only files that the pack itself calls public domain are used",
+   "lic": "pd",
+   "url": "https://github.com/NonlinearFruit/Creeds.json",
+   "publisher": "NonlinearFruit"
+  },
+  {
+   "id": "source/ephrem-nativity",
+   "kind": "book",
+   "label": "Ephrem the Syrian, Hymns on the Nativity, in the Digital Syriac Corpus",
+   "lic": "cc-by",
+   "url": "https://github.com/srophe/syriac-corpus",
+   "publisher": "Digital Syriac Corpus",
+   "inside": [
+    "tradition/syriac-orthodox-church"
+   ]
+  },
+  {
+   "id": "source/first1kgreek-didache",
+   "kind": "book",
+   "label": "Didache, edited by Kirsopp Lake, 1912, in First1KGreek",
+   "lic": "cc-by-sa",
+   "url": "https://github.com/OpenGreekAndLatin/First1KGreek",
+   "publisher": "Open Greek and Latin Project",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/hawaiian-bible-1868",
+   "kind": "scripture",
+   "label": "Baibala Hemolele, the 1868 revision of the Bible in Hawaiian",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=haw1868",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/korean-bible-1910",
+   "kind": "scripture",
+   "label": "The 1910 translation of the Bible in Korean",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=kor",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/lenten-triodion-1915",
+   "kind": "book",
+   "label": "Lenten Triodion, Church Slavonic, Synodal Press, 1915",
+   "lic": "pd",
+   "url": "https://github.com/slavonic/cu-md-sandbox",
+   "publisher": "Slavonic Computing Initiative",
+   "inside": [
+    "tradition/russian-orthodox-church"
+   ]
+  },
+  {
+   "id": "source/russian-synodal-bible",
+   "kind": "scripture",
+   "label": "The Bible in Russian, Synodal Translation",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=russyn",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
+  },
+  {
+   "id": "source/slave-songs-1867",
+   "kind": "book",
+   "label": "William Francis Allen, Charles Pickard Ware and Lucy McKim Garrison, Slave Songs of the United States",
+   "lic": "pd",
+   "url": "https://archive.org/details/slavesongsofunit00alle",
+   "publisher": "A. Simpson, New York, 1867"
+  },
+  {
+   "id": "source/tongan-bible",
+   "kind": "scripture",
+   "label": "Ko e Tohi Tapu Kātoa, the Bible in Tongan, revised West version",
+   "lic": "pd",
+   "url": "https://ebible.org/details.php?id=ton",
+   "publisher": "eBible.org",
+   "inside": [
+    "tradition/christianity"
+   ]
   }
  ]
 }

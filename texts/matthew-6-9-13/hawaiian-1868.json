@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "hawaiian-1868",
+ "lang": "haw",
+ "dir": "ltr",
+ "edition": "Baibala Hemolele, 1868 revision",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/hawaiian-bible-1868",
+ "url": "https://ebible.org/details.php?id=haw1868",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 7
+ },
+ "hash": "c041a82d09ce99f276fb2550b32e9938c5834cf6d05db9f2bbaab6de1d0b1597",
+ "lines": [
+  [
+   "6:9",
+   "Penei oukou e pule aku ai; E ko makou Makua iloko o ka lani, e hoanoia kou iuoa."
+  ],
+  [
+   "6:10",
+   "E hiki mai kou aupuni; e malamaia kou makemake ma ka honua nei, e like me ia i malamaia ma ka lani la;"
+  ],
+  [
+   "6:11",
+   "E haawi mai ia makou i keia la i ai na makou no neia la;"
+  ],
+  [
+   "6:12",
+   "E kala mai hoi ia makou i ka makou lawehala ana, me makou e kala nei i ka poe i lawehala i ka makou."
+  ],
+  [
+   "6:13",
+   "Mai hookuu oe ia makou i ka hoowalewaleia mai; e hoopakele no nae ia makou i ka ino; no ka mea, nou ke aupuni, a me ka mana, a me ka hoonaniia, a mau loa aku. Amene."
+  ]
+ ]
+}

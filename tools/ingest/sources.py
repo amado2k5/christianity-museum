@@ -118,8 +118,23 @@ TABLE = {
     'harrist-church-about': ('eglise-harriste-a-propos', 'document', 'Église Harriste, À propos (in French)', 'Église Harriste', {'lic': 'read-only'}),
     'true-jesus-church-beliefs': ('true-jesus-church-beliefs-about', 'document', 'True Jesus Church, Basic Beliefs', 'International Assembly of True Jesus Church', {'lic': 'read-only'}),
     'hkbp-in-malaya': ('hkbp-malaya-vocatio-dei', 'article', 'Ebeneser Lumban Gaol, Nyanyian Tuhan di Negeri Asing: Batak Christians on the Malay Peninsula, 1908 to 1958 (in Indonesian)', 'Vocatio Dei'),
+    'slave-songs-1867': ('slavesongsofunit00alle', 'book', 'William Francis Allen, Charles Pickard Ware and Lucy McKim Garrison, Slave Songs of the United States', 'A. Simpson, New York, 1867'),
+    'syro-malabar-calendar': ('syro-malabar-calendar-2026-27', 'reference', 'Syro-Malabar Liturgical Calendar, First Set, 2026–2027', 'Commission for Liturgy of the Syro-Malabar Church, Kerala', {'lic': 'read-only', 'inside': ['tradition/syro-malabar-church']}),
+    'ethiopian-church-calendar': ('ethiopian-orthodox-calendar.html', 'reference', 'The liturgical year, on the website of the Ethiopian Orthodox Tewahedo Church', 'Ethiopian Orthodox Tewahedo Church', {'lic': 'read-only', 'inside': ['tradition/ethiopian-orthodox-tewahedo-church']}),
+    'modern-sons-of-the-pharaohs': ('modernsonsofphar00leeduoft', 'book', 'S. H. Leeder, Modern Sons of the Pharaohs', 'Hodder and Stoughton, London'),
+    'butler-coptic-churches-2': ('ancientcopticchu02butliala', 'book', 'Alfred J. Butler, The Ancient Coptic Churches of Egypt, second volume', 'Clarendon Press, Oxford, 1884'),
+    'mikhail-copts-and-moslems': ('coptsmoslemsunde00mikh', 'book', 'Kyriakos Mikhail, Copts and Moslems under British Control', 'London, 1911'),
 }
 TABLE_NO_FILE = {
+    'coptic-new-testament': {'id': 'source/coptic-new-testament', 'kind': 'scripture', 'label': 'The New Testament in Coptic', 'lic': 'pd', 'url': 'https://ebible.org/details.php?id=copcnt', 'publisher': 'eBible.org', 'inside': ['tradition/coptic-orthodox-church']},
+    'russian-synodal-bible': {'id': 'source/russian-synodal-bible', 'kind': 'scripture', 'label': 'The Bible in Russian, Synodal Translation', 'lic': 'pd', 'url': 'https://ebible.org/details.php?id=russyn', 'publisher': 'eBible.org', 'inside': ['tradition/christianity']},
+    'korean-bible-1910': {'id': 'source/korean-bible-1910', 'kind': 'scripture', 'label': 'The 1910 translation of the Bible in Korean', 'lic': 'pd', 'url': 'https://ebible.org/details.php?id=kor', 'publisher': 'eBible.org', 'inside': ['tradition/christianity']},
+    'hawaiian-bible-1868': {'id': 'source/hawaiian-bible-1868', 'kind': 'scripture', 'label': 'Baibala Hemolele, the 1868 revision of the Bible in Hawaiian', 'lic': 'pd', 'url': 'https://ebible.org/details.php?id=haw1868', 'publisher': 'eBible.org', 'inside': ['tradition/christianity']},
+    'tongan-bible': {'id': 'source/tongan-bible', 'kind': 'scripture', 'label': 'Ko e Tohi Tapu Kātoa, the Bible in Tongan, revised West version', 'lic': 'pd', 'url': 'https://ebible.org/details.php?id=ton', 'publisher': 'eBible.org', 'inside': ['tradition/christianity']},
+    'creeds-json': {'id': 'source/creeds-json', 'kind': 'dataset', 'label': 'Creeds.json, a pack of creeds and confessions', 'desc': 'Only files that the pack itself calls public domain are used', 'lic': 'pd', 'url': 'https://github.com/NonlinearFruit/Creeds.json', 'publisher': 'NonlinearFruit'},
+    'first1kgreek-didache': {'id': 'source/first1kgreek-didache', 'kind': 'book', 'label': 'Didache, edited by Kirsopp Lake, 1912, in First1KGreek', 'lic': 'cc-by-sa', 'url': 'https://github.com/OpenGreekAndLatin/First1KGreek', 'publisher': 'Open Greek and Latin Project', 'inside': ['tradition/christianity']},
+    'ephrem-nativity': {'id': 'source/ephrem-nativity', 'kind': 'book', 'label': 'Ephrem the Syrian, Hymns on the Nativity, in the Digital Syriac Corpus', 'lic': 'cc-by', 'url': 'https://github.com/srophe/syriac-corpus', 'publisher': 'Digital Syriac Corpus', 'inside': ['tradition/syriac-orthodox-church']},
+    'lenten-triodion-1915': {'id': 'source/lenten-triodion-1915', 'kind': 'book', 'label': 'Lenten Triodion, Church Slavonic, Synodal Press, 1915', 'lic': 'pd', 'url': 'https://github.com/slavonic/cu-md-sandbox', 'publisher': 'Slavonic Computing Initiative', 'inside': ['tradition/russian-orthodox-church']},
     'geonames': {'id': 'source/geonames', 'kind': 'gazetteer', 'label': 'GeoNames', 'desc': 'A gazetteer of the places of the world; the daily extract of 26 December 2026', 'lic': 'cc-by', 'url': 'https://download.geonames.org/export/dump/', 'publisher': 'GeoNames'},
 }
 

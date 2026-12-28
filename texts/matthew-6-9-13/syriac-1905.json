@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "syriac-1905",
+ "lang": "syc",
+ "dir": "rtl",
+ "edition": "Peshitta, British and Foreign Bible Society, 1905 (via Digital Syriac Corpus)",
+ "translator": null,
+ "lic": "cc-by",
+ "terms": "CC BY 4.0 (statement in the file)",
+ "source": "source/peshitta-1905",
+ "url": "https://github.com/srophe/syriac-corpus",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 2
+ },
+ "hash": "bf95f49ab33382a1648baab79213f58fbbc4760af984b730d4945dd5dfd92bf2",
+ "lines": [
+  [
+   "6:9",
+   "ܗܳܟ݂ܰܢܳܐ ܗܳܟ݂ܺܝܠ ܨܰܠܰܘ ܐܰܢ̱ܬ݁ܽܘܢ ܐܰܒ݂ܽܘܢ ܕ݁ܒ݂ܰܫܡܰܝܳܐ ܢܶܬ݂ܩܰܕ݁ܰܫ ܫܡܳܟ݂"
+  ],
+  [
+   "6:10",
+   "ܬ݁ܺܐܬ݂ܶܐ ܡܰܠܟ݁ܽܘܬ݂ܳܟ݂ ܢܶܗܘܶܐ ܨܶܒ݂ܝܳܢܳܟ݂ ܐܰܝܟ݁ܰܢܳܐ ܕ݁ܒ݂ܰܫܡܰܝܳܐ ܐܳܦ݂ ܒ݁ܰܐܪܥܳܐ"
+  ],
+  [
+   "6:11",
+   "ܗܰܒ݂ ܠܰܢ ܠܰܚܡܳܐ ܕ݁ܣܽܘܢܩܳܢܰܢ ܝܰܘܡܳܢܳܐ"
+  ],
+  [
+   "6:12",
+   "ܘܰܫܒ݂ܽܘܩ ܠܰܢ ܚܰܘܒ݁ܰܝ̈ܢ ܐܰܝܟ݁ܰܢܳܐ ܕ݁ܳܐܦ݂ ܚܢܰܢ ܫܒ݂ܰܩܢ ܠܚܰܝܳܒ݂ܰܝ̈ܢ"
+  ],
+  [
+   "6:13",
+   "ܘܠܳܐ ܬ݁ܰܥܠܰܢ ܠܢܶܣܝܽܘܢܳܐ ܐܶܠܳܐ ܦ݁ܰܨܳܢ ܡܶܢ ܒ݁ܺܝܫܳܐ ܡܶܛܽܠ ܕ݁ܕ݂ܺܝܠܳܟ݂ ܗ̱ܝ ܡܰܠܟ݁ܽܘܬ݂ܳܐ ܘܚܰܝܠܳܐ ܘܬ݂ܶܫܒ݁ܽܘܚܬ݁ܳܐ ܠܥܳܠܰܡ ܥܳܠܡܺܝܢ"
+  ]
+ ]
+}

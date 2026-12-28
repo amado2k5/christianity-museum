@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "latin-1598",
+ "lang": "la",
+ "dir": "ltr",
+ "edition": "Clementine Vulgate, 1598",
+ "translator": "Jerome (as stated)",
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/clementine-vulgate",
+ "url": "https://ebible.org/details.php?id=latVUC",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 1
+ },
+ "hash": "78b92e6997ad27672520016a03b131e02b8848466a1578c44c12739f77a7f50c",
+ "lines": [
+  [
+   "6:9",
+   "Sic ergo vos orabitis: [Pater noster, qui es in cælis, sanctificetur nomen tuum."
+  ],
+  [
+   "6:10",
+   "Adveniat regnum tuum; fiat voluntas tua, sicut in cælo et in terra."
+  ],
+  [
+   "6:11",
+   "Panem nostrum supersubstantialem da nobis hodie,"
+  ],
+  [
+   "6:12",
+   "et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris."
+  ],
+  [
+   "6:13",
+   "Et ne nos inducas in tentationem, sed libera nos a malo. Amen.]"
+  ]
+ ]
+}

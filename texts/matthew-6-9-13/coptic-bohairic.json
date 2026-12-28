@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "coptic-bohairic",
+ "lang": "cop",
+ "dir": "ltr",
+ "edition": "The New Testament in Coptic (Bohairic letters of the edition of eBible.org)",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/coptic-new-testament",
+ "url": "https://ebible.org/details.php?id=copcnt",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 3
+ },
+ "hash": "86112548653d9a355a172869304974e15d29b2d773ddecf9dbe917a8545dd51a",
+ "lines": [
+  [
+   "6:9",
+   "ⲧⲱⲃϩ ⲟⲩⲛ ⳿ⲛⲑⲱⲧⲉⲛ ⳿ⲙⲡⲁⲓⲣⲏϯ Ⲡⲉⲛⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩ⳿ⲓ ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⳿ⲛϫⲉ ⲡⲉⲕⲣⲁⲛ."
+  ],
+  [
+   "6:10",
+   "ⲙⲁⲣⲉⲥ⳿ⲓ ⳿ⲛϫⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ ⲡⲉⲧⲉ⳿ϩⲛⲁⲕ ⲙⲁⲣⲉϥϣⲱⲡⲓ ⳿ⲙ⳿ⲫⲣⲏϯ ϧⲉⲛ ⳿ⲧⲫⲉ ⲛⲉⲙ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ."
+  ],
+  [
+   "6:11",
+   "ⲡⲉⲛⲱⲓⲕ ⳿ⲛⲧⲉ ⲣⲁⲥϯ ⲙⲏ ⲓϥ ⲛⲁⲛ ⳿ⲙⲫⲟⲟⲩ."
+  ],
+  [
+   "6:12",
+   "ⲟⲩⲟϩ ⲭⲁ ⲛⲏ⳿ⲉⲧⲉⲣⲟⲛ ⲛⲁⲛ ⳿ⲉⲃⲟⲗ ⳿ⲙ⳿ⲫⲣⲏϯ ϩⲱⲛ ⳿ⲛⲧⲉⲛⲭⲱ ⳿ⲉⲃⲟⲗ ⳿ⲛⲛⲏ⳿ⲉⲧⲉ ⲟⲩⲟⲛ ⳿ⲛⲧⲁⲛ ⳿ⲉⲣⲱⲟⲩ."
+  ],
+  [
+   "6:13",
+   "ⲟⲩⲟϩ ⳿ⲙⲡⲉⲣⲉⲛⲧⲉⲛ ⳿ⲉϧⲟⲩⲛ ⳿ⲉⲡⲓⲣⲁⲥⲙⲟⲥ ⲁⲗⲗⲁ ⲛⲁϩⲙⲉⲛ ⳿ⲉⲃⲟⲗϩⲁ ⲡⲓⲡⲉⲧϩⲱⲟⲩ ϫⲉ ⲑⲱⲕ ⲧⲉ ϯⲙⲉⲧⲟⲩⲣⲟ ⲛⲉⲙ ϯϫⲟⲙ ⲛⲉⲙ ⲡⲓ⳿ⲱⲟⲩ ϣⲁ⳿⳿ⲉⲛⲉϩ ⳿ⲁⲙⲏⲛ."
+  ]
+ ]
+}

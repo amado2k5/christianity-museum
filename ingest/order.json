@@ -23,6 +23,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "communities"
+  },
+  {
+   "name": "passages",
+   "run": "selected",
+   "stage": "objects",
+   "list": "passages"
   }
  ]
 }

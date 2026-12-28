@@ -1,0 +1,75 @@
+{
+ "v": 1,
+ "id": "latin-1598",
+ "lang": "la",
+ "dir": "ltr",
+ "edition": "Clementine Vulgate, 1598",
+ "translator": "Jerome (as stated)",
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/clementine-vulgate",
+ "url": "https://ebible.org/details.php?id=latVUC",
+ "from": {
+  "file": "texts/luke-2-1-14.json",
+  "version": 1
+ },
+ "hash": "794ffddd1e7d45d67c56975d7cc79d6459ad9022a83b09d22c2953100b775871",
+ "lines": [
+  [
+   "2:1",
+   "Factum est autem in diebus illis, exiit edictum a Cæsare Augusto ut describeretur universus orbis."
+  ],
+  [
+   "2:2",
+   "Hæc descriptio prima facta est a præside Syriæ Cyrino:"
+  ],
+  [
+   "2:3",
+   "et ibant omnes ut profiterentur singuli in suam civitatem."
+  ],
+  [
+   "2:4",
+   "Ascendit autem et Joseph a Galilæa de civitate Nazareth in Judæam, in civitatem David, quæ vocatur Bethlehem: eo quod esset de domo et familia David,"
+  ],
+  [
+   "2:5",
+   "ut profiteretur cum Maria desponsata sibi uxore prægnante."
+  ],
+  [
+   "2:6",
+   "Factum est autem, cum essent ibi, impleti sunt dies ut pareret."
+  ],
+  [
+   "2:7",
+   "Et peperit filium suum primogenitum, et pannis eum involvit, et reclinavit eum in præsepio: quia non erat eis locus in diversorio."
+  ],
+  [
+   "2:8",
+   "Et pastores erant in regione eadem vigilantes, et custodientes vigilias noctis super gregem suum."
+  ],
+  [
+   "2:9",
+   "Et ecce angelus Domini stetit juxta illos, et claritas Dei circumfulsit illos, et timuerunt timore magno."
+  ],
+  [
+   "2:10",
+   "Et dixit illis angelus: Nolite timere: ecce enim evangelizo vobis gaudium magnum, quod erit omni populo:"
+  ],
+  [
+   "2:11",
+   "quia natus est vobis hodie Salvator, qui est Christus Dominus, in civitate David."
+  ],
+  [
+   "2:12",
+   "Et hoc vobis signum: invenietis infantem pannis involutum, et positum in præsepio."
+  ],
+  [
+   "2:13",
+   "Et subito facta est cum angelo multitudo militiæ cælestis laudantium Deum, et dicentium:"
+  ],
+  [
+   "2:14",
+   "[Gloria in altissimis Deo, et in terra pax hominibus bonæ voluntatis.]"
+  ]
+ ]
+}

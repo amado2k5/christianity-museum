@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "english-web",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "World English Bible Classic",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/world-english-bible",
+ "url": "https://ebible.org/details.php?id=eng-web",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 9
+ },
+ "hash": "a02ee733d5ef30c4e5b4d7710e377940c5a4aaef988a58ec7a13122838272f39",
+ "lines": [
+  [
+   "6:9",
+   "Pray like this: “‘Our Father in heaven, may your name be kept holy."
+  ],
+  [
+   "6:10",
+   "Let your Kingdom come. Let your will be done on earth as it is in heaven."
+  ],
+  [
+   "6:11",
+   "Give us today our daily bread."
+  ],
+  [
+   "6:12",
+   "Forgive us our debts, as we also forgive our debtors."
+  ],
+  [
+   "6:13",
+   "Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.’"
+  ]
+ ]
+}

@@ -35,19 +35,19 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests (own-manifest.jsonl)
 
-- 1 files, 1 lines, 1 different paths
+- 1 files, 12 lines, 12 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 1 paths are left to import
+- 12 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work (own-manifest.jsonl)
 
-- mixed: 1, such as `texts/mark-4-26-29.json`
+- mixed: 5, such as `texts/acts-2-1-11.json`, `texts/luke-2-1-14.json`, `texts/mark-16-1-8.json`, `texts/mark-4-26-29.json`, `texts/matthew-6-9-13.json`
 
 ## For a person to decide (own-manifest.jsonl)
 
-- a class that the engine does not know: 1, such as `texts/mark-4-26-29.json`
+- a class that the engine does not know: 5, such as `texts/acts-2-1-11.json`, `texts/luke-2-1-14.json`, `texts/mark-16-1-8.json`, `texts/mark-4-26-29.json`, `texts/matthew-6-9-13.json`
 
 ## The manifests (shared)
 

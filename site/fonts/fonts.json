@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/vollkorn-var-latin-8ce9e16eeb.woff2",
-  "bytes": 36764,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/vollkorn-var-latin-e20c794efd.woff2",
+  "bytes": 38356,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/vollkorn-var-latin-ext-afbd27c2c9.woff2",
-  "bytes": 6160,
-  "range": "U+0101, U+0103, U+010D, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
+  "file": "text/vollkorn-var-latin-ext-c42b631da2.woff2",
+  "bytes": 6600,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/vollkorn-var-italic-latin-1f4d508e30.woff2",
-  "bytes": 28896,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/vollkorn-var-italic-latin-e01d3a8609.woff2",
+  "bytes": 29660,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -49,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/vollkorn-var-italic-latin-ext-941163d311.woff2",
-  "bytes": 4388,
-  "range": "U+0101, U+0103, U+010D, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
+  "file": "text/vollkorn-var-italic-latin-ext-d2255ca3da.woff2",
+  "bytes": 4580,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/fira-sans-regular-latin-dfe3c032d4.woff2",
-  "bytes": 18344,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/fira-sans-regular-latin-4456d1a6bc.woff2",
+  "bytes": 19044,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -79,9 +79,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/fira-sans-regular-latin-ext-4bb2daf13e.woff2",
-  "bytes": 4468,
-  "range": "U+0101, U+0103, U+010D, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
+  "file": "text/fira-sans-regular-latin-ext-80af3a85a0.woff2",
+  "bytes": 4680,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
   "scripts": [
    "latn"
   ],
@@ -94,9 +94,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/fira-sans-bold-latin-d06530a756.woff2",
-  "bytes": 19380,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/fira-sans-bold-latin-008058869f.woff2",
+  "bytes": 20276,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E3, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/fira-sans-bold-latin-ext-e6aba391f8.woff2",
-  "bytes": 4548,
-  "range": "U+0101, U+0103, U+010D, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
+  "file": "text/fira-sans-bold-latin-ext-d6d6b9bd9f.woff2",
+  "bytes": 4836,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB",
   "scripts": [
    "latn"
   ],
@@ -120,46 +120,74 @@
   "copyright": "Copyright (c) 2012-2015, The Mozilla Foundation and Telefonica S.A."
  },
  {
-  "family": "Side by Side Greek",
+  "family": "Libertinus Serif",
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/side-by-side-greek-regular-latin-e7ec5e38b9.woff2",
-  "bytes": 2696,
-  "range": "U+0020, U+002C, U+002E, U+00B7",
+  "file": "text/libertinus-serif-regular-latin-c1d5e8e340.woff2",
+  "bytes": 2956,
+  "range": "U+0020, U+0028-0029, U+002C, U+002E, U+003B, U+00B7",
   "scripts": [
    "grek"
   ],
-  "source": "b9a3a325b12797b1",
-  "cutFrom": "GFS Didot",
-  "licence": "text/OFL-gfsdidot.txt",
-  "copyright": "Copyright (c) <17/12/07>, <GREEK FONT SOCIETY> (<http://www.greekfontsociety.org|gfs@greekfontsociety.org>), with Reserved Font Name <GFS Didot>."
+  "source": "b9eb5aa663d7ea66",
+  "licence": "text/OFL-libertinusserif.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
  {
-  "family": "Side by Side Greek",
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/libertinus-serif-regular-latin-ext-76d9e34b25.woff2",
+  "bytes": 2632,
+  "range": "U+02BC",
+  "scripts": [
+   "grek"
+  ],
+  "source": "b9eb5aa663d7ea66",
+  "licence": "text/OFL-libertinusserif.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "signs",
+  "file": "text/libertinus-serif-regular-signs-243dcb407b.woff2",
+  "bytes": 2692,
+  "range": "U+27E6-27E7",
+  "scripts": [
+   "grek"
+  ],
+  "source": "b9eb5aa663d7ea66",
+  "licence": "text/OFL-libertinusserif.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/side-by-side-greek-regular-grek-a66b5a703a.woff2",
-  "bytes": 8576,
-  "range": "U+0386, U+038C, U+0391, U+0395, U+0399-039A, U+039C-039D, U+039F-03A0, U+03A7, U+03AC-03AF, U+03B1-03B5, U+03B7-03C7, U+03C9-03CA, U+03CC-03CE, U+1F00, U+1F04, U+1F08, U+1F10, U+1F14, U+1F1C, U+1F21, U+1F36, U+1F39, U+1F41, U+1F45, U+1F50, U+1F55, U+1F61, U+1F72, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1FB7, U+1FC3, U+1FC6, U+1FD6, U+1FE6, U+1FF6-1FF7",
+  "file": "text/libertinus-serif-regular-grek-f2a37473d1.woff2",
+  "bytes": 10848,
+  "range": "U+0386, U+038C, U+0391-0395, U+0399-039D, U+039F-03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03CA, U+03CC-03CE, U+1F00-1F01, U+1F04, U+1F08, U+1F0C, U+1F10-1F11, U+1F14-1F15, U+1F18, U+1F1C, U+1F20-1F21, U+1F24-1F26, U+1F2E, U+1F30-1F31, U+1F34-1F39, U+1F40-1F41, U+1F44-1F45, U+1F50-1F51, U+1F54-1F57, U+1F61, U+1F64-1F65, U+1F67, U+1F70, U+1F72, U+1F74, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1F97, U+1FB3, U+1FB6-1FB7, U+1FC3, U+1FC6-1FC7, U+1FD2, U+1FD6, U+1FE5-1FE6, U+1FEC, U+1FF3, U+1FF6-1FF7, U+200C-200F",
   "script": "grek",
   "scripts": [
    "grek"
   ],
-  "source": "b9a3a325b12797b1",
-  "cutFrom": "GFS Didot",
-  "licence": "text/OFL-gfsdidot.txt",
-  "copyright": "Copyright (c) <17/12/07>, <GREEK FONT SOCIETY> (<http://www.greekfontsociety.org|gfs@greekfontsociety.org>), with Reserved Font Name <GFS Didot>."
+  "source": "b9eb5aa663d7ea66",
+  "licence": "text/OFL-libertinusserif.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
  {
   "family": "Noto Sans Syriac",
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-sans-syriac-var-latin-79962d07ca.woff2",
-  "bytes": 1152,
-  "range": "U+0020, U+002E, U+003A, U+00AB, U+00BB",
+  "file": "text/noto-sans-syriac-var-latin-0705534893.woff2",
+  "bytes": 1272,
+  "range": "U+0020-0021, U+002E, U+003A, U+00AB, U+00BB",
   "scripts": [
    "arab",
    "syrc"
@@ -173,9 +201,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/noto-sans-syriac-var-arab-5739bb3752.woff2",
-  "bytes": 1812,
-  "range": "U+060C, U+064B, U+064D-0652, U+200C-200F",
+  "file": "text/noto-sans-syriac-var-arab-a10d93d714.woff2",
+  "bytes": 2236,
+  "range": "U+060C, U+061F, U+0621, U+064B, U+064D-0652, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab",
@@ -190,9 +218,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "syrc",
-  "file": "text/noto-sans-syriac-var-syrc-7cd9ddec35.woff2",
-  "bytes": 15904,
-  "range": "U+0331, U+0700, U+0702, U+0706-0707, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+0730, U+0733, U+0736, U+073A, U+073D, U+0741-0742",
+  "file": "text/noto-sans-syriac-var-syrc-772c4f5ab3.woff2",
+  "bytes": 16236,
+  "range": "U+0308, U+0331, U+0700-0702, U+0706-0707, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+0730, U+0733, U+0736, U+073A, U+073D, U+0741-0742",
   "script": "syrc",
   "scripts": [
    "arab",
@@ -207,9 +235,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/mirza-regular-latin-753082300b.woff2",
-  "bytes": 912,
-  "range": "U+0020, U+002E, U+003A, U+00AB, U+00BB",
+  "file": "text/mirza-regular-latin-630782edf7.woff2",
+  "bytes": 916,
+  "range": "U+0020-0021, U+002E, U+003A, U+00AB, U+00BB",
   "scripts": [
    "arab"
   ],
@@ -222,9 +250,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/mirza-regular-arab-ec528e5c9a.woff2",
-  "bytes": 18172,
-  "range": "U+060C, U+0622-0623, U+0625-062D, U+062F-0637, U+0639, U+0641-064B, U+064D-0652, U+0671, U+200C-200F",
+  "file": "text/mirza-regular-arab-f0895798bb.woff2",
+  "bytes": 18436,
+  "range": "U+060C, U+061F, U+0621-0623, U+0625-063A, U+0641-064B, U+064D-0652, U+0671, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab"
@@ -238,9 +266,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-serif-ethiopic-var-latin-9a6eb37362.woff2",
-  "bytes": 1248,
-  "range": "U+0020, U+002E, U+003A, U+00AB, U+00BB",
+  "file": "text/noto-serif-ethiopic-var-latin-ace27931f2.woff2",
+  "bytes": 1320,
+  "range": "U+0020-0021, U+002E, U+003A, U+00AB, U+00BB",
   "scripts": [
    "arab",
    "ethi"
@@ -265,5 +293,36 @@
   "source": "4b8781113a75eb0c",
   "licence": "text/OFL-notoserifethiopic.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)"
+ },
+ {
+  "family": "Noto Sans Coptic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-sans-coptic-regular-latin-77f3f50d2c.woff2",
+  "bytes": 2644,
+  "range": "U+0020, U+002E",
+  "scripts": [
+   "copt"
+  ],
+  "source": "2f08744a5cf15182",
+  "licence": "text/OFL-notosanscoptic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/coptic)"
+ },
+ {
+  "family": "Noto Sans Coptic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "copt",
+  "file": "text/noto-sans-coptic-regular-copt-e5565c85e7.woff2",
+  "bytes": 5836,
+  "range": "U+0305, U+03E3, U+03E5, U+03E7, U+03E9, U+03EB, U+03ED, U+03EF, U+2C81, U+2C83, U+2C85, U+2C87, U+2C89, U+2C8D, U+2C8F, U+2C91, U+2C93, U+2C95, U+2C97, U+2C99, U+2C9B, U+2C9F-2CA1, U+2CA3, U+2CA5, U+2CA7, U+2CA9, U+2CAB, U+2CAD, U+2CB1, U+2CEA, U+2CFF",
+  "script": "copt",
+  "scripts": [
+   "copt"
+  ],
+  "source": "2f08744a5cf15182",
+  "licence": "text/OFL-notosanscoptic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/coptic)"
  }
 ]
