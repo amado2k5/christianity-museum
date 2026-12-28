@@ -143,7 +143,10 @@ def row(source, sid, words, part=None):
     m, _ = find(sid, words)
     page = page_at(sid, m.start())
     loc = ', '.join(x for x in (part, page) if x) or f'at character {m.start()} of the machine-read text'
-    return {'id': source, 'line': line_of(sid)['local_path'], 'loc': loc, 'url': url_of(sid)}
+    citation = {'id': source, 'loc': loc, 'url': url_of(sid)}
+    if sid != 'shembe-hymns-literator':
+        citation['line'] = line_of(sid)['local_path']
+    return citation
 
 
 def write_sources(rows):

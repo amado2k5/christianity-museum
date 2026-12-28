@@ -5,8 +5,8 @@
   "wikidata": "Q5043"
  },
  "engine": {
-  "ref": "39cebf1dc597ccce291ebfe269ca5f5a14ce635c",
-  "sha": "39cebf1dc597ccce291ebfe269ca5f5a14ce635c"
+  "ref": "f3ca2d9029f57db6092ddedc7c9bba49a657dbbb",
+  "sha": "f3ca2d9029f57db6092ddedc7c9bba49a657dbbb"
  },
  "lang": "en",
  "title": "Side by Side",
@@ -76,6 +76,11 @@
   {
    "id": "copt",
    "lang": "cop"
+  },
+  {
+   "id": "latn",
+   "lang": "en",
+   "font": "Libertinus Serif"
   }
  ],
  "map": {
@@ -102,11 +107,14 @@
   "min_nodes": 5
  },
  "budgets": {
-  "scripts": 50000,
+  "scripts": 52000,
   "fonts": 330000
  },
  "email": "christianity@islam.museum",
  "support": true,
  "raw": "/Volumes/LaCie/christianity-museum-raw",
- "raw_shared": "/Volumes/LaCie/religion-museums"
+ "raw_shared": "/Volumes/LaCie/religion-museums",
+ "pictures": {
+  "never_shown": "muhammad-and-companions"
+ }
 }

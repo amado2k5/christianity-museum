@@ -4,9 +4,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/vollkorn-var-latin-d9f5d27373.woff2",
-  "bytes": 38444,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/vollkorn-var-latin-54c4cfd3b6.woff2",
+  "bytes": 38728,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -19,9 +19,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/vollkorn-var-latin-ext-e07088b43d.woff2",
-  "bytes": 7560,
-  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB, U+1E6D",
+  "file": "text/vollkorn-var-latin-ext-34d2f6efc4.woff2",
+  "bytes": 7728,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB-02BC, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -49,9 +49,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin",
-  "file": "text/vollkorn-var-italic-latin-88fffd6a64.woff2",
-  "bytes": 29736,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/vollkorn-var-italic-latin-6d5abb68a7.woff2",
+  "bytes": 30012,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "400 700",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/vollkorn-var-italic-latin-ext-5f06d923f9.woff2",
-  "bytes": 5060,
-  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB, U+1E6D",
+  "file": "text/vollkorn-var-italic-latin-ext-a5ce00a8f8.woff2",
+  "bytes": 5284,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB-02BC, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -94,9 +94,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/fira-sans-regular-latin-3f41ba1d9f.woff2",
-  "bytes": 19060,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/fira-sans-regular-latin-7dba90ed17.woff2",
+  "bytes": 19088,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/fira-sans-regular-latin-ext-519caab07c.woff2",
-  "bytes": 5272,
-  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB, U+1E6D",
+  "file": "text/fira-sans-regular-latin-ext-f83606bd5b.woff2",
+  "bytes": 5364,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB-02BC, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -139,9 +139,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/fira-sans-bold-latin-2eec6bdaaf.woff2",
-  "bytes": 20228,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
+  "file": "text/fira-sans-bold-latin-5956428bd7.woff2",
+  "bytes": 20328,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
    "latn"
   ],
@@ -154,9 +154,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/fira-sans-bold-latin-ext-ba0acd2c35.woff2",
-  "bytes": 5424,
-  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB, U+1E6D",
+  "file": "text/fira-sans-bold-latin-ext-978839547f.woff2",
+  "bytes": 5492,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB-02BC, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -184,13 +184,14 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/libertinus-serif-regular-latin-905d970d90.woff2",
-  "bytes": 3020,
-  "range": "U+0020, U+0028-0029, U+002C, U+002E, U+003A-003B, U+00B7, U+2019",
+  "file": "text/libertinus-serif-regular-latin-d3cc6b271d.woff2",
+  "bytes": 16352,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C0, U+00C6, U+00C9, U+00D5, U+00D7, U+00E1-00E4, U+00E6-00E7, U+00E9, U+00EB, U+00ED, U+00F3-00F4, U+00F6, U+00F8, U+00FA, U+00FC-00FD, U+0131, U+0153, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+2212",
   "scripts": [
-   "grek"
+   "grek",
+   "latn"
   ],
-  "source": "b9eb5aa663d7ea66",
+  "source": "49c861d6ab775bf2",
   "licence": "text/OFL-libertinusserif.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -199,13 +200,30 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/libertinus-serif-regular-latin-ext-76d9e34b25.woff2",
-  "bytes": 2632,
-  "range": "U+02BC",
+  "file": "text/libertinus-serif-regular-latin-ext-407f2f8b05.woff2",
+  "bytes": 5028,
+  "range": "U+0101, U+0103, U+010D, U+0113, U+0121, U+012B, U+0130, U+0142, U+0159, U+015B, U+0161, U+016B, U+02BB-02BD, U+1E6D",
   "scripts": [
-   "grek"
+   "grek",
+   "latn"
   ],
-  "source": "b9eb5aa663d7ea66",
+  "source": "49c861d6ab775bf2",
+  "licence": "text/OFL-libertinusserif.txt",
+  "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
+ },
+ {
+  "family": "Libertinus Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/libertinus-serif-regular-latin-more-ea1ac77392.woff2",
+  "bytes": 2716,
+  "range": "U+01DD",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "49c861d6ab775bf2",
   "licence": "text/OFL-libertinusserif.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -218,9 +236,10 @@
   "bytes": 2692,
   "range": "U+27E6-27E7",
   "scripts": [
-   "grek"
+   "grek",
+   "latn"
   ],
-  "source": "b9eb5aa663d7ea66",
+  "source": "49c861d6ab775bf2",
   "licence": "text/OFL-libertinusserif.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },
@@ -234,9 +253,10 @@
   "range": "U+0386, U+038C, U+0391-0395, U+0399-039D, U+039F-03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03CA, U+03CC-03CE, U+1F00-1F01, U+1F04, U+1F08, U+1F0C, U+1F10-1F11, U+1F14-1F15, U+1F18, U+1F1C, U+1F20-1F21, U+1F24-1F26, U+1F2E, U+1F30-1F31, U+1F34-1F39, U+1F40-1F41, U+1F44-1F45, U+1F50-1F51, U+1F54-1F57, U+1F61, U+1F64-1F65, U+1F67, U+1F70, U+1F72, U+1F74, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1F97, U+1FB3, U+1FB6-1FB7, U+1FC3, U+1FC6-1FC7, U+1FD2, U+1FD6, U+1FE5-1FE6, U+1FEC, U+1FF3, U+1FF6-1FF7, U+200C-200F",
   "script": "grek",
   "scripts": [
-   "grek"
+   "grek",
+   "latn"
   ],
-  "source": "b9eb5aa663d7ea66",
+  "source": "49c861d6ab775bf2",
   "licence": "text/OFL-libertinusserif.txt",
   "copyright": "Copyright 2025 The Libertinus Keyboard Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Math Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Mono Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Sans Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Display Project Authors (https://github.com/googlefonts/libertinus) Copyright 2025 The Libertinus Serif Initials Project Authors (https://github.com/googlefonts/libertinus)"
  },

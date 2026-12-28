@@ -10,7 +10,7 @@ Names of dealers and private owners in the history of an object are left out.
 """
 import csv, io, json, os, re, tarfile
 
-from harvest import SHARED, write_list, write_sources
+from harvest import ROOT, SHARED, write_list, write_sources
 
 T, P, F = 'tradition/', 'place/', 'feast/'
 C = ('related_to', T + 'christianity')
@@ -215,6 +215,13 @@ def main():
         begin = d['DateEndYear'] if d['DateBeginYear'] == '0' else d['DateBeginYear']
         out.append(record('walters', n, row, one(d['Title']), d['ResourceURL'], one(d['DateText']), dates(d['DateText'], begin, d['DateEndYear']),
             [('accession number', d['AccessionNumber']), ('material', d['Medium']), ('dimensions', d['Dimensions']), ('origin', d['Culture'])], row[4]))
+    # Keep previously recorded flags when the engine's automatic rules change.
+    lock = os.path.join(ROOT, 'schema/flags.lock.json')
+    if os.path.exists(lock):
+        for flag, ids in json.load(open(lock))['flags'].items():
+            for item in out:
+                if item['id'] in ids and flag not in item.get('flags', []):
+                    item.setdefault('flags', []).append(flag)
     write_list('objects', 'Order R-07: objects of four museums, chosen by the title, the department, the date and the place in the record of the holder.', out)
     write_sources(SOURCES)
     print(sum(r['id'].startswith('object/') for r in out), 'objects')

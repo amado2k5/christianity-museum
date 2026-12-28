@@ -8,3 +8,6 @@ What the import took out, for the second reader. An account, a story or a list t
 - `passage/moravian-easter-litany` named a removed record and does not any more
 - `feast/easter` is removed; its address leads to `feast`
 - `feast/easter` stands again; its row in the redirect table is removed
+- `tradition/nazareth-baptist-church` named a removed record and does not any more
+- `place/ekuphakameni` is removed; its address leads to `place`
+- `place/ekuphakameni` stands again; its row in the redirect table is removed

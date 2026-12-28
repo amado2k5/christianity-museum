@@ -26,7 +26,7 @@ ${p.own ? p.main : h`<div class="row first plain-page"><div class="m"></div><div
 <footer class="site-foot">
 ${foot('Who made this', h`${f.unchecked} ${links(f.about)}`)}
 ${foot('All names', links([f.names, ...f.lists]))}
-${foot('Listen, give, write', h`${links([...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : [])])}${f.email ? h` · <a href="mailto:${f.email}">${f.email}</a>` : ''} · <a href="${f.code[0]}" rel="external">${f.code[1]}</a>`)}
+${foot('Listen, give, write', h`${links([...(f.sounds ? [f.sounds] : []), ...(f.support ? [f.support] : []), ...(f.shop ? [f.shop] : [])])}${f.email ? h` · <a href="mailto:${f.email}">${f.email}</a>` : ''} · <a href="${f.code[0]}" rel="external">${f.code[1]}</a>`)}
 ${foot('Beside this museum', h`<a href="${f.parent.url}" rel="external">${f.parent.name}</a>${f.sisters.map((s) => h` · ${s.url ? h`<a href="${s.url}" rel="external">${s.name}</a>` : s.name}`)}`)}
 ${foot('Terms', f.terms)}
 </footer>`;
