@@ -1123,6 +1123,30 @@
    "lic": "read-only",
    "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf",
    "publisher": "Commission for Liturgy of the Syro-Malabar Church, Kerala"
+  },
+  {
+   "id": "source/met-open-access",
+   "kind": "museum-collection",
+   "label": "The Metropolitan Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://github.com/metmuseum/openaccess",
+   "publisher": "The Metropolitan Museum of Art"
+  },
+  {
+   "id": "source/cleveland-open-access",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art, Open Access data",
+   "lic": "cc0",
+   "url": "https://github.com/ClevelandMuseumArt/openaccess",
+   "publisher": "The Cleveland Museum of Art"
+  },
+  {
+   "id": "source/nga-open-data",
+   "kind": "museum-collection",
+   "label": "National Gallery of Art, open data of its collection",
+   "lic": "cc0",
+   "url": "https://github.com/NationalGalleryOfArt/opendata",
+   "publisher": "National Gallery of Art"
   }
  ]
 }

@@ -4,33 +4,38 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "09f652ab8e2f631be37ec9cb5a2b563dbd629f5978260b2184bee4ee53bd7956",
+   "inputs": "ac411c8180f47c4d4a9983ddb1b7862e563ee1ca3b1f27dbdd82ab96b7fe9b8c",
    "after": ""
   },
   {
    "name": "first",
-   "inputs": "b735eb9354829f578e009dd6b849517636755916ee6fecb4ed791d7965c3908d",
-   "after": "a42fc3ee8aaf5409f63bda35dbd6e4b118083f72a7d6daf9858cea601ff13351"
+   "inputs": "49a86ed51cc5d49cac07927aa20fb91a0a13b0a483b66e81fea54a2e04550569",
+   "after": "9b50a8d292b7fccd18e0e21bd61eb53a159a1c8e4b4de5cc7e161c5454c792d2"
   },
   {
    "name": "places",
-   "inputs": "9294485d2866c0aa6a147d831ab6cd5105e73ba5b164b3d16fb90d42e89ebc27",
-   "after": "9c02ef0cbb34ef720ee0e69eca608e382fefe074f839dd024ec678487dfed5df"
+   "inputs": "5929e477d335fb2e45b47a3e40cd8457cb9739b21ab92b37edeed57c775894ca",
+   "after": "fe99ba47b0c9665055d925625ce58599bc2dad269135f9629c52e2b5e046a654"
   },
   {
    "name": "communities",
-   "inputs": "952599ac65af8533c5b6460c62d4e765786d3a02d3c4d8327a3a57f1c1775f04",
-   "after": "a05ba1ba73306af7c4f342eeef39e7b4e3603c8c3cd60cd324c78c0371d86b53"
+   "inputs": "b0a2f782e7cb1fda69fc1c34ae5596c473271cedcdae25bd85f7f22e33345b94",
+   "after": "32200c91cb31563780a7ae89d8dd38a5b7e27241b31f3ad474ccb4ece88f2df7"
   },
   {
    "name": "passages",
-   "inputs": "149502a308db1ccb0b95a37e617a4560d2ab9a2d53553b6e2e6ac884a40c6e53",
-   "after": "1a2d76cd412f1c0ffabeaaf1b012a1297d6a7079a760052baccdf98cb2bda228"
+   "inputs": "fa266ac189c8b8823a4879bf9655b7311cc47999125edd9ffbd16402607d75b6",
+   "after": "fc90fedf6ce1a48f82f4eee24b64c124b5a8abad08b9ba521a472c4255f3ba93"
   },
   {
    "name": "feasts",
-   "inputs": "51323de51079b82edea5b809ce26ef6884be9b485bafe940debc13dc0e91e345",
-   "after": "5825e65c542bd7854732f3a9161e77742e948995e06433fd9b3bdad52aa96cfe"
+   "inputs": "12411ecf2343b1da96ea4bdfafd114652219a7e6c4278196e1c977c108cbf2cb",
+   "after": "1caa93fee49503a2a9192492f971a148a46d05babf29a068837ef167dc914778"
+  },
+  {
+   "name": "objects",
+   "inputs": "302218dfbe062f654579720a64590ab55d6433ca9e4f924c62235a98ae9bf236",
+   "after": "3d2ef18602a4c4e158e051a5a4c83cc5ab521bb79f058cc1787ce928bccfdd44"
   }
  ]
 }
