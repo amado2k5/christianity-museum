@@ -1,0 +1,421 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "media/cleveland-121708",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "e541c047f8a1342677d4dc8bee305dc943e17fd46bb4b8d20f0be3d8cf9c2676",
+   "reason": "A thick book has a dark cover and handwritten marks on its page edges. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-122543",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "8cc3bac3f0450cfc522e226291be4263644451b3514d78cdfb0c640548a8e27a",
+   "reason": "A small standing figure tops the long handle of a silver spoon. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-127719",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "1a3b8bd4b49c0c5e1927430ae0098630a3a91d002a3d8f6e5b85af22fac1cfe1",
+   "reason": "A round metal dish has a shallow rim and faint concentric lines. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-133249",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "4ee0e01c3bf69c9f8ee5a122f4e0cab807fbc3496f950cbc893ad5d9c8271f69",
+   "reason": "Two carved angels hold up a cross in a semicircular stone panel. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-135548",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "12da1b1d96423dc4e8e7d410062175ac71d4698735e4d9dc012e2694943a0cd2",
+   "reason": "A crowned figure wears a broad pink skirt with bands of flowers and a dark cape. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-146084",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "6953bfe4d904e151367f5b8e8af5ed584d0b44be2ea1bb1efb5bfa84f78ea1e2",
+   "reason": "A crowned figure holds a small vessel in both hands. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-147023",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "483538ad7333bd6dd4b890e31304472926490d5552a0f3c60d435082698b61ff",
+   "reason": "Two sides of a round medallion show a standing figure and a cross. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-150516",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "915e849507b02ded13974194a30b553e735231bf3a7449a310accd7fc59aa4c5",
+   "reason": "Two men in red robes stand beneath a figure in the clouds. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-159968",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "349390e70ab20c39ddf92249fc1f5e2bdcb469a7347cc32adbf6d36aff6644f6",
+   "reason": "A young figure holds a staff and lifts a tunic to show one leg. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-160940",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "beba0a51e92746cafc1bede5549d481f1352f90953c38394a3181b73010a98bd",
+   "reason": "A seated man with a halo holds an open book on a worn leaf. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/cleveland-95771",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "ea1ff4003c21b65e05eb42e88270a31a7d0147e264c7ab7f44d5b415b5358be2",
+   "reason": "Two red embroidered ribbons with tassels hang from a horizontal band. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-10439",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "415f59e9c022a5f54f64deb45296a93a71031769fbb3742b2822c38e3848b526",
+   "reason": "A crowd gathers on the shore as two figures stand in the water under a low sun. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-158393",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "19dafb3c4989a2043e22c72b12b6ab462c08ab4f32d6eec01974114a038bb4b2",
+   "reason": "Two angels flank a chalice on a square cloth with a dark lettered border. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-192135",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "a2b17f74c03294e8e286f7b7baf84ea71b905ea9be190b32267ab5b0b798215c",
+   "reason": "A tall silver cup has a domed lid and a stepped round foot. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-1923",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "4d79178477c2b7ea3db73ced4b105fd1ee752b210a934e656adc4a7568c1a3c5",
+   "reason": "A smooth metal chalice with a rounded bowl stands on a stepped foot. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-193238",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ad0f206bc0d32371a627acbddadde4779dd501dcf0101e188583907d519758c3",
+   "reason": "A bearded man in a long habit stands with his head tilted to one side. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-197090",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "4264f1c217005e804a54db95543c61d5ac08818ecb9c8fac90515bbb3ece4b1b",
+   "reason": "A gold sunburst surrounds a circular opening at the top of a tall stand. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-204325",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "d52cfe21d36c95bd45450dfc44a175486776f9942f8044e86c504e75d1d477d9",
+   "reason": "A small statue stands on a tall cylindrical pedestal beside a curtain. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-215040",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "bca60155d0addf8573dffa52a9e5d58e7065cf6cd8f0a7dec19c5ed77fa738d8",
+   "reason": "A small figure sits at the centre of a square of white floral lace. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-219968",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "0ce3cbe8564657018de6b7e43f20ee9b717bf099b38efac6e0db1f550bc25405",
+   "reason": "Five circular scenes decorate a cross-shaped textile. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-226633",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "237957f5f291eaa13a800a00eb3bc379d16e71d047e76f15b6bc8fb3ec324b1f",
+   "reason": "A standing figure is surrounded by gold vines on a purple cuff. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-228864",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "211a5ead7e9cfcbde96c4c7f3ee6e60892a457c3097bc2e25b00b84e15408858",
+   "reason": "Dense curling flowers in gold, blue and red cover a rounded vestment. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-228992",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "80f9dd31d3e0fc40bc2e421a25a31f737ab340e2f52cfd468515cbb709beed59",
+   "reason": "A dense pattern of coloured thread surrounds a central shield on a book cover. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-229490",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "e3fa601a594c9745864b93a29da7ba88ea4326522c1b3b21c30f9e85a5e85be4",
+   "reason": "Bands of red and gold floral patterns run vertically down a vestment. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-231813",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "02fc8acf065d5cfd99f380d1d9d2b81a94559bccdd83d94ee3e5435d999191e9",
+   "reason": "Three saints stand on the left panel beside a large round ornament on the right. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-317618",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "bfd37f136fe5ac7c78d9fd7fe9f094b614fcb02fd32b0df7172a25602e9d502b",
+   "reason": "Rows of figures look up at Christ in a red circle above them. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-317829",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "98c7140d8fe98180a43c490adaf561bce6016ebd0911543f42010b38184807d3",
+   "reason": "Two painted panels show a rider and the Virgin holding the Child. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-319",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "fa8f4fc54292b9b31f22decffcb420b38c9e1c19654c2a3f07d6e85947e381d1",
+   "reason": "An ornate blue and gold border surrounds a baptism scene inside a shallow basin. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-319019",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "0f6d5d6f384ad8b4411d6f4e975661c501da4bd84c9b8624db7fe09aef2b039b",
+   "reason": "A pointed wooden heart hangs from a broad white ribbon. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-323",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "5bde7d313ae3f30706f441266fd4a61a152e241d3fc8e128e2c17ff4f1763a66",
+   "reason": "A large heart encloses the lettering of a certificate framed by flowers and birds. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-40552",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "7942f8ca710d0eb498a8072f80d6a635962da5b72ca69d1f66d40f5d53a727ef",
+   "reason": "A string of dark and gold beads ends in a round pendant. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-464348",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "49acd10008ae073429337c7873ab4d628e36d9ef3ab6c1a1fb8e026f7b3ea2a7",
+   "reason": "A gold chalice has a wide bowl and an ornate stem with a faceted knob. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-464440",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "e38d358dabf05be8932c3892c515efdcf1eadd6353bd3b34b761b1dd1c5d26a7",
+   "reason": "A small group of figures is carved inside a round wooden bead. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-464587",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "872eaff5152650d411db40a1fa873bc3687276790da0cde9f400969c92fc2a88",
+   "reason": "A crowned figure sits upright in a long robe on a narrow throne. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-466129",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "b400a8c17b56c78043baeed3cead5cc9eb5a5a481e73ecec2576f6d2701d1930",
+   "reason": "Gilded figures stand under arches around a silver chalice. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-466251",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "cff941e3c4898063f18296e969c53ac214c12f71d75ec0d5f204e120d245218e",
+   "reason": "A gold cross has flared ends and circular panels at the centre and tips. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-468346",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "fa476b03c0d6ce589f023936d47f5a41c31ef0952c515a4b459856a28e5e4e18",
+   "reason": "A footed silver cup has an openwork outer layer of vines and figures. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-468539",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "77bb6d293b2d2c381aaffad81951a18cc98d13a5c3797cfc360544c4aded5437",
+   "reason": "Four haloed figures stand in a row within a green border. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-468972",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "eb4db351a86280246cb683fa83fcdf4901570b0ef27efa0ef9e406906b0abc67",
+   "reason": "A green chalice has a broken rim and a narrow stem above a flared foot. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-470520",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "8d3efaef9123ba849868f24d0834c8e986e32e207614ff61b80b7e9528d43bf8",
+   "reason": "A figure in a tall headdress holds a staff beside a smaller kneeling figure. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-474850",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "d450ab44e8ef5937962b909dd983640f655af4949892e7d86e46b213bc27c8ec",
+   "reason": "Rows of dark writing run across an irregular brown pottery shard. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-474958",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "3650d52741b449b77af74155daed6a999101cd8d8a11643c8d259b85839b00c6",
+   "reason": "A sheet of papyrus with lines of handwriting has several large gaps. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-475416",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "ed2c9f9f36df16cbb3c3e6d7d8d85c5b87673265f7c8a46498d4ec65813b47ca",
+   "reason": "A round clay flask with two loop handles bears a worn relief. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-477148",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "dbb9468337a8b8b870818eb93919f6abf183f72cff6263f81ade471d0d775e90",
+   "reason": "Birds and trees flank a tall red and green arch on a manuscript leaf. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-478665",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "c787efef4b4811f87610bf2ccfbcf7bab69bb59ca30403cbdbd0490a7a1dc695",
+   "reason": "Two facing pages show a reclining figure and two figures standing beside a table. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-479631",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "47ef253183ca07ed0e3d9dc4ceb86695498689e6ee198483756bfe348eba20a7",
+   "reason": "Faint lines of writing cover a brown fragment with torn edges and holes. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-539",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "56461623dc43f6e6a9c8c3f361515933dd9bde2f0136e822641a3d31e274302f",
+   "reason": "A framed certificate has a large central heart and two small hearts at the bottom. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-680974",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "45e834c45a577d6e8d915d610b855f3fce71d31a81c600638552a036930fca2b",
+   "reason": "A blue and white jar has a winged emblem in a panel between floral bands. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-693765",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "a3c91b91530148ffbfc88b39f7db70546958994b7145d695800157628f713dba",
+   "reason": "Columns of names fill pairs of coloured arches across two open pages. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-764092",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "people-alive-and-free",
+   "saw": "07e857cfb0cf0bac21db7a134a52a574735d6cb4017d80eae06dd2d42baf693c",
+   "reason": "A crowned woman in a patterned robe stands beside a kneeling figure in a wooded landscape. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-769318",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "294718971f21259a638425a1608393062df019725c85dc7313c8c8b6532bdc31",
+   "reason": "Raised silver scrolls surround a round emblem on the cover of a missal. The photograph shows a catalogue object with no modern casualties or detainees."
+  },
+  {
+   "id": "media/met-910054",
+   "reader": "Gemini, image reader",
+   "date": "2026-12-28",
+   "answer": "no-people",
+   "saw": "1e25a7c68e9bd55e0c6abd2e589630308fb10dd328dbd7e9aa6607396a0cf478",
+   "reason": "Two circular patterns and diagonal grooves decorate a brown book-shaped box. The photograph shows a catalogue object with no modern casualties or detainees."
+  }
+ ]
+}

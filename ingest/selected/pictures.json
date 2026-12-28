@@ -1,0 +1,944 @@
+{
+ "v": 1,
+ "about": "Catalogue photographs with alt text from visual inspection. No person has checked these records.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "media/met-468346",
+   "kind": "photograph",
+   "label": "The Antioch \"Chalice\"",
+   "file": "images/museums/met/468346.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/468346",
+   "credit": "The Metropolitan Museum of Art — The Cloisters Collection, 1950",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/468346",
+     "loc": "object 468346"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-122543",
+   "kind": "photograph",
+   "label": "Apostle Spoon",
+   "file": "images/museums/cleveland/122543.jpg",
+   "page": "https://clevelandart.org/art/1942.803",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.803",
+     "loc": "object 122543"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-466129",
+   "kind": "photograph",
+   "label": "The Attarouthi Treasure - Chalice",
+   "file": "images/museums/met/466129.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/466129",
+   "credit": "The Metropolitan Museum of Art — Purchase, Rogers Fund and Henry J. and Drue E. Heinz Foundation, Norbert Schimmel and Lila Acheson Wallace Gifts, 1986",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/466129",
+     "loc": "object 466129"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-10439",
+   "kind": "photograph",
+   "label": "Baptism",
+   "file": "images/museums/met/10439.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/10439",
+   "credit": "William P. Chappel — The Metropolitan Museum of Art — The Edward W. C. Arnold Collection of New York Prints, Maps, and Pictures, Bequest of Edward W. C. Arnold, 1954",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/10439",
+     "loc": "object 10439"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-319",
+   "kind": "photograph",
+   "label": "Baptismal Basin",
+   "file": "images/museums/met/319.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/319",
+   "credit": "The Metropolitan Museum of Art — Gift of Mrs. Robert W. de Forest, 1911",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/319",
+     "loc": "object 319"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-323",
+   "kind": "photograph",
+   "label": "Baptismal Certificate",
+   "file": "images/museums/met/323.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/323",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/323",
+     "loc": "object 323"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-910054",
+   "kind": "photograph",
+   "label": "Bible box in book form",
+   "file": "images/museums/met/910054.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/910054",
+   "credit": "The Metropolitan Museum of Art — Gift of Lynn and Bruce Heckman",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/910054",
+     "loc": "object 910054"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-319019",
+   "kind": "photograph",
+   "label": "Bible Marker",
+   "file": "images/museums/met/319019.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/319019",
+   "credit": "The Metropolitan Museum of Art — Ralph T. Coe Collection, Gift of Ralph T. Coe Foundation for the Arts, 2011",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/319019",
+     "loc": "object 319019"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-539",
+   "kind": "photograph",
+   "label": "Birth, Baptismal, and Marriage Certificate",
+   "file": "images/museums/met/539.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/539",
+   "credit": "The Metropolitan Museum of Art — Gift of Mrs. Robert W. de Forest, 1933",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/539",
+     "loc": "object 539"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-466251",
+   "kind": "photograph",
+   "label": "Processional Cross",
+   "file": "images/museums/met/466251.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/466251",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1993",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/466251",
+     "loc": "object 466251"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-693765",
+   "kind": "photograph",
+   "label": "Gospel Book",
+   "file": "images/museums/met/693765.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/693765",
+   "credit": "The Metropolitan Museum of Art — The Cloisters Collection and Director's Fund, 2015",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/693765",
+     "loc": "object 693765"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-215040",
+   "kind": "photograph",
+   "label": "Chalice veil depicting Saint Blaise, patron saint of Dubrovnik.",
+   "file": "images/museums/met/215040.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/215040",
+   "credit": "The Metropolitan Museum of Art — The Nuttall Collection, Gift of Mrs. Magdalena Nuttall, 1908",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/215040",
+     "loc": "object 215040"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-228864",
+   "kind": "photograph",
+   "label": "Chasuble",
+   "file": "images/museums/met/228864.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/228864",
+   "credit": "The Metropolitan Museum of Art — Gift of Charles D. Dickey, 1962",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/228864",
+     "loc": "object 228864"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-229490",
+   "kind": "photograph",
+   "label": "Chasuble",
+   "file": "images/museums/met/229490.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/229490",
+   "credit": "The Metropolitan Museum of Art — Gift of Mrs. William Sloane Coffin, 1975",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/229490",
+     "loc": "object 229490"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-192135",
+   "kind": "photograph",
+   "label": "Communion cup with paten cover",
+   "file": "images/museums/met/192135.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/192135",
+   "credit": "John Morley — The Metropolitan Museum of Art — Rogers Fund, 1913",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/192135",
+     "loc": "object 192135"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-468972",
+   "kind": "photograph",
+   "label": "Chalice",
+   "file": "images/museums/met/468972.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/468972",
+   "credit": "The Metropolitan Museum of Art — Gift of James Douglas, 1890",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/468972",
+     "loc": "object 468972"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-769318",
+   "kind": "photograph",
+   "label": "Missale Romanum (Roman Missal)",
+   "file": "images/museums/met/769318.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/769318",
+   "credit": "Unknown — The Metropolitan Museum of Art — Purchase, Nancy Dunn Revocable Trust Gift, 2018",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/769318",
+     "loc": "object 769318"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-317829",
+   "kind": "photograph",
+   "label": "Double Diptych Icon Pendant",
+   "file": "images/museums/met/317829.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/317829",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1997",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/317829",
+     "loc": "object 317829"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-228992",
+   "kind": "photograph",
+   "label": "The Bible, The Book of Common Prayer, The Book of Psalms with Royal Stuart arms",
+   "file": "images/museums/met/228992.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/228992",
+   "credit": "Robert Barker; Company of Stationers — The Metropolitan Museum of Art — Gift of Irwin Untermyer, 1964",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/228992",
+     "loc": "object 228992"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-464587",
+   "kind": "photograph",
+   "label": "Enthroned Virgin",
+   "file": "images/museums/met/464587.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/464587",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/464587",
+     "loc": "object 464587"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-317618",
+   "kind": "photograph",
+   "label": "Book of the Gospels",
+   "file": "images/museums/met/317618.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/317618",
+   "credit": "Northern Highlands artist — The Metropolitan Museum of Art — Rogers Fund, 1998",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/317618",
+     "loc": "object 317618"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-477148",
+   "kind": "photograph",
+   "label": "Double-Sided Gospel Leaf",
+   "file": "images/museums/met/477148.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/477148",
+   "credit": "The Metropolitan Museum of Art — Purchase, Oscar de la Renta Ltd. Gift, 2006",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/477148",
+     "loc": "object 477148"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-475416",
+   "kind": "photograph",
+   "label": "Ampulla (Flask) of Saint Menas",
+   "file": "images/museums/met/475416.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/475416",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/475416",
+     "loc": "object 475416"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-478665",
+   "kind": "photograph",
+   "label": "Four Gospels in Armenian",
+   "file": "images/museums/met/478665.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/478665",
+   "credit": "The Metropolitan Museum of Art — Purchase, Fletcher Fund, Hagop Kevorkian Fund Gift, in memory of Hagop Kevorkian, Tianaderrah Foundation, B.H. Breslauer Foundation, Aso O. Tavitian, Karen Bedrosian Richardson, Elizabeth Mugar Eveillard and Arax Simsarian Gifts and funds from various donors, 2010",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/478665",
+     "loc": "object 478665"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-219968",
+   "kind": "photograph",
+   "label": "Chalice cover",
+   "file": "images/museums/met/219968.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/219968",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/219968",
+     "loc": "object 219968"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-468539",
+   "kind": "photograph",
+   "label": "Leaf from a Gospel Book with Four Standing Evangelists",
+   "file": "images/museums/met/468539.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/468539",
+   "credit": "The Metropolitan Museum of Art — Gift of Dr. J.C. Burnett, 1957",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/468539",
+     "loc": "object 468539"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-160940",
+   "kind": "photograph",
+   "label": "Single Leaf from a Gospel Book with a Portrait of Saint Luke",
+   "file": "images/museums/cleveland/160940.jpg",
+   "page": "https://clevelandart.org/art/1999.212",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1999.212",
+     "loc": "object 160940"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-121708",
+   "kind": "photograph",
+   "label": "Gospel Book with Commentaries",
+   "file": "images/museums/cleveland/121708.jpg",
+   "page": "https://clevelandart.org/art/1942.152",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1942.152",
+     "loc": "object 121708"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-464440",
+   "kind": "photograph",
+   "label": "Half of a Prayer Bead with the Prayer of the Rosary",
+   "file": "images/museums/met/464440.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/464440",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/464440",
+     "loc": "object 464440"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-464348",
+   "kind": "photograph",
+   "label": "Chalice",
+   "file": "images/museums/met/464348.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/464348",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1917",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/464348",
+     "loc": "object 464348"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-150516",
+   "kind": "photograph",
+   "label": "Icon of Saints Boris and Gleb",
+   "file": "images/museums/cleveland/150516.jpg",
+   "page": "https://clevelandart.org/art/1981.70",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1981.70",
+     "loc": "object 150516"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-680974",
+   "kind": "photograph",
+   "label": "Jar with the emblem of the Order of Saint Augustine",
+   "file": "images/museums/met/680974.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/680974",
+   "credit": "The Metropolitan Museum of Art — Gift of R. Albuquerque, 2016",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/680974",
+     "loc": "object 680974"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/cleveland-95771",
+   "kind": "photograph",
+   "label": "Bible Mark (One of Four)",
+   "file": "images/museums/cleveland/95771.jpg",
+   "page": "https://clevelandart.org/art/1916.1462",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1916.1462",
+     "loc": "object 95771"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-479631",
+   "kind": "photograph",
+   "label": "Fragment of the Gospel of St. John 2:11-22",
+   "file": "images/museums/met/479631.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/479631",
+   "credit": "The Metropolitan Museum of Art — Gift of Egypt Exploration Fund, 1909",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/479631",
+     "loc": "object 479631"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-474850",
+   "kind": "photograph",
+   "label": "Ostrakon with a Letter from Ananias to Priests",
+   "file": "images/museums/met/474850.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/474850",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1914",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/474850",
+     "loc": "object 474850"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-474958",
+   "kind": "photograph",
+   "label": "Papyrus Fragment of a Letter to Bishop Pesenthius",
+   "file": "images/museums/met/474958.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/474958",
+   "credit": "The Metropolitan Museum of Art — Rogers Fund, 1914",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/474958",
+     "loc": "object 474958"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-226633",
+   "kind": "photograph",
+   "label": "Liturgical cuff (Epimanikion)",
+   "file": "images/museums/met/226633.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/226633",
+   "credit": "The Metropolitan Museum of Art — Gift of George Blumenthal, 1941",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/226633",
+     "loc": "object 226633"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-133249",
+   "kind": "photograph",
+   "label": "Lunette with Two Angels Supporting a Pendant Cross",
+   "file": "images/museums/cleveland/133249.jpg",
+   "page": "https://clevelandart.org/art/1955.63",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1955.63",
+     "loc": "object 133249"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-147023",
+   "kind": "photograph",
+   "label": "Pilgrim's Medallion with Saint Symeon the Younger",
+   "file": "images/museums/cleveland/147023.jpg",
+   "page": "https://clevelandart.org/art/1972.52",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1972.52",
+     "loc": "object 147023"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-197090",
+   "kind": "photograph",
+   "label": "Monstrance",
+   "file": "images/museums/met/197090.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/197090",
+   "credit": "Diego de Atienza — The Metropolitan Museum of Art — The Friedsam Collection, Bequest of Michael Friedsam, 1931",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/197090",
+     "loc": "object 197090"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-764092",
+   "kind": "photograph",
+   "label": "Our Lady of Mercy, called “The Pilgrim of Quito”",
+   "file": "images/museums/met/764092.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/764092",
+   "credit": "Unknown — The Metropolitan Museum of Art — Gift of James Kung Wei Li, in memory of Ambassador and Mme Ti-Tsun Li, Republic of China, 2018",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/764092",
+     "loc": "object 764092"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-135548",
+   "kind": "photograph",
+   "label": "Our Lady of the Rosary",
+   "file": "images/museums/cleveland/135548.jpg",
+   "page": "https://clevelandart.org/art/1958.73",
+   "credit": "José Rafael Aragón (New Mexican [born Mexico], 1796–1862) — The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1958.73",
+     "loc": "object 135548"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-127719",
+   "kind": "photograph",
+   "label": "Paten (Dedicated to Saint Sergius) from the Beth Misona Treasure",
+   "file": "images/museums/cleveland/127719.jpg",
+   "page": "https://clevelandart.org/art/1950.381",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1950.381",
+     "loc": "object 127719"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-1923",
+   "kind": "photograph",
+   "label": "Chalice",
+   "file": "images/museums/met/1923.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/1923",
+   "credit": "Timothy Bridgen — The Metropolitan Museum of Art — Rogers Fund, 1942",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/1923",
+     "loc": "object 1923"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-470520",
+   "kind": "photograph",
+   "label": "Pilgrim's Badge: Saint Cornelius",
+   "file": "images/museums/met/470520.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/470520",
+   "credit": "The Metropolitan Museum of Art — The Cloisters Collection, 1999",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/470520",
+     "loc": "object 470520"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-40552",
+   "kind": "photograph",
+   "label": "Rosary",
+   "file": "images/museums/met/40552.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/40552",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1912",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/40552",
+     "loc": "object 40552"
+    }
+   ],
+   "x": {
+    "no_preview": false
+   }
+  },
+  {
+   "id": "media/met-158393",
+   "kind": "photograph",
+   "label": "Chalice veil",
+   "file": "images/museums/met/158393.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/158393",
+   "credit": "The Metropolitan Museum of Art — Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Mrs. Edward S. Harkness in memory of her mother, Elizabeth Greenman Stillman, 1931",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/158393",
+     "loc": "object 158393"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-146084",
+   "kind": "photograph",
+   "label": "Saint Elizabeth of Hungary",
+   "file": "images/museums/cleveland/146084.jpg",
+   "page": "https://clevelandart.org/art/1971.274",
+   "credit": "Mätthaus Kreniss (German) — The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1971.274",
+     "loc": "object 146084"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-193238",
+   "kind": "photograph",
+   "label": "Saint Francis of Assisi",
+   "file": "images/museums/met/193238.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/193238",
+   "credit": "The Metropolitan Museum of Art — Gift of J. Pierpont Morgan, 1916",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/193238",
+     "loc": "object 193238"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/cleveland-159968",
+   "kind": "photograph",
+   "label": "Saint Roch",
+   "file": "images/museums/cleveland/159968.jpg",
+   "page": "https://clevelandart.org/art/1997.239",
+   "credit": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "url": "https://clevelandart.org/art/1997.239",
+     "loc": "object 159968"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-231813",
+   "kind": "photograph",
+   "label": "Diptych",
+   "file": "images/museums/met/231813.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/231813",
+   "credit": "Master BP — The Metropolitan Museum of Art — Gift of Joan B. Grynbaum, in memory of Bruce B. Grynbaum, 2006",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/231813",
+     "loc": "object 231813"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  },
+  {
+   "id": "media/met-204325",
+   "kind": "photograph",
+   "label": "Virgin of Quito",
+   "file": "images/museums/met/204325.jpg",
+   "page": "http://www.metmuseum.org/art/collection/search/204325",
+   "credit": "Bernardo Legarda; Miguel de Santiago — The Metropolitan Museum of Art — Gift of Loretta Hines Howard, 1964",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "url": "http://www.metmuseum.org/art/collection/search/204325",
+     "loc": "object 204325"
+    }
+   ],
+   "x": {
+    "no_preview": true
+   }
+  }
+ ]
+}
