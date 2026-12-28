@@ -54,3 +54,11 @@ Gemini checked the record metadata on 27 December 2026. The [download](second-re
 | Moravian Easter litany | The extraction matched the first part of the litany. The numbers are the museum’s own. |
 | Gospel of Matthew | This work has a passage with ten versions. The work itself has no version table. |
 | Licence and coverage | For a single-licence file the selected importer takes its terms from the manifest. For a mixed file the record names the version it uses, and each version keeps its own terms. All references from the packet resolve. The next packets need their own review for regional coverage. |
+
+## R-07 · Gemini, 28 December 2026
+
+Gemini checked the internal consistency of the nine catalogue packets. Codex compared the flagged entries to the Met’s open-data rows. No person checked the pages.
+
+The source rows give 1870s for the baptism painting, which now uses decade precision. The pendant 317829, Kongo figure 318319 and Goa figure 923382 retain the holder’s display dates. Their numeric bounds would misstate the period. The cover of the Roman Missal 769318 has distinct city, country and culture fields. The page now identifies the conflict.
+
+The triple cross records the different centuries of the figures. The pendant 464571 uses the holder’s place of manufacture. The box 910054 has no accession year in that row. The catalogue’s spellings and measurements are retained. The existing protected flags stay in force.

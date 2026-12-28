@@ -58,7 +58,7 @@ MET = {
  204325: ('statue', 'virgin-of-quito', 'A carved figure that is called the Virgin of Quito, from Ecuador.', [C]),
  204305: ('figurine', 'christ-child-from-a-nativity', 'A figure of the Christ child from a nativity scene. The holder names Caspicara (Manuel Chil) as its maker.', [('related_to', F + 'christmas')]),
  764092: ('painting', 'our-lady-of-mercy-cuzco', 'A painting from Cuzco in Peru. Its title names Mary "The Pilgrim of Quito".', [C]),
- 769318: ('bookbinding', 'cover-of-a-roman-missal', 'The silver cover of a Roman Missal, the book for the Mass. The holder names Peru.', [CATH]),
+ 769318: ('bookbinding', 'cover-of-a-roman-missal', 'The silver cover of a Roman Missal, the book for the Mass. The holder gives conflicting place information.', [CATH]),
  323: ('document', 'baptismal-certificate', 'A certificate of a baptism in the United States in 1807.', [C]),
  539: ('document', 'birth-baptism-and-marriage-certificate', 'One sheet for a birth, a baptism and a marriage, made in the United States in 1819.', [C]),
  1923: ('vessel', 'pewter-chalice', 'A chalice of pewter, made in the United States.', [C]),
@@ -148,6 +148,8 @@ def one(v):
 def dates(shown, a, b):
     """The years as the holder gives them; "about" when the words of the holder say so, or name a span."""
     a, b = int(a), int(b)
+    if a == b and re.fullmatch(r'\d{3}0s', shown):
+        return {'start': {'y': a, 'p': 'decade'}}
     if a == b:
         return {'start': {'y': a, **({'p': 'circa'} if re.search(r'ca\.|c\.|\?|about|0s\b', shown) else {})}}
     return {'start': {'y': a, 'p': 'circa'}, 'end': {'y': b, 'p': 'circa'}}
@@ -172,6 +174,13 @@ def rows():
 def record(holder, number, row, label, url, shown, span, facts, history):
     kind, slug, tie, rel = row[:4]
     name, _, source, path = HOLDERS[holder]
+    if holder == 'met' and number == 769318:
+        # The catalogue gives Antwerp as the city and Peru as the country.
+        # Keep the fields separate until the holder resolves the conflict.
+        facts = [(k, 'The holder lists the culture as Peruvian, the city as Antwerp and the country as Peru. The place is unclear.' if k == 'origin' else v) for k, v in facts]
+    if holder == 'met' and number in (317829, 318319, 923382):
+        # The numerical fields do not match the precision or bounds of the display date.
+        span = {}
     every = [*facts, ('date in the words of the holder', shown or 'The holder gives no date.'), ('history', history or HISTORY)]
     return {'id': f'object/{slug}-{holder}-{number}', **({'flags': ['prophet-depiction']} if holder == 'cleveland' and str(number) == '121633' else {}), 'file': path, 'kind': kind, 'label': label, 'tie': tie, **span,
             'rel': [['held_by', f'holder/{name}']] + [list(r) for r in rel],

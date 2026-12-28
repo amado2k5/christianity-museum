@@ -735,7 +735,11 @@
   {
    "id": "axis/time/nagasaki-kongo-and-the-guarani",
    "under": "Time",
-   "name": "Nagasaki, Kongo and the Guaraní"
+   "name": "Nagasaki, Kongo and the Guaraní",
+   "has": [
+    "place/nagasaki",
+    "object/triple-crucifix-kongo-met-318331"
+   ]
   },
   {
    "id": "axis/time/toleration-and-enlightenment",
@@ -745,7 +749,10 @@
   {
    "id": "axis/time/slavery-and-abolition",
    "under": "Time",
-   "name": "slavery and abolition"
+   "name": "slavery and abolition",
+   "has": [
+    "work/slave-songs-of-the-united-states"
+   ]
   },
   {
    "id": "axis/time/the-great-mission-century",
@@ -1010,7 +1017,11 @@
   {
    "id": "axis/texts/the-apostolic-fathers",
    "under": "Texts",
-   "name": "the Apostolic Fathers"
+   "name": "the Apostolic Fathers",
+   "has": [
+    "work/didache",
+    "passage/didache-9"
+   ]
   },
   {
    "id": "axis/texts/greek-latin-syriac-coptic-armenian-ethiopic-and",
@@ -1029,7 +1040,12 @@
   {
    "id": "axis/texts/liturgies",
    "under": "Texts",
-   "name": "liturgies"
+   "name": "liturgies",
+   "has": [
+    "work/moravian-liturgy",
+    "passage/moravian-easter-litany",
+    "work/lenten-triodion"
+   ]
   },
   {
    "id": "axis/texts/lives-of-saints",
@@ -1039,7 +1055,10 @@
   {
    "id": "axis/texts/reformation-confessions",
    "under": "Texts",
-   "name": "Reformation confessions"
+   "name": "Reformation confessions",
+   "has": [
+    "work/french-confession"
+   ]
   },
   {
    "id": "axis/texts/hymns",
@@ -1063,27 +1082,48 @@
   {
    "id": "axis/practice/baptism-eucharist-confession-marriage-ordination-burial",
    "under": "Practice",
-   "name": "baptism, eucharist, confession, marriage, ordination, burial"
+   "name": "baptism, eucharist, confession, marriage, ordination, burial",
+   "has": [
+    "work/didache",
+    "object/baptismal-basin-mexico-met-319",
+    "object/birth-baptism-and-marriage-certificate-met-539",
+    "passage/didache-9"
+   ]
   },
   {
    "id": "axis/practice/the-hours",
    "under": "Practice",
-   "name": "the hours"
+   "name": "the hours",
+   "has": [
+    "object/book-of-hours-paris-cleveland-121801"
+   ]
   },
   {
    "id": "axis/practice/fasting",
    "under": "Practice",
-   "name": "fasting"
+   "name": "fasting",
+   "has": [
+    "feast/fast-of-nineveh",
+    "work/didache"
+   ]
   },
   {
    "id": "axis/practice/the-year-in-the-gregorian-julian-coptic",
    "under": "Practice",
-   "name": "the year in the Gregorian, Julian, Coptic, Ethiopian and Armenian calendars"
+   "name": "the year in the Gregorian, Julian, Coptic, Ethiopian and Armenian calendars",
+   "has": [
+    "feast/coptic-new-year",
+    "feast/ethiopian-new-year",
+    "feast/easter"
+   ]
   },
   {
    "id": "axis/practice/easter-and-its-computation",
    "under": "Practice",
-   "name": "Easter and its computation"
+   "name": "Easter and its computation",
+   "has": [
+    "feast/easter"
+   ]
   },
   {
    "id": "axis/practice/pilgrimage-jerusalem-rome-santiago-lalibela-guadalupe-sinai",
@@ -1098,7 +1138,11 @@
   {
    "id": "axis/practice/icons-relics-crosses",
    "under": "Practice",
-   "name": "icons, relics, crosses"
+   "name": "icons, relics, crosses",
+   "has": [
+    "object/icon-of-boris-and-gleb-cleveland-150516",
+    "object/byzantine-processional-cross-met-466251"
+   ]
   },
   {
    "id": "axis/practice/service-schools-hospitals",
@@ -1118,7 +1162,13 @@
   {
    "id": "axis/arts/icons-mosaics-manuscripts-glass-textiles-khachkars-processional",
    "under": "Arts",
-   "name": "icons, mosaics, manuscripts, glass, textiles, khachkars, processional crosses, retablos, posters"
+   "name": "icons, mosaics, manuscripts, glass, textiles, khachkars, processional crosses, retablos, posters",
+   "has": [
+    "object/greek-gospel-book-cleveland-121708",
+    "object/gold-glass-peter-and-paul-met-463547",
+    "object/woven-icon-of-the-virgin-cleveland-143165",
+    "object/processional-cross-walters-54-2894"
+   ]
   },
   {
    "id": "axis/arts/chant-byzantine-gregorian-syriac-coptic-ethiopian-zema",

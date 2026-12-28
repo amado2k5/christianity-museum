@@ -1121,14 +1121,6 @@
    "kind": "icon",
    "label": "Double Diptych Icon Pendant",
    "tie": "An icon from Ethiopia that opens and closes, made as a pendant.",
-   "start": {
-    "y": 1700,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1800,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
@@ -1452,14 +1444,6 @@
    "kind": "figurine",
    "label": "Christ figure",
    "tie": "A brass figure of Christ by a Kongo artist.",
-   "start": {
-    "y": 1700,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1897,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
@@ -1586,14 +1570,6 @@
    "kind": "statue",
    "label": "Virgin and Child",
    "tie": "A silver figure of Mary and the child from Goa in India.",
-   "start": {
-    "y": 1650,
-    "p": "circa"
-   },
-   "end": {
-    "y": 1699,
-    "p": "circa"
-   },
    "rel": [
     [
      "held_by",
@@ -2618,7 +2594,7 @@
    "file": "datasets/museums/MetObjects.csv",
    "kind": "bookbinding",
    "label": "Missale Romanum (Roman Missal)",
-   "tie": "The silver cover of a Roman Missal, the book for the Mass. The holder names Peru.",
+   "tie": "The silver cover of a Roman Missal, the book for the Mass. The holder gives conflicting place information.",
    "start": {
     "y": 1705,
     "p": "circa"
@@ -2656,7 +2632,7 @@
     },
     {
      "k": "origin",
-     "v": "Peruvian; Antwerp, Peru"
+     "v": "The holder lists the culture as Peruvian, the city as Antwerp and the country as Peru. The place is unclear."
     },
     {
      "k": "came to the museum",
@@ -2983,7 +2959,7 @@
    "tie": "An American painter showed a baptism in a river.",
    "start": {
     "y": 1870,
-    "p": "circa"
+    "p": "decade"
    },
    "rel": [
     [
