@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "by": "Codex",
+ "model": "Codex",
+ "records": [
+  {
+   "id": "topic/bible-translation-in-africa",
+   "file": "articles/doaj/bible-translation-indigenous-languages.jsonl",
+   "kind": "subject",
+   "label": "Bible translation in African languages",
+   "tie": "African interpreters take part in translating the Bible.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "S. V. Coertze examines who receives credit for this work. He argues that African churches should take an active role in translations into languages that still lack them."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "Akinyemi O. Alawode and colleagues discuss translations of the New Testament and their role in missions."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "The World English Bible includes the Gospel of Luke in its New Testament."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "work/gospel-of-luke",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/16a4ab8c76364ddcbe6f56f7584243f6",
+     "loc": "S V Coertze, 2008, abstract of The African agent discovered: The recognition and involvement of the African biblical interpreter in Bible translation"
+    },
+    {
+     "id": "source/doaj",
+     "url": "https://doaj.org/article/0e819d9389f04713a50da54f9ca0f55c",
+     "loc": "Akinyemi O. Alawode, 2024, abstract of Understanding Christian translation and its missiological relevance"
+    },
+    {
+     "id": "source/world-english-bible",
+     "loc": "New Testament, Gospel of Luke"
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
+  },
+  {
+   "id": "topic/church-chant-in-ukraine",
+   "file": "articles/doaj/byzantine-chant.jsonl",
+   "kind": "music",
+   "label": "Church chant in Ukraine",
+   "tie": "The history of church chant is part of the search for liturgical roots in Ukraine.",
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Daria Morozova examines how writers in the nineteenth and twentieth centuries told the histories of Christian chant. She argues that some accounts of a lost unity served later efforts to renew local traditions. The study names Byzantine, Gregorian and Znamenny chant among its subjects."
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/orthodox-church-of-ukraine"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/doaj",
+     "url": "https://skhid.kubg.edu.ua/article/view/180794",
+     "loc": "Daria Morozova, 2019, abstract of Melos of the Undivided Church. Notes on the Interchurch Researches of Early Music"
+    }
+   ]
+  }
+ ]
+}

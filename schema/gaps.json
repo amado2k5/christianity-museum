@@ -1072,7 +1072,10 @@
   {
    "id": "axis/texts/modern-bible-translation-in-the-languages-of",
    "under": "Texts",
-   "name": "modern Bible translation in the languages of the world"
+   "name": "modern Bible translation in the languages of the world",
+   "has": [
+    "topic/bible-translation-in-africa"
+   ]
   },
   {
    "id": "axis/texts/apocryphal-books-labelled-by-which-church-receives",
@@ -1173,7 +1176,10 @@
   {
    "id": "axis/arts/chant-byzantine-gregorian-syriac-coptic-ethiopian-zema",
    "under": "Arts",
-   "name": "chant (Byzantine, Gregorian, Syriac, Coptic, Ethiopian zema, Armenian, Znamenny), polyphony, hymns, spirituals, gospel, and new music"
+   "name": "chant (Byzantine, Gregorian, Syriac, Coptic, Ethiopian zema, Armenian, Znamenny), polyphony, hymns, spirituals, gospel, and new music",
+   "has": [
+    "topic/church-chant-in-ukraine"
+   ]
   },
   {
    "id": "axis/life/childhood-women-monks-and-nuns-clergy-and",
