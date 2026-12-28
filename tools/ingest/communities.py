@@ -609,6 +609,8 @@ def main():
                     x.pop()
         else:
             r['x'] = {'s': {'desc': 0}}
+        if any(x['id'] == 'source/shembe-hymns' for x in src):
+            r['unfiled'] = 'The article names no version of the licence. Its pages are cited for facts only.'
         r['src'] = src
         records.append(r)
 

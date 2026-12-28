@@ -3484,7 +3484,6 @@
    "src": [
     {
      "id": "source/shembe-hymns",
-     "line": "articles/thin/shembe-hymns-literator.pdf",
      "loc": "page 2 of the file",
      "url": "https://literator.org.za/index.php/literator/article/download/1069/1582"
     }
@@ -3494,7 +3493,8 @@
      "related_to",
      "tradition/christianity"
     ]
-   ]
+   ],
+   "unfiled": "The article names no version of the licence. Its pages are cited for facts only."
   },
   {
    "id": "place/norfolk-island",

@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#A82410"/><rect x="11" y="12" width="11" height="40" fill="#FFFFFF"/><rect x="26" y="12" width="11" height="40" fill="#FFFFFF"/><rect x="41" y="12" width="11" height="40" fill="#FFFFFF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"
+     viewBox="0 0 64 64" fill="#E1EAFB">
+  <rect width="64" height="64" fill="#A82410"/>
+  <path fill-rule="evenodd"
+        d="M10 54 V16 L16 10 H48 L54 16 V54 Z
+           M16 46 H24 V25 A4 4 0 0 0 16 25 Z
+           M28 46 H36 V25 A4 4 0 0 0 28 25 Z
+           M40 46 H48 V25 A4 4 0 0 0 40 25 Z"/>
+</svg>

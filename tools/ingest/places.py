@@ -186,6 +186,8 @@ def main():
         elif 'names' in r:
             for x in r['names']:
                 del x['s']
+        if any(x['id'] == 'source/shembe-hymns' for x in src):
+            r['unfiled'] = 'The article names no version of the licence. Its pages are cited for facts only.'
         r['src'] = src
         # Every place stands with the religion as a whole; the churches, texts, feasts and objects name it from their side.
         r['rel'] = [['related_to', 'tradition/christianity', {'s': t}] if len(src) > 1 else ['related_to', 'tradition/christianity']]

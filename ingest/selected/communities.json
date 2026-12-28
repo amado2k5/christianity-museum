@@ -4010,7 +4010,6 @@
    "src": [
     {
      "id": "source/shembe-hymns",
-     "line": "articles/thin/shembe-hymns-literator.pdf",
      "loc": "page 1 of the file",
      "url": "https://literator.org.za/index.php/literator/article/download/1069/1582"
     },
@@ -4022,11 +4021,11 @@
     },
     {
      "id": "source/shembe-hymns",
-     "line": "articles/thin/shembe-hymns-literator.pdf",
      "loc": "page 2 of the file",
      "url": "https://literator.org.za/index.php/literator/article/download/1069/1582"
     }
-   ]
+   ],
+   "unfiled": "The article names no version of the licence. Its pages are cited for facts only."
   },
   {
    "id": "tradition/old-believers",
