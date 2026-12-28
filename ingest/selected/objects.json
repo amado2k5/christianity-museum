@@ -1,0 +1,6125 @@
+{
+ "v": 1,
+ "about": "Order R-07: objects of four museums, chosen by the title, the department, the date and the place in the record of the holder.",
+ "by": "tools/ingest/objects.py: the sentences are written in the script, the numbers and places are read in the harvest",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "museum",
+   "label": "The Metropolitan Museum of Art",
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "the name of the museum in its open data"
+    }
+   ]
+  },
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "museum",
+   "label": "The Cleveland Museum of Art",
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "the name of the museum in its open data"
+    }
+   ]
+  },
+  {
+   "id": "holder/national-gallery-of-art",
+   "file": "datasets/git/NationalGalleryOfArt__opendata.tar.gz",
+   "kind": "museum",
+   "label": "National Gallery of Art, Washington",
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "loc": "the name of the museum in its open data"
+    }
+   ]
+  },
+  {
+   "id": "object/flask-of-saint-menas-met-475416",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "Ampulla (Flask) of Saint Menas",
+   "tie": "A clay flask with Saint Menas, made in Egypt.",
+   "start": {
+    "y": 610,
+    "p": "circa"
+   },
+   "end": {
+    "y": 650,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.194.2291"
+    },
+    {
+     "k": "material",
+     "v": "Earthenware, molded"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 3 3/8 x 2 11/16 x 11/16 in. (8.5 x 6.9 x 1.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine (Egypt)"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 610–50"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 475416",
+     "url": "https://www.metmuseum.org/art/collection/search/475416"
+    }
+   ]
+  },
+  {
+   "id": "object/letter-to-bishop-pesenthius-met-474958",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "document",
+   "label": "Papyrus Fragment of a Letter to Bishop Pesenthius",
+   "tie": "A letter on papyrus to a bishop in Egypt, in the seventh century.",
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 699,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "14.1.489"
+    },
+    {
+     "k": "material",
+     "v": "Papyrus with ink"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 4 x 6 1/8 in. (10.2 x 15.5 cm) Framed: 4 5/16 x 6 7/16 in. (11 x 16.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Coptic; Made in Thebes, Byzantine Egypt"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1914"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "7th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 474958",
+     "url": "https://www.metmuseum.org/art/collection/search/474958"
+    }
+   ]
+  },
+  {
+   "id": "object/letter-from-ananias-to-priests-met-474850",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "document",
+   "label": "Ostrakon with a Letter from Ananias to Priests",
+   "tie": "A letter to priests, written in ink on a piece of a broken pot.",
+   "start": {
+    "y": 600
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "14.1.159"
+    },
+    {
+     "k": "material",
+     "v": "Pottery fragment with ink inscription"
+    },
+    {
+     "k": "dimensions",
+     "v": "4 7/16 x 3 5/8 in. (11.2 x 9.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Coptic; Made in Thebes, Byzantine Egypt"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1914"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "600"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 474850",
+     "url": "https://www.metmuseum.org/art/collection/search/474850"
+    }
+   ]
+  },
+  {
+   "id": "object/leaf-of-john-from-egypt-met-479631",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Fragment of the Gospel of St. John 2:11-22",
+   "tie": "A leaf with a part of the Gospel of John, dated by the holder to the fourth century.",
+   "start": {
+    "y": 300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 400,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "09.182.43"
+    },
+    {
+     "k": "material",
+     "v": "Ink on parchment"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 6 1/8 x 5 13/16 in. (15.5 x 14.7 cm) Framed: 7 1/16 x 6 1/4 in. (17.9 x 15.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Egyptian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1909"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "4th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 479631",
+     "url": "https://www.metmuseum.org/art/collection/search/479631"
+    }
+   ]
+  },
+  {
+   "id": "object/coptic-chalice-met-468972",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "Chalice",
+   "tie": "A bronze chalice. The holder gives its culture as Coptic.",
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 599,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "90.6.58a, b"
+    },
+    {
+     "k": "material",
+     "v": "Bronze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 6 x 4 5/8 in. (15.3 x 11.7 cm) cup only: 3 3/8 x 4 5/8 in. (8.5 x 11.7 cm) stem and foot: 2 5/8 x 2 11/16 in. (6.7 x 6.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Coptic; Made in Byzantine Egypt"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1890"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "5th–6th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 468972",
+     "url": "https://www.metmuseum.org/art/collection/search/468972"
+    }
+   ]
+  },
+  {
+   "id": "object/icon-virgin-and-child-hodegetria-met-831188",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "icon",
+   "label": "Icon of the Virgin and Child, Hodegetria variant",
+   "tie": "An icon of Mary with the child. The holder says Byzantine or Crusader, and names Egypt.",
+   "start": {
+    "y": 1200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1300,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2020.401"
+    },
+    {
+     "k": "maker",
+     "v": "Byzantine or Crusader"
+    },
+    {
+     "k": "material",
+     "v": "Tempera on wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "10 × 7 1/4 × 1/2 in. (25.4 × 18.4 × 1.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine or Crusader; Made in Egypt"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2020"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "13th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 831188",
+     "url": "https://www.metmuseum.org/art/collection/search/831188"
+    }
+   ]
+  },
+  {
+   "id": "object/attarouthi-chalice-met-466129",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "The Attarouthi Treasure - Chalice",
+   "tie": "A silver chalice, one piece of the Attarouthi Treasure. The holder names Syria.",
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 650,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1986.3.1"
+    },
+    {
+     "k": "material",
+     "v": "Silver and gilded silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 9 9/16 x 6 5/8 in. (24.3 x 16.8 cm) Diam. of foot: 3 7/8 in. (9.9 cm) Diam. of knop: 1 5/8 in. (4.1 cm) Capacity of cup: 2100 ml"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine; Made in Attarouthi, Syria"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1986"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "500–650"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 466129",
+     "url": "https://www.metmuseum.org/art/collection/search/466129"
+    }
+   ]
+  },
+  {
+   "id": "object/antioch-chalice-met-468346",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "The Antioch \"Chalice\"",
+   "tie": "A silver cup that is called the Antioch Chalice. The holder puts the word chalice in quotation marks.",
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 550,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "place/antioch"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "50.4"
+    },
+    {
+     "k": "material",
+     "v": "Silver (inner cup) and silver with gilding (outer cup and foot)"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 7 11/16 x 7 1/16 x 6 in. (19.6 x 18 x 15.2 cm) foot: 2 15/16 in. (7.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine; Made in Antioch or Kaper Koraon (?)"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1950"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "500–550"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 468346",
+     "url": "https://www.metmuseum.org/art/collection/search/468346"
+    }
+   ]
+  },
+  {
+   "id": "object/ivory-plaque-met-463984",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "relief",
+   "label": "Icon with the Virgin and Child",
+   "tie": "A piece of a plaque of ivory with Mary and the child.",
+   "start": {
+    "y": 950,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1050,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.190.103"
+    },
+    {
+     "k": "material",
+     "v": "Elephant ivory"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 9 3/16 x 2 3/4 x 1/2in. (23.4 x 7 x 1.3cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine; Made in probably Constantinople"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "mid-10th–mid-11th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 463984",
+     "url": "https://www.metmuseum.org/art/collection/search/463984"
+    }
+   ]
+  },
+  {
+   "id": "object/byzantine-processional-cross-met-466251",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ritual-object",
+   "label": "Processional Cross",
+   "tie": "A silver cross for processions.",
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1050,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1993.163"
+    },
+    {
+     "k": "material",
+     "v": "Silver with gilding and gilded silver medallions"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 23 7/16 x 16 15/16 x 7/8 in. (59.5 x 43 x 2.2 cm) Diameter of central medallion on back: 2 3/8 in. (6 cm) Diameter of central medallion on front: 2 5/16 in. (5.9 cm) width of arms: 5 3/16 in. (13.2 cm) diameter of Michael medallion: 1 3/4 in. (4.4 cm) diameter of John the Baptist medallion: 1 5/8 in."
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1993"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1000–1050"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 466251",
+     "url": "https://www.metmuseum.org/art/collection/search/466251"
+    }
+   ]
+  },
+  {
+   "id": "object/gold-clasp-virgin-and-child-met-463392",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "jewellery",
+   "label": "Clasp with Intaglio Medallion of the Virgin and Child",
+   "tie": "A gold clasp with Mary and the child, a piece of jewellery with a Christian picture.",
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 600,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "10.130.1522"
+    },
+    {
+     "k": "material",
+     "v": "Gold"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 11/16 x 1 11/16 x 3/16 in. (1.8 x 4.3 x 0.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantine"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1910"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "6th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 463392",
+     "url": "https://www.metmuseum.org/art/collection/search/463392"
+    }
+   ]
+  },
+  {
+   "id": "object/four-gospels-in-armenian-met-478665",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Four Gospels in Armenian",
+   "tie": "The four Gospels in Armenian, written on paper.",
+   "start": {
+    "y": 1434,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1435,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2010.108"
+    },
+    {
+     "k": "material",
+     "v": "Tempera and gold on paper; stamped leather binding"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 11 1/16 x 7 5/8 x 3 3/8 in. (28.1 x 19.4 x 8.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Armenian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2010"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1434/35"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 478665",
+     "url": "https://www.metmuseum.org/art/collection/search/478665"
+    }
+   ]
+  },
+  {
+   "id": "object/gospel-leaf-lake-van-met-468539",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Leaf from a Gospel Book with Four Standing Evangelists",
+   "tie": "A leaf of a Gospel book from the region of Lake Van, with the four evangelists.",
+   "start": {
+    "y": 1290,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1330,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "57.185.3"
+    },
+    {
+     "k": "material",
+     "v": "Tempera and ink on parchment"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 9 x 13 3/16 in. (22.8 x 33.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Armenian; Made in Lake Van region,Vaspurakan (now eastern Türkiye)"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1957"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1290–1330"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 468539",
+     "url": "https://www.metmuseum.org/art/collection/search/468539"
+    }
+   ]
+  },
+  {
+   "id": "object/gospel-miniatures-of-1311-met-751462",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Four miniatures of the life of Christ from a gospel book of 1311 (Presentation, Baptism, Transfiguration, Entry into Jerusalem)",
+   "tie": "Four leaves of an Armenian Gospel book. The holder names the painter: T'oros the Deacon.",
+   "start": {
+    "y": 1311
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2020.142.1–.4"
+    },
+    {
+     "k": "maker",
+     "v": "T'oros the Deacon"
+    },
+    {
+     "k": "material",
+     "v": "Ink and pigments on oriental paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "Presentation - 10 7/16 x 8 1/16 in. (26.5 x 20.5 cm); Baptism - 10 7/16 x 8 1/16 in. (26.5 x 20.5 cm); Transfiguration - 10 5/8 x 8 in. (27 x 20.5 cm); Entry into Jerusalem – 11 1/4 x 8 1/16 in. (28/5 x 20.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Armenian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2020"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1311"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 751462",
+     "url": "https://www.metmuseum.org/art/collection/search/751462"
+    }
+   ]
+  },
+  {
+   "id": "object/georgian-chalice-cover-met-219968",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "textile",
+   "label": "Chalice cover",
+   "tie": "An embroidered cover for a chalice. The holder gives its culture as Georgian, Abkhasia.",
+   "start": {
+    "y": 1485,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1499,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.190.128"
+    },
+    {
+     "k": "material",
+     "v": "Silk and metal thread embroidery on a foundation of silk satin backed with linen plain weave"
+    },
+    {
+     "k": "dimensions",
+     "v": "16 3/4 × 17 in. (42.5 × 43.2 cm) Mount (Anticipated dimension when mounted to display board:): 19 × 18 in. (48.3 × 45.7 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Georgian, Abkhasia"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 15th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 219968",
+     "url": "https://www.metmuseum.org/art/collection/search/219968"
+    }
+   ]
+  },
+  {
+   "id": "object/ethiopian-book-of-the-gospels-met-317618",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Book of the Gospels",
+   "tie": "A book of the Gospels from Ethiopia.",
+   "start": {
+    "y": 1350,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1450,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1998.66"
+    },
+    {
+     "k": "maker",
+     "v": "Northern Highlands artist"
+    },
+    {
+     "k": "material",
+     "v": "Parchment (vellum), acacia wood, tempera, ink"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 16 1/2 x W. 11 1/4 x D. 4 in. (41.9 x 28.6 x 10.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Lake Tana region, Ethiopia"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1998"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 14th–early 15th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 317618",
+     "url": "https://www.metmuseum.org/art/collection/search/317618"
+    }
+   ]
+  },
+  {
+   "id": "object/pendant-icon-saint-george-met-309529",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "icon",
+   "label": "Pendant Icon with St. George and the Virgin and Child Enthroned",
+   "tie": "A small icon from Ethiopia, made as a pendant.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "68.128"
+    },
+    {
+     "k": "maker",
+     "v": "Northern or Central Highlands artist"
+    },
+    {
+     "k": "material",
+     "v": "Wood, pigment, metal hinge"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 4 3/4 x W. 3 1/8in. (12.1 x 7.9cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Ethiopia"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1968"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 309529",
+     "url": "https://www.metmuseum.org/art/collection/search/309529"
+    }
+   ]
+  },
+  {
+   "id": "object/double-diptych-pendant-met-317829",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "icon",
+   "label": "Double Diptych Icon Pendant",
+   "tie": "An icon from Ethiopia that opens and closes, made as a pendant.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1997.81.1"
+    },
+    {
+     "k": "material",
+     "v": "Wood, tempera pigment, string"
+    },
+    {
+     "k": "dimensions",
+     "v": "Open, mounted: H. 3 3/4 × W. 6 × D. 5 1/2 in. (9.5 × 15.2 × 14 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Amhara or Tigrinya peoples; Central and Northern Highlands, Ethiopia"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1997"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 317829",
+     "url": "https://www.metmuseum.org/art/collection/search/317829"
+    }
+   ]
+  },
+  {
+   "id": "object/virgin-and-child-with-donors-met-844779",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "painting",
+   "label": "Wall painting of the Virgin and Child with donors",
+   "tie": "A wall painting from Ethiopia with Mary, the child and the people who gave the painting.",
+   "start": {
+    "y": 1795,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1805,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2021.170"
+    },
+    {
+     "k": "maker",
+     "v": "Northern Highlands artist"
+    },
+    {
+     "k": "material",
+     "v": "Pigment over gesso on canvas"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 81 7/8 × W. 63 in. (208 × 160 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Lake Tana region, Ethiopia"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2021"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1800"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 844779",
+     "url": "https://www.metmuseum.org/art/collection/search/844779"
+    }
+   ]
+  },
+  {
+   "id": "object/ethiopian-gospel-leaf-met-477148",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Double-Sided Gospel Leaf",
+   "tie": "A leaf of a Gospel book from Ethiopia, painted on both sides.",
+   "start": {
+    "y": 1300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1350,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2006.100"
+    },
+    {
+     "k": "material",
+     "v": "Tempera on parchment"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 10 15/16 x 7 1/2 in. (27.8 x 19 cm) Overall (Framed): 18 1/8 x 14 3/8 x 3/4 in. (46 x 36.5 x 1.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Ethiopian; Made in Tigray, Ethiopia"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2006"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "first half 14th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 477148",
+     "url": "https://www.metmuseum.org/art/collection/search/477148"
+    }
+   ]
+  },
+  {
+   "id": "object/triple-crucifix-kongo-met-318331",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ritual-object",
+   "label": "Triple Crucifix",
+   "tie": "A crucifix of a Kongo artist. The holder dates its figures to different centuries.",
+   "start": {
+    "y": 1500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1999.295.15"
+    },
+    {
+     "k": "maker",
+     "v": "Kongo artist"
+    },
+    {
+     "k": "material",
+     "v": "Open-back cast brass (central figure), solid cast brass (top and bottom figures), forged iron nails, brass, copper, wood, ultramarine pigment"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 10 1/4 in. (26 cm), W. 5 3/4 in. (14.5 cm), D. 1 in. (2.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Kongo peoples; Lower Congo region, Democratic Republic of the Congo or Angola"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1999"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "16th–17th century (central figure); 18th–19th century (top and bottom figures)"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 318331",
+     "url": "https://www.metmuseum.org/art/collection/search/318331"
+    }
+   ]
+  },
+  {
+   "id": "object/pendant-of-the-virgin-kongo-met-318325",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "jewellery",
+   "label": "Pendant of the Virgin Mary",
+   "tie": "A brass pendant of Mary by a Kongo artist.",
+   "start": {
+    "y": 1500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1999.295.9"
+    },
+    {
+     "k": "maker",
+     "v": "Kongo artist"
+    },
+    {
+     "k": "material",
+     "v": "Brass"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 5 3/4 x W. 2 x D. 3/4 in. (14.6 x 5.1 x 1.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Kongo peoples; coastal region, Democratic Republic of the Congo; southern region, Republic of the Congo; or Cabind, Angola, Angola or Democratic Republic of the Congo"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1999"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "16th–17th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 318325",
+     "url": "https://www.metmuseum.org/art/collection/search/318325"
+    }
+   ]
+  },
+  {
+   "id": "object/christ-figure-kongo-met-318319",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "figurine",
+   "label": "Christ figure",
+   "tie": "A brass figure of Christ by a Kongo artist.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1897,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1999.295.3"
+    },
+    {
+     "k": "maker",
+     "v": "Kongo artist"
+    },
+    {
+     "k": "material",
+     "v": "Brass"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 6 × W. 4 3/8 × D. 5/8 in. (15.2 × 11.1 × 1.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Kongo; Democratic Republic of the Congo; Republic of the Congo; Angola"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1999"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th–19th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 318319",
+     "url": "https://www.metmuseum.org/art/collection/search/318319"
+    }
+   ]
+  },
+  {
+   "id": "object/christ-figure-tanzania-met-319769",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "figurine",
+   "label": "Christ Figure Fragment",
+   "tie": "A part of a wooden figure of Christ. The holder names Tanzania.",
+   "start": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1850,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2005.459"
+    },
+    {
+     "k": "material",
+     "v": "Wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 19 1/2 cm. W. 5 1/2 cm."
+    },
+    {
+     "k": "origin",
+     "v": "Tanzania"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2005"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 19th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 319769",
+     "url": "https://www.metmuseum.org/art/collection/search/319769"
+    }
+   ]
+  },
+  {
+   "id": "object/virgin-and-child-goa-met-923382",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "statue",
+   "label": "Virgin and Child",
+   "tie": "A silver figure of Mary and the child from Goa in India.",
+   "start": {
+    "y": 1650,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1699,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "place/goa"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2025.724"
+    },
+    {
+     "k": "material",
+     "v": "Cast, repousséd and chased silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "confirmed, irregular base: 20 5/16 × 9 11/16 × 8 3/4 in., 11.4 lb. (51.6 × 24.6 × 22.2 cm, 5171.006g)"
+    },
+    {
+     "k": "origin",
+     "v": "Indian, Goa"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2025"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1650–1700"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 923382",
+     "url": "https://www.metmuseum.org/art/collection/search/923382"
+    }
+   ]
+  },
+  {
+   "id": "object/saint-francis-goa-met-193238",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "statue",
+   "label": "Saint Francis of Assisi",
+   "tie": "An ivory figure of Francis of Assisi. The holder says that it is probably from Goa.",
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1699,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "place/goa"
+    ],
+    [
+     "related_to",
+     "tradition/franciscans"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "16.32.251"
+    },
+    {
+     "k": "material",
+     "v": "Figure: ivory, with hair, beard and cord painted brown; base: wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "Height: 25 in. (63.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "probably Goan"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1916"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "17th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 193238",
+     "url": "https://www.metmuseum.org/art/collection/search/193238"
+    }
+   ]
+  },
+  {
+   "id": "object/chasuble-coromandel-met-229490",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "clothing",
+   "label": "Chasuble",
+   "tie": "A chasuble, a garment of a priest, of cotton painted on the Coromandel Coast of India for Europe.",
+   "start": {
+    "y": 1720,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1780,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1975.212.5"
+    },
+    {
+     "k": "material",
+     "v": "Cotton, drawn and painted resist and mordant, dyed, silk trim"
+    },
+    {
+     "k": "dimensions",
+     "v": "L. 47 1/2 in back x Gr. W. 28 1/2 inches 120.7 x 72.4 cm"
+    },
+    {
+     "k": "origin",
+     "v": "Indian, Coromandel Coast and Central European, for European market"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1975"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1725, patched and reassembled in current form ca. 1775"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 229490",
+     "url": "https://www.metmuseum.org/art/collection/search/229490"
+    }
+   ]
+  },
+  {
+   "id": "object/jar-of-the-augustinians-met-680974",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ceramic",
+   "label": "Jar with the emblem of the Order of Saint Augustine",
+   "tie": "A jar from China with the emblem of the Order of Saint Augustine.",
+   "start": {
+    "y": 1570,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1605,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2016.166.1"
+    },
+    {
+     "k": "material",
+     "v": "Porcelain painted with cobalt blue under a transparent glaze"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall (confirmed): 10 3/16 × 9 1/4 × 9 1/4 in. (25.9 × 23.5 × 23.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Chinese, made for export"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2016"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1575–1600"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 680974",
+     "url": "https://www.metmuseum.org/art/collection/search/680974"
+    }
+   ]
+  },
+  {
+   "id": "object/chasuble-china-met-228864",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "clothing",
+   "label": "Chasuble",
+   "tie": "A chasuble, a garment of a priest, made in China for Europe.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1750,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "62.215.2"
+    },
+    {
+     "k": "material",
+     "v": "Silk and metal thread"
+    },
+    {
+     "k": "dimensions",
+     "v": "L. 47 1/2 x W. 31 1/4 inches (120.7 x 79.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Chinese, for European market"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1962"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "Early 18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 228864",
+     "url": "https://www.metmuseum.org/art/collection/search/228864"
+    }
+   ]
+  },
+  {
+   "id": "object/madonna-hispano-philippine-met-196761",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "statue",
+   "label": "Madonna and Child",
+   "tie": "An ivory figure of Mary and the child. The holder gives its culture as Hispano-Philippine.",
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1799,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "31.33.39"
+    },
+    {
+     "k": "material",
+     "v": "Ivory, with traces of polychromy and gilding"
+    },
+    {
+     "k": "dimensions",
+     "v": "Height: 7 1/2 in. (19.1 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Hispano-Philippine"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1931"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "17th–18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 196761",
+     "url": "https://www.metmuseum.org/art/collection/search/196761"
+    }
+   ]
+  },
+  {
+   "id": "object/rosary-philippines-met-40552",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ritual-object",
+   "label": "Rosary",
+   "tie": "A rosary from the Philippines, a string of beads for prayer.",
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "12.176.2"
+    },
+    {
+     "k": "material",
+     "v": "Gold and glass?"
+    },
+    {
+     "k": "dimensions",
+     "v": "L. 15 3/4 in. (40 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Philippines"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1912"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "17th–19th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 40552",
+     "url": "https://www.metmuseum.org/art/collection/search/40552"
+    }
+   ]
+  },
+  {
+   "id": "object/baptismal-basin-mexico-met-319",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ceramic",
+   "label": "Baptismal Basin",
+   "tie": "A basin for baptism from Mexico.",
+   "start": {
+    "y": 1875,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1900,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "11.87.85"
+    },
+    {
+     "k": "material",
+     "v": "Tin-glazed earthenware"
+    },
+    {
+     "k": "dimensions",
+     "v": "Diam. 16 3/4 in. (42.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Mexican; Made in Mexico"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1911"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1875–1900"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 319",
+     "url": "https://www.metmuseum.org/art/collection/search/319"
+    }
+   ]
+  },
+  {
+   "id": "object/feather-altar-card-met-209279",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ritual-object",
+   "label": "The Institution of the Eucharist at the Last Supper with St. Peter and St. Paul",
+   "tie": "A card for an altar, made in Mexico of feathers and paper. It shows the Last Supper.",
+   "start": {
+    "y": 1525,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1575,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "88.3.1"
+    },
+    {
+     "k": "material",
+     "v": "Feathers and colored paper on wood, gilt wood frame"
+    },
+    {
+     "k": "dimensions",
+     "v": "Wings 19 x 6-1/4 in. (48.3 x 15.9 cm) Center 19 x 12-1/2 in. (48.3 x 31.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Mexican; Made in Mexico"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1888"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "mid-16th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 209279",
+     "url": "https://www.metmuseum.org/art/collection/search/209279"
+    }
+   ]
+  },
+  {
+   "id": "object/mary-from-a-nativity-met-204267",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "figurine",
+   "label": "Mary (from a nativity)",
+   "tie": "A figure of Mary from a nativity scene. The holder gives its culture as Guatemalan.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1799,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "feast/christmas"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "64.164.168a, b"
+    },
+    {
+     "k": "material",
+     "v": "Polychrome wood, gilt silver, glass"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 20 in. (50.8 cm.)"
+    },
+    {
+     "k": "origin",
+     "v": "Guatemalan; Made in Guatemala; Formerly considered made in Mexico"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1964"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 204267",
+     "url": "https://www.metmuseum.org/art/collection/search/204267"
+    }
+   ]
+  },
+  {
+   "id": "object/virgin-of-guadalupe-met-635401",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "painting",
+   "label": "The Virgin of Guadalupe with the Four Apparitions",
+   "tie": "A painting of the Virgin of Guadalupe by a painter in Mexico.",
+   "start": {
+    "y": 1773
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "place/guadalupe-tepeyac"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2014.173"
+    },
+    {
+     "k": "maker",
+     "v": "Nicolás Enríquez"
+    },
+    {
+     "k": "material",
+     "v": "Oil on copper"
+    },
+    {
+     "k": "dimensions",
+     "v": "22 1/4 × 16 1/2 in. (56.5 × 41.9 cm) Framed: 25 1/4 × 19 7/8 × 1 3/8 in. (64.1 × 50.5 × 3.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Mexican"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2014"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1773"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 635401",
+     "url": "https://www.metmuseum.org/art/collection/search/635401"
+    }
+   ]
+  },
+  {
+   "id": "object/calvary-guatemala-met-814668",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "statue",
+   "label": "Calvary",
+   "tie": "A group of carved figures from Guatemala that shows the crucifixion.",
+   "start": {
+    "y": 1785,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1795,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2019.43a–g"
+    },
+    {
+     "k": "maker",
+     "v": "Unknown"
+    },
+    {
+     "k": "material",
+     "v": "Polychrome wood, gilt silver, glass, hair"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 21 5/8 × 36 1/4 × 13 3/8 in. (55 × 92 × 34 cm); Christ: 16 15/16 × 13 3/4 in. (43 × 35 cm); Cross: 32 11/16 × 18 7/8 in. (83 × 48 cm); Virgin Mary: Height: 16 15/16 in. (43 cm); Saint Mary Magdalene: Height: 11 13/16 in. (30 cm); Saint John the Evangelist: Height: 17 5/16 in. (44 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Guatemalan; Country of Origin Guatemala"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2019"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1790"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 814668",
+     "url": "https://www.metmuseum.org/art/collection/search/814668"
+    }
+   ]
+  },
+  {
+   "id": "object/monstrance-peru-met-197090",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ritual-object",
+   "label": "Monstrance",
+   "tie": "A monstrance, a stand that shows the consecrated bread. The holder says: probably from Lima.",
+   "start": {
+    "y": 1646,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1649,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "32.100.231a, b"
+    },
+    {
+     "k": "maker",
+     "v": "Diego de Atienza"
+    },
+    {
+     "k": "material",
+     "v": "Silver gilt with enamel, cast, chased, and engraved"
+    },
+    {
+     "k": "dimensions",
+     "v": "Height: 22 1/2 in. (57.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Peruvian, probably Lima"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1932"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1646/9"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 197090",
+     "url": "https://www.metmuseum.org/art/collection/search/197090"
+    }
+   ]
+  },
+  {
+   "id": "object/virgin-of-quito-met-204325",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "statue",
+   "label": "Virgin of Quito",
+   "tie": "A carved figure that is called the Virgin of Quito, from Ecuador.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1799,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "64.164.235a, b"
+    },
+    {
+     "k": "maker",
+     "v": "Bernardo Legarda; Miguel de Santiago"
+    },
+    {
+     "k": "material",
+     "v": "Wood, polychromed and gilded; glass eyes; silver halo"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 25 in. (63.5 cm.)"
+    },
+    {
+     "k": "origin",
+     "v": "Ecuadorian; Ecuador"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1964"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 204325",
+     "url": "https://www.metmuseum.org/art/collection/search/204325"
+    }
+   ]
+  },
+  {
+   "id": "object/christ-child-from-a-nativity-met-204305",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "figurine",
+   "label": "Christ child (from a nativity)",
+   "tie": "A figure of the Christ child from a nativity scene. The holder names Caspicara (Manuel Chil) as its maker.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1799,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "feast/christmas"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "64.164.209"
+    },
+    {
+     "k": "maker",
+     "v": "Caspicara (Manuel Chil)"
+    },
+    {
+     "k": "material",
+     "v": "Wood, polychromed and gilded; glass eyes"
+    },
+    {
+     "k": "dimensions",
+     "v": "L. 2 1/2 in. (6.4 cm.)"
+    },
+    {
+     "k": "origin",
+     "v": "Ecuadoran; Made in Quito (?), Ecuador; Formerly considered made in Ecuador"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1964"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 204305",
+     "url": "https://www.metmuseum.org/art/collection/search/204305"
+    }
+   ]
+  },
+  {
+   "id": "object/our-lady-of-mercy-cuzco-met-764092",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "painting",
+   "label": "Our Lady of Mercy, called “The Pilgrim of Quito”",
+   "tie": "A painting from Cuzco in Peru. Its title names Mary \"The Pilgrim of Quito\".",
+   "start": {
+    "y": 1730,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1740,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2018.652.4"
+    },
+    {
+     "k": "maker",
+     "v": "Unknown"
+    },
+    {
+     "k": "material",
+     "v": "Oil and gold on canvas"
+    },
+    {
+     "k": "dimensions",
+     "v": "49 1/4 × 61 in. (125.1 × 155 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Peru (Cuzco)"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2018"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1730–40"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 764092",
+     "url": "https://www.metmuseum.org/art/collection/search/764092"
+    }
+   ]
+  },
+  {
+   "id": "object/cover-of-a-roman-missal-met-769318",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "bookbinding",
+   "label": "Missale Romanum (Roman Missal)",
+   "tie": "The silver cover of a Roman Missal, the book for the Mass. The holder names Peru.",
+   "start": {
+    "y": 1705,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1715,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/catholic-church"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2018.220"
+    },
+    {
+     "k": "maker",
+     "v": "Unknown"
+    },
+    {
+     "k": "material",
+     "v": "Silver over wood, repoussé and chased, with burnished punchwork; cast clasps"
+    },
+    {
+     "k": "dimensions",
+     "v": "11 13/16 × 8 11/16 × 3 1/8 in. (30 × 22 × 8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Peruvian; Antwerp, Peru"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2018"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1710"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 769318",
+     "url": "https://www.metmuseum.org/art/collection/search/769318"
+    }
+   ]
+  },
+  {
+   "id": "object/baptismal-certificate-met-323",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "document",
+   "label": "Baptismal Certificate",
+   "tie": "A certificate of a baptism in the United States in 1807.",
+   "start": {
+    "y": 1807
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.203.28"
+    },
+    {
+     "k": "material",
+     "v": "Paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "9 3/4 x 11 3/8 in. (24.8 x 28.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "American"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1807"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 323",
+     "url": "https://www.metmuseum.org/art/collection/search/323"
+    }
+   ]
+  },
+  {
+   "id": "object/birth-baptism-and-marriage-certificate-met-539",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "document",
+   "label": "Birth, Baptismal, and Marriage Certificate",
+   "tie": "One sheet for a birth, a baptism and a marriage, made in the United States in 1819.",
+   "start": {
+    "y": 1819
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "34.100.68"
+    },
+    {
+     "k": "material",
+     "v": "Ink and watercolor on paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "12 x 15 1/8 in. (30.5 x 38.4 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "American; Made in Northhampton County, United States"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1934"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1819"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 539",
+     "url": "https://www.metmuseum.org/art/collection/search/539"
+    }
+   ]
+  },
+  {
+   "id": "object/pewter-chalice-met-1923",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "Chalice",
+   "tie": "A chalice of pewter, made in the United States.",
+   "start": {
+    "y": 1816,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1819,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "42.36"
+    },
+    {
+     "k": "maker",
+     "v": "Timothy Bridgen"
+    },
+    {
+     "k": "material",
+     "v": "Pewter"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 8 7/8 in. (22.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "American; Made in Albany, United States"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1942"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1816–19"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 1923",
+     "url": "https://www.metmuseum.org/art/collection/search/1923"
+    }
+   ]
+  },
+  {
+   "id": "object/bible-marker-maliseet-met-319019",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "artefact",
+   "label": "Bible Marker",
+   "tie": "A marker for a Bible. The holder gives its culture as Maliseet, a people of Canada.",
+   "start": {
+    "y": 1830,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1870,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2011.154.81"
+    },
+    {
+     "k": "material",
+     "v": "Wood, metal, silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 1 1/2 x W. 3 5/8 in. (3.8 x 9.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Maliseet; Object place Canada"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2011"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "mid-19th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 319019",
+     "url": "https://www.metmuseum.org/art/collection/search/319019"
+    }
+   ]
+  },
+  {
+   "id": "object/bible-box-met-910054",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "box",
+   "label": "Bible box in book form",
+   "tie": "A box for a Bible, made in the form of a book.",
+   "start": {
+    "y": 1815,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1825,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "N7433.3 .B53 1815"
+    },
+    {
+     "k": "dimensions",
+     "v": "1 box : wood (sycamore or cherry) ; Height: 7 1/2 × 5 1/2 in. (19 × 14 × 9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "United States"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "between 1815 and 1825"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 910054",
+     "url": "https://www.metmuseum.org/art/collection/search/910054"
+    }
+   ]
+  },
+  {
+   "id": "object/baptism-in-a-river-met-10439",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "painting",
+   "label": "Baptism",
+   "tie": "An American painter showed a baptism in a river.",
+   "start": {
+    "y": 1870,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "54.90.515"
+    },
+    {
+     "k": "maker",
+     "v": "William P. Chappel"
+    },
+    {
+     "k": "material",
+     "v": "Oil on slate paper"
+    },
+    {
+     "k": "dimensions",
+     "v": "6 1/8 x 9 1/4 in. (15.6 x 23.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "American"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1954"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1870s"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 10439",
+     "url": "https://www.metmuseum.org/art/collection/search/10439"
+    }
+   ]
+  },
+  {
+   "id": "object/epitaphios-moscow-met-211510",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "textile",
+   "label": "Epitaphios (Plashchanitsa)",
+   "tie": "An embroidered cloth with the dead Christ, from Moscow or near it.",
+   "start": {
+    "y": 1650,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1675,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "place/moscow"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "46.191"
+    },
+    {
+     "k": "material",
+     "v": "Silk and metal thread embroidery on a foundation of linen plain weave"
+    },
+    {
+     "k": "dimensions",
+     "v": "24 1/4 × 32 in. (61.6 × 81.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Russian, Moscow or environs"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1946"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "third quarter 17th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 211510",
+     "url": "https://www.metmuseum.org/art/collection/search/211510"
+    }
+   ]
+  },
+  {
+   "id": "object/russian-chalice-veil-met-158393",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "textile",
+   "label": "Chalice veil",
+   "tie": "A cloth that covers a chalice, from Russia.",
+   "start": {
+    "y": 1500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1599,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2009.300.3453"
+    },
+    {
+     "k": "material",
+     "v": "Metal, silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "18 1/2 in. (47 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Russian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2009"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "16th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 158393",
+     "url": "https://www.metmuseum.org/art/collection/search/158393"
+    }
+   ]
+  },
+  {
+   "id": "object/ukrainian-diptych-met-231813",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "icon",
+   "label": "Diptych",
+   "tie": "A pair of pictures in a silver frame, from Ukraine.",
+   "start": {
+    "y": 1736
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2006.560"
+    },
+    {
+     "k": "maker",
+     "v": "Master BP"
+    },
+    {
+     "k": "material",
+     "v": "Silver frame (oklad), partially gilded"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 3 1/16 × 2 1/8 × 1 1/2 in. (7.8 × 5.4 × 3.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Ukranian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2006"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1736"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 231813",
+     "url": "https://www.metmuseum.org/art/collection/search/231813"
+    }
+   ]
+  },
+  {
+   "id": "object/temple-pendant-rus-met-464571",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "jewellery",
+   "label": "One of a Pair of Temple Pendants, with Busts of Male Saints Holding Martyr's Cross (front) and Leaf and Rosette Motifs (back)",
+   "tie": "A gold pendant from Kyivan Rus' with pictures of saints.",
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1199,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "made_in",
+     "place/kyiv"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.190.699"
+    },
+    {
+     "k": "material",
+     "v": "Cloisonné enamel, gold, pearls"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 2 1/8 x 1 7/8 x 9/16 in. (5.4 x 4.8 x 1.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Kyivan Rus’; Made in Kyiv, Ukraine"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "11th–12th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 464571",
+     "url": "https://www.metmuseum.org/art/collection/search/464571"
+    }
+   ]
+  },
+  {
+   "id": "object/madonna-dress-met-460589",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "clothing",
+   "label": "Madonna dress",
+   "tie": "A dress. The holder calls it a Madonna dress and gives its culture as Russian.",
+   "start": {
+    "y": 1820,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1829,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1975.1.1931"
+    },
+    {
+     "k": "material",
+     "v": "cotton; metal; silk;"
+    },
+    {
+     "k": "dimensions",
+     "v": "41 1/2 x 60 1/2 in. (105.4 x 153.7 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Russian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1975"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 1820s (?)"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 460589",
+     "url": "https://www.metmuseum.org/art/collection/search/460589"
+    }
+   ]
+  },
+  {
+   "id": "object/sarcophagus-lid-met-466583",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "relief",
+   "label": "Sarcophagus Lid with Last Judgement",
+   "tie": "The lid of a Roman stone coffin with the Last Judgement as sheep and goats.",
+   "start": {
+    "y": 275,
+    "p": "circa"
+   },
+   "end": {
+    "y": 325,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "24.240"
+    },
+    {
+     "k": "material",
+     "v": "Marble"
+    },
+    {
+     "k": "dimensions",
+     "v": "16 × 93 1/2 × 2 5/8 in., 228 lb. (40.6 × 237.5 × 6.6 cm, 103.4 kg)"
+    },
+    {
+     "k": "origin",
+     "v": "Roman"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1924"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 3rd–early 4th century (?)"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 466583",
+     "url": "https://www.metmuseum.org/art/collection/search/466583"
+    }
+   ]
+  },
+  {
+   "id": "object/gold-glass-peter-and-paul-met-463547",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "glass",
+   "label": "Bowl Base with Christ Giving Martyrs’ Crowns to Saints Peter and Paul",
+   "tie": "The base of a glass bowl with Peter and Paul in gold leaf.",
+   "start": {
+    "y": 350,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "11.91.4"
+    },
+    {
+     "k": "material",
+     "v": "Glass, gold leaf"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 5 7/16 x 4 15/16 x 1 15/16 in. (13.8 x 12.5 x 5 cm) glass roundel only: 3 3/4 x 1/8 in. (9.5 x 0.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Roman or Byzantine; Made in probably Rome"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1911"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 350"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 463547",
+     "url": "https://www.metmuseum.org/art/collection/search/463547"
+    }
+   ]
+  },
+  {
+   "id": "object/communion-cup-london-met-192135",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "Communion cup with paten cover",
+   "tie": "A cup for communion with a cover for the bread, made in London in 1591 or 1592.",
+   "start": {
+    "y": 1591,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1592,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "13.42.28a, b"
+    },
+    {
+     "k": "maker",
+     "v": "John Morley"
+    },
+    {
+     "k": "material",
+     "v": "Silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 7 × 3 in. (17.8 × 7.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "British, London"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1913"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1591–92"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 192135",
+     "url": "https://www.metmuseum.org/art/collection/search/192135"
+    }
+   ]
+  },
+  {
+   "id": "object/embroidered-bible-cover-met-228992",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "bookbinding",
+   "label": "The Bible, The Book of Common Prayer, The Book of Psalms with Royal Stuart arms",
+   "tie": "The embroidered cover of a Bible with the Book of Common Prayer.",
+   "start": {
+    "y": 1619,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1629,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "64.101.1292"
+    },
+    {
+     "k": "maker",
+     "v": "Robert Barker; Company of Stationers"
+    },
+    {
+     "k": "material",
+     "v": "Satin worked with silk and metal thread."
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 13 1/4 × 9 1/4 × 3 3/8 in. (33.7 × 23.5 × 8.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "British"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1964"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1624"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 228992",
+     "url": "https://www.metmuseum.org/art/collection/search/228992"
+    }
+   ]
+  },
+  {
+   "id": "object/christ-child-dress-met-460296",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "clothing",
+   "label": "Christ Child's dress",
+   "tie": "A dress. The holder calls it the dress of the Christ child and gives its culture as Italian.",
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1975.1.2418a,b"
+    },
+    {
+     "k": "material",
+     "v": "silk; linen; metal; cardboard; cotton"
+    },
+    {
+     "k": "dimensions",
+     "v": "43 X 58.5 (17 x 23 1/8 in)"
+    },
+    {
+     "k": "origin",
+     "v": "Italian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1975"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "17th or 18th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 460296",
+     "url": "https://www.metmuseum.org/art/collection/search/460296"
+    }
+   ]
+  },
+  {
+   "id": "object/pilgrims-badge-saint-cornelius-met-470520",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "medal",
+   "label": "Pilgrim's Badge: Saint Cornelius",
+   "tie": "A badge of a pilgrim with Saint Cornelius.",
+   "start": {
+    "y": 1400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1450,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1999.197.2"
+    },
+    {
+     "k": "material",
+     "v": "Lead/tin alloy"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 3 9/16 x 1 7/16 x 1/8 in. (9 x 3.7 x 0.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "South Netherlandish; Made in probably Ninove"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1999"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1400–1450"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 470520",
+     "url": "https://www.metmuseum.org/art/collection/search/470520"
+    }
+   ]
+  },
+  {
+   "id": "object/half-of-a-prayer-bead-met-464440",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ritual-object",
+   "label": "Half of a Prayer Bead with the Prayer of the Rosary",
+   "tie": "One half of a prayer bead of boxwood, with a prayer of the rosary.",
+   "start": {
+    "y": 1500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1525,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.190.457a, b"
+    },
+    {
+     "k": "material",
+     "v": "Boxwood, silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "Diam. 1 3/16 × 1/4 in. (3 × 0.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Netherlandish"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 16th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 464440",
+     "url": "https://www.metmuseum.org/art/collection/search/464440"
+    }
+   ]
+  },
+  {
+   "id": "object/enthroned-virgin-sweden-met-464587",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "statue",
+   "label": "Enthroned Virgin",
+   "tie": "A wooden statue of Mary on a throne. The holder names Sweden.",
+   "start": {
+    "y": 1175,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1200,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.190.716"
+    },
+    {
+     "k": "material",
+     "v": "Poplar with paint"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 33 15/16 x 8 x 7 in. (86.2 x 20.3 x 17.8 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Scandinavian; Made in possibly Gotland, Sweden"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1175–1200"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 464587",
+     "url": "https://www.metmuseum.org/art/collection/search/464587"
+    }
+   ]
+  },
+  {
+   "id": "object/hungarian-chalice-met-464348",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "vessel",
+   "label": "Chalice",
+   "tie": "A chalice of enamel and gilded silver from Hungary.",
+   "start": {
+    "y": 1460,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1480,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "17.190.368"
+    },
+    {
+     "k": "material",
+     "v": "Cloisonné enamel, and gilded silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 9 3/8 x 5 3/8 x 5 in. (23.8 x 13.7 x 12.7 cm) cup: 3 3/8 x 4 3/16 in. (8.6 x 10.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Hungarian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1917"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1460–80"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 464348",
+     "url": "https://www.metmuseum.org/art/collection/search/464348"
+    }
+   ]
+  },
+  {
+   "id": "object/amber-medallion-met-479584",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "ornament",
+   "label": "Medallion with the Face of Christ",
+   "tie": "A medallion of amber with the face of Christ. The holder gives its culture as Polish.",
+   "start": {
+    "y": 1380,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1400,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2011.503"
+    },
+    {
+     "k": "material",
+     "v": "Baltic amber with traces of paint"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 3 1/4 x 1 5/16 in. (8.2 x 3.3 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Polish; Made in Lands of the Teutonic Knights, present-day Poland"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2011"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1380–1400"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 479584",
+     "url": "https://www.metmuseum.org/art/collection/search/479584"
+    }
+   ]
+  },
+  {
+   "id": "object/chalice-veil-saint-blaise-met-215040",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "textile",
+   "label": "Chalice veil depicting Saint Blaise, patron saint of Dubrovnik.",
+   "tie": "A lace cloth for a chalice with Saint Blaise. Its title calls Blaise the patron saint of Dubrovnik.",
+   "start": {
+    "y": 1500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1599,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "08.180.691a, b"
+    },
+    {
+     "k": "material",
+     "v": "Needle lace, punto in aria, punto di Ragusa, linen"
+    },
+    {
+     "k": "dimensions",
+     "v": "a) H. 22 x W. 22 in. (55.9 x 55.9) b) H. 6 x W. 6 in. (15.2 x 15.2 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Croatian"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1908"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "16th century"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 215040",
+     "url": "https://www.metmuseum.org/art/collection/search/215040"
+    }
+   ]
+  },
+  {
+   "id": "object/liturgical-cuff-met-226633",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "clothing",
+   "label": "Liturgical cuff (Epimanikion)",
+   "tie": "A cuff that is worn in the service, from Greece. It shows the angel Gabriel and Mary.",
+   "start": {
+    "y": 1740
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "41.100.234"
+    },
+    {
+     "k": "material",
+     "v": "Silk, metal thread, and metal wire embroidery on a foundation of silk satin"
+    },
+    {
+     "k": "dimensions",
+     "v": "9 3/4 × 5 3/4 in. (24.8 × 14.6 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Greek"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1941"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1740"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 226633",
+     "url": "https://www.metmuseum.org/art/collection/search/226633"
+    }
+   ]
+  },
+  {
+   "id": "object/magdeburg-ivory-met-467730",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "relief",
+   "label": "Plaque with Christ Receiving Magdeburg Cathedral from Emperor Otto I",
+   "tie": "An ivory plaque on which the emperor Otto I gives the cathedral of Magdeburg to Christ.",
+   "start": {
+    "y": 962,
+    "p": "circa"
+   },
+   "end": {
+    "y": 968,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "41.100.157"
+    },
+    {
+     "k": "material",
+     "v": "Elephant ivory"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 5 1/8 x 4 7/16 x 5/16in. (13 x 11.3 x 0.8cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Ottonian; Made in Milan (?)"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1941"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 962–968"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 467730",
+     "url": "https://www.metmuseum.org/art/collection/search/467730"
+    }
+   ]
+  },
+  {
+   "id": "object/carolingian-gospel-book-met-693765",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "manuscript",
+   "label": "Gospel Book",
+   "tie": "A book of the Gospels from the ninth century.",
+   "start": {
+    "y": 825,
+    "p": "circa"
+   },
+   "end": {
+    "y": 850,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2015.560"
+    },
+    {
+     "k": "material",
+     "v": "Ink and opaque watercolor on parchment; modern leather binding"
+    },
+    {
+     "k": "dimensions",
+     "v": "Binding: 11 5/8 × 8 1/4 × 2 5/8 in. Other (folio-200 leaves): 11 1/4 × 7 1/2 in. (28.6 × 19 cm) Opening (approx.): 11 3/4 × 15 3/4 in. (29.9 × 40 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Carolingian; Made in probably Metz, present-day France"
+    },
+    {
+     "k": "came to the museum",
+     "v": "2015"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 825–50"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 693765",
+     "url": "https://www.metmuseum.org/art/collection/search/693765"
+    }
+   ]
+  },
+  {
+   "id": "object/birth-of-john-the-baptist-met-458984",
+   "file": "datasets/museums/MetObjects.csv",
+   "kind": "painting",
+   "label": "The Birth and Naming of Saint John the Baptist",
+   "tie": "A painting of the birth and the naming of John the Baptist, with women, a child and a bed.",
+   "start": {
+    "y": 1450,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1460,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1975.1.44"
+    },
+    {
+     "k": "maker",
+     "v": "Sano di Pietro (Ansano di Pietro di Mencio)"
+    },
+    {
+     "k": "material",
+     "v": "Tempera and gold on wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall, with engaged (modern) frame: 9 5/8 × 18 7/8 in. (24.4 × 47.9 cm) painted surface: 8 1/8 × 16 7/8 in. (20.6 × 42.9 cm)"
+    },
+    {
+     "k": "came to the museum",
+     "v": "1975"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "ca. 1450–55"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "loc": "object 458984",
+     "url": "https://www.metmuseum.org/art/collection/search/458984"
+    }
+   ]
+  },
+  {
+   "id": "object/woven-icon-of-the-virgin-cleveland-143165",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "textile",
+   "label": "Icon of the Virgin and Child",
+   "tie": "A woven picture of Mary with the child, from Egypt.",
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 599,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1967.144"
+    },
+    {
+     "k": "material",
+     "v": "wool and dye"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 178.7 x 110.5 cm (70 3/8 x 43 1/2 in.); Mounted: 197.4 x 128.2 x 6.4 cm (77 11/16 x 50 1/2 x 2 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Egypt, Byzantine period"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "500s CE"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a dealer in New York, and a purchase in 1967."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 143165",
+     "url": "https://clevelandart.org/art/1967.144"
+    }
+   ]
+  },
+  {
+   "id": "object/lunette-with-two-angels-cleveland-133249",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "relief",
+   "label": "Lunette with Two Angels Supporting a Pendant Cross",
+   "tie": "A carved stone from Egypt: two angels hold a cross.",
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 499,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1955.63"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 25.4 x 61 x 21.3 cm (10 x 24 x 8 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Egypt, Coptic period"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "400s"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a dealer in New York."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 133249",
+     "url": "https://clevelandart.org/art/1955.63"
+    }
+   ]
+  },
+  {
+   "id": "object/hanging-with-christian-images-cleveland-151044",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "textile",
+   "label": "Hanging with Christian Images",
+   "tie": "A cloth for a wall, from Egypt. The holder says that it likely hung in a church or a home.",
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 599,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1982.73"
+    },
+    {
+     "k": "material",
+     "v": "dyed wool, undyed linen: plain weave (tabby) with inwoven tapestry weave"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 110.5 x 76.8 cm (43 1/2 x 30 1/4 in.); Mounted: 120.9 x 87 x 3.9 cm (47 5/8 x 34 1/4 x 1 9/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Egypt, Byzantine period"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "500s"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a dealer in Paris, and a purchase in 1982."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 151044",
+     "url": "https://clevelandart.org/art/1982.73"
+    }
+   ]
+  },
+  {
+   "id": "object/paten-of-beth-misona-cleveland-127719",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "vessel",
+   "label": "Paten (Dedicated to Saint Sergius) from the Beth Misona Treasure",
+   "tie": "A silver plate for the bread of the service. The holder says that it was made for a village in northern Syria.",
+   "start": {
+    "y": 500,
+    "p": "circa"
+   },
+   "end": {
+    "y": 700,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1950.381"
+    },
+    {
+     "k": "material",
+     "v": "silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "Diameter: 32.2 x 3.5 cm (12 11/16 x 1 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "early Byzantium, Constantinople or Syria, Byzantine period, 6th-7th Century"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 500"
+    },
+    {
+     "k": "history",
+     "v": "The holder says that nothing is known about the exact place and circumstances in which the treasure was found. It names an owner and a dealer in New York."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 127719",
+     "url": "https://clevelandart.org/art/1950.381"
+    }
+   ]
+  },
+  {
+   "id": "object/ampulla-from-palestine-cleveland-161269",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "vessel",
+   "label": "Pilgrim's Ampulla with Scenes of the Crucifixion (front) and the Ascension (back)",
+   "tie": "A small flask of a pilgrim, from Palestine.",
+   "start": {
+    "y": 550,
+    "p": "circa"
+   },
+   "end": {
+    "y": 650,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1999.46"
+    },
+    {
+     "k": "material",
+     "v": "tin-lead alloy with leather fragments"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 6.3 x 4.6 x 1.5 cm (2 1/2 x 1 13/16 x 9/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantium, Palestine, early Byzantine period, early 7th Century"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 600"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 161269",
+     "url": "https://clevelandart.org/art/1999.46"
+    }
+   ]
+  },
+  {
+   "id": "object/medallion-of-saint-symeon-cleveland-147023",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "medal",
+   "label": "Pilgrim's Medallion with Saint Symeon the Younger",
+   "tie": "A medallion of a pilgrim, with Saint Symeon the Younger on his column.",
+   "start": {
+    "y": 1095,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1105,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1972.52"
+    },
+    {
+     "k": "material",
+     "v": "lead"
+    },
+    {
+     "k": "dimensions",
+     "v": "Diameter: 5.7 x 0.4 cm (2 1/4 x 3/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantium, Syria, Byzantine period, early 12th Century"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1100"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a gallery in Frankfurt until 1972."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 147023",
+     "url": "https://clevelandart.org/art/1972.52"
+    }
+   ]
+  },
+  {
+   "id": "object/greek-gospel-book-cleveland-121708",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "manuscript",
+   "label": "Gospel Book with Commentaries",
+   "tie": "The four Gospels in Greek, with commentaries.",
+   "start": {
+    "y": 1000,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1100,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "place/constantinople"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1942.152"
+    },
+    {
+     "k": "material",
+     "v": "ink, tempera, and gold on vellum; leather binding"
+    },
+    {
+     "k": "dimensions",
+     "v": "Sheet: 28 x 23 cm (11 x 9 1/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Byzantium, Constantinople"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1000–1100"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a dealer in New York, and a purchase in 1942."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 121708",
+     "url": "https://clevelandart.org/art/1942.152"
+    }
+   ]
+  },
+  {
+   "id": "object/gospel-leaf-saint-luke-tigray-cleveland-160940",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "manuscript",
+   "label": "Single Leaf from a Gospel Book with a Portrait of Saint Luke",
+   "tie": "A leaf of a Gospel book from Tigray in Ethiopia, with the evangelist Luke.",
+   "start": {
+    "y": 1440,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1480,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1999.212"
+    },
+    {
+     "k": "material",
+     "v": "ink and tempera on vellum"
+    },
+    {
+     "k": "dimensions",
+     "v": "Sheet: 37 x 25 cm (14 9/16 x 9 13/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Empire of Ethiopia, Tigray region (Ethiopia)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1440–80"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a dealer in Akron in the United States, and a purchase in 1999."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 160940",
+     "url": "https://clevelandart.org/art/1999.212"
+    }
+   ]
+  },
+  {
+   "id": "object/crucifix-kongo-cleveland-168739",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "ritual-object",
+   "label": "Crucifix",
+   "tie": "A crucifix from the Kongo Kingdom. The holder says that Catholicism had been the faith of the kingdom for centuries.",
+   "start": {
+    "y": 1880,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1920,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/catholic-church"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2010.444"
+    },
+    {
+     "k": "material",
+     "v": "Copper alloy, wood, upholstery studs, and iron alloy"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 44.7 x 22.2 x 3.2 cm (17 5/8 x 8 3/4 x 1 1/4 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Africa, Central Africa, Kongo Kingdom, Kongo-style maker(s)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 1800s-early 1900s"
+    },
+    {
+     "k": "history",
+     "v": "The holder names owners in Belgium until 2010."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 168739",
+     "url": "https://clevelandart.org/art/2010.444"
+    }
+   ]
+  },
+  {
+   "id": "object/baptismal-bowl-hagi-cleveland-137274",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "ceramic",
+   "label": "Baptismal Bowl with Christian Design of Cross and Insignia of the Society of Jesus: Hagi Ware",
+   "tie": "A bowl for baptism from Japan, with the sign of the Society of Jesus.",
+   "start": {
+    "y": 1595,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1605,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/jesuits"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1962.211"
+    },
+    {
+     "k": "material",
+     "v": "glazed stoneware, Waridawara type"
+    },
+    {
+     "k": "dimensions",
+     "v": "Diameter: 31.2 cm (12 5/16 in.); Overall: 23.9 x 31.8 cm (9 7/16 x 12 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan, Momoyama period (1573–1615)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1600"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a family in Yamaguchi, an owner in Kyoto and a dealer in New York, and a purchase in 1962."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 137274",
+     "url": "https://clevelandart.org/art/1962.211"
+    }
+   ]
+  },
+  {
+   "id": "object/saint-roch-japan-cleveland-159968",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "painting",
+   "label": "Saint Roch",
+   "tie": "A picture of Saint Roch, made in Japan in the early 1600s.",
+   "start": {
+    "y": 1600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1625,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1997.239"
+    },
+    {
+     "k": "material",
+     "v": "polychromy on cloth"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 98.7 x 35.8 cm (38 7/8 x 14 1/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Japan, Momoyama period (1573–1615)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 1600s"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 159968",
+     "url": "https://clevelandart.org/art/1997.239"
+    }
+   ]
+  },
+  {
+   "id": "object/our-lady-of-the-rosary-new-mexico-cleveland-135548",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "statue",
+   "label": "Our Lady of the Rosary",
+   "tie": "A figure of Mary as Our Lady of the Rosary, made in New Mexico.",
+   "start": {
+    "y": 1820,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1862,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1958.73"
+    },
+    {
+     "k": "maker",
+     "v": "José Rafael Aragón (New Mexican [born Mexico], 1796–1862)"
+    },
+    {
+     "k": "material",
+     "v": "painted wood, cloth, metal"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 74.9 x 43.2 x 14.9 cm (29 1/2 x 17 x 5 7/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "New Mexico"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1820–62"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 135548",
+     "url": "https://clevelandart.org/art/1958.73"
+    }
+   ]
+  },
+  {
+   "id": "object/chime-of-thirteen-bells-cleveland-121633",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "print",
+   "label": "Chime of Thirteen Bells for Christ Church, Cambridge, Massachusetts, Manufactured by Messrs. Henry N. Hooper & Co., of Boston",
+   "tie": "A print of the bells for a church in Cambridge, Massachusetts, in 1860.",
+   "start": {
+    "y": 1860
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1942.1460"
+    },
+    {
+     "k": "maker",
+     "v": "Winslow Homer (American, 1836–1910)"
+    },
+    {
+     "k": "material",
+     "v": "wood engraving"
+    },
+    {
+     "k": "origin",
+     "v": "America"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1860"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 121633",
+     "url": "https://clevelandart.org/art/1942.1460"
+    }
+   ],
+   "flags": [
+    "prophet-depiction"
+   ]
+  },
+  {
+   "id": "object/icon-of-boris-and-gleb-cleveland-150516",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "icon",
+   "label": "Icon of Saints Boris and Gleb",
+   "tie": "An enamel icon of the saints Boris and Gleb, from Russia.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1981.70"
+    },
+    {
+     "k": "material",
+     "v": "enamel on copper, mounted in silver gilt"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 12.1 x 8.6 cm (4 3/4 x 3 3/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Russia"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1700s"
+    },
+    {
+     "k": "history",
+     "v": "The holder names owners in Cleveland."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 150516",
+     "url": "https://clevelandart.org/art/1981.70"
+    }
+   ]
+  },
+  {
+   "id": "object/caporali-missal-cleveland-164668",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "manuscript",
+   "label": "The Caporali Missal",
+   "tie": "A missal, the book of the priest for the Mass. The holder says that it was made for a Franciscan church in 1469.",
+   "start": {
+    "y": 1469
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/franciscans"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2006.154"
+    },
+    {
+     "k": "maker",
+     "v": "Bartolommeo Caporali (Italian, c. 1420–1503); assisted by Giapeco Caporali (Italian, d. 1478)"
+    },
+    {
+     "k": "material",
+     "v": "Ink, tempera and gold on vellum; 400 folios"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 35 x 25 cm (13 3/4 x 9 13/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Italy, Perugia"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1469"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a dealer in London, and a purchase in 2006."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 164668",
+     "url": "https://clevelandart.org/art/2006.154"
+    }
+   ]
+  },
+  {
+   "id": "object/knitted-bible-mark-cleveland-95771",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "textile",
+   "label": "Bible Mark (One of Four)",
+   "tie": "A knitted marker for a Bible, from Spain.",
+   "start": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1899,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1916.1462"
+    },
+    {
+     "k": "material",
+     "v": "knitted silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 64.5 x 78.7 x 2.5 cm (25 3/8 x 31 x 1 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Spain"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1700s–1800s"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 95771",
+     "url": "https://clevelandart.org/art/1916.1462"
+    }
+   ]
+  },
+  {
+   "id": "object/tomb-plaque-cleveland-117499",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "tile",
+   "label": "Columbarium Tomb Plaque with the Monogram of Christ",
+   "tie": "A clay plaque from a tomb in Spain, with the first letters of the name of Christ in Greek.",
+   "start": {
+    "y": 400,
+    "p": "circa"
+   },
+   "end": {
+    "y": 800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1938.160"
+    },
+    {
+     "k": "material",
+     "v": "terracotta"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 32.4 x 20.8 cm (12 3/4 x 8 3/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Spain (Visigothic or Byzantine)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "400–800"
+    },
+    {
+     "k": "history",
+     "v": "The holder names an owner in New York."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 117499",
+     "url": "https://clevelandart.org/art/1938.160"
+    }
+   ]
+  },
+  {
+   "id": "object/apostle-spoon-cleveland-122543",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "tool",
+   "label": "Apostle Spoon",
+   "tie": "A silver spoon of the kind that is named after the apostles, made in London.",
+   "start": {
+    "y": 1622,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1623,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1942.803"
+    },
+    {
+     "k": "material",
+     "v": "silver"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 18.5 cm (7 5/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "England, London"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1622–23"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 122543",
+     "url": "https://clevelandart.org/art/1942.803"
+    }
+   ]
+  },
+  {
+   "id": "object/wooden-casket-cleveland-130645",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "box",
+   "label": "Wooden Casket: Scenes from the Life of Christ",
+   "tie": "A box from England with carved scenes from the life of Christ.",
+   "start": {
+    "y": 1045,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1055,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1953.362"
+    },
+    {
+     "k": "material",
+     "v": "boxwood, copper-alloy, glass"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 9 x 7.8 x 15.7 cm (3 9/16 x 3 1/16 x 6 3/16 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Anglo-Saxon, England, West Midlands?, Romanesque period, 11th century"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1050"
+    },
+    {
+     "k": "history",
+     "v": "The holder says that the lid came to light in Staffordshire in the early 19th century and that the base was bought in Cheshire in 1921. It names a convent, a collector and a dealer."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 130645",
+     "url": "https://clevelandart.org/art/1953.362"
+    }
+   ]
+  },
+  {
+   "id": "object/madonna-by-zorn-cleveland-120114",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "print",
+   "label": "Madonna",
+   "tie": "A print by the Swedish artist Anders Zorn. Its title is Madonna.",
+   "start": {
+    "y": 1900
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1940.894"
+    },
+    {
+     "k": "maker",
+     "v": "Anders Zorn (Swedish, 1860–1920)"
+    },
+    {
+     "k": "material",
+     "v": "etching and drypoint"
+    },
+    {
+     "k": "origin",
+     "v": "Sweden, early 20th Century"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1900"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 120114",
+     "url": "https://clevelandart.org/art/1940.894"
+    }
+   ]
+  },
+  {
+   "id": "object/annunciation-by-thesleff-cleveland-108772",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "print",
+   "label": "The Annunciation",
+   "tie": "A print by the Finnish artist Ellen Thesleff. Its title, The Annunciation, means the message of the angel to Mary.",
+   "start": {
+    "y": 1924
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1926.454"
+    },
+    {
+     "k": "maker",
+     "v": "Ellen Thesleff (Finnish, 1869–1954)"
+    },
+    {
+     "k": "material",
+     "v": "color woodcut"
+    },
+    {
+     "k": "origin",
+     "v": "Finland"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1924"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 108772",
+     "url": "https://clevelandart.org/art/1926.454"
+    }
+   ]
+  },
+  {
+   "id": "object/book-of-hours-paris-cleveland-121801",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "manuscript",
+   "label": "Book of Hours (Use of Paris): Crucifixion",
+   "tie": "A book of hours, a book of prayers for the hours of the day, from Paris.",
+   "start": {
+    "y": 1415,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1425,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1942.169.127.b"
+    },
+    {
+     "k": "maker",
+     "v": "follower of Boucicaut Master (French, Paris, active about 1410–25)"
+    },
+    {
+     "k": "material",
+     "v": "ink, tempera, and gold on vellum"
+    },
+    {
+     "k": "dimensions",
+     "v": "Sheet: 20.3 x 14 cm (8 x 5 1/2 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "France, Paris"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1420"
+    },
+    {
+     "k": "history",
+     "v": "The data of the holder does not say how it left its place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 121801",
+     "url": "https://clevelandart.org/art/1942.169.127.b"
+    }
+   ]
+  },
+  {
+   "id": "object/saint-elizabeth-of-hungary-cleveland-146084",
+   "file": "datasets/museums/cleveland-data.json",
+   "kind": "statue",
+   "label": "Saint Elizabeth of Hungary",
+   "tie": "A wooden figure of Elizabeth of Hungary. The holder tells of legends about Elizabeth's work for the poor.",
+   "start": {
+    "y": 1510,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1520,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1971.274"
+    },
+    {
+     "k": "maker",
+     "v": "Mätthaus Kreniss (German)"
+    },
+    {
+     "k": "material",
+     "v": "lindenwood with polychromy and gilding"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 131.8 x 53.3 x 28.3 cm (51 7/8 x 21 x 11 1/8 in.)"
+    },
+    {
+     "k": "origin",
+     "v": "Germany, Bavaria, 16th century"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1515"
+    },
+    {
+     "k": "history",
+     "v": "The holder names an owner in New York."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "loc": "object 146084",
+     "url": "https://clevelandart.org/art/1971.274"
+    }
+   ]
+  },
+  {
+   "id": "object/madonna-of-humility-nga-5",
+   "file": "datasets/git/NationalGalleryOfArt__opendata.tar.gz",
+   "kind": "painting",
+   "label": "The Madonna of Humility",
+   "tie": "A painting of Mary with the child. The words of a prayer stand in the halo: AVE MARIA GRATIA PLENA.",
+   "start": {
+    "y": 1430,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/national-gallery-of-art"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1937.1.5"
+    },
+    {
+     "k": "maker",
+     "v": "Fra Angelico"
+    },
+    {
+     "k": "material",
+     "v": "tempera on panel"
+    },
+    {
+     "k": "dimensions",
+     "v": "painted surface: 60.7 x 45.2 cm (23 7/8 x 17 13/16 in.) support: 62.8 x 47.2 cm (24 3/4 x 18 9/16 in.)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "c. 1430"
+    },
+    {
+     "k": "history",
+     "v": "The holder names owners in Italy, England and Scotland from the late 19th century on, and a gift in 1937. It does not say how the painting left its first place."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "loc": "object 5",
+     "url": "https://www.nga.gov/artworks/5"
+    }
+   ]
+  },
+  {
+   "id": "object/nativity-with-two-prophets-nga-10",
+   "file": "datasets/git/NationalGalleryOfArt__opendata.tar.gz",
+   "kind": "painting",
+   "label": "The Nativity with the Prophets Isaiah and Ezekiel",
+   "tie": "A painting of the birth of Christ, with the prophets Isaiah and Ezekiel at its sides.",
+   "start": {
+    "y": 1308,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1311,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/national-gallery-of-art"
+    ],
+    [
+     "related_to",
+     "feast/christmas"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1937.1.8"
+    },
+    {
+     "k": "maker",
+     "v": "Duccio di Buoninsegna"
+    },
+    {
+     "k": "material",
+     "v": "tempera on single poplar panel"
+    },
+    {
+     "k": "dimensions",
+     "v": "painted surface (left side image): 43 × 16 cm (16 15/16 × 6 5/16 in.) painted surface (center image): 43 × 43.9 cm (16 15/16 × 17 5/16 in.) painted surface (right side image): 43 × 16 cm (16 15/16 × 6 5/16 in.) overall (including original frame): 48 × 86.8 × 7.9 cm (18 7/8 × 34 3/16 × 3 1/8 in.) framed: 56.52 × 96.52 × 15.24 cm (22 1/4 × 38 × 6 in.)"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1308-1311"
+    },
+    {
+     "k": "history",
+     "v": "The holder says that it was a part of an altarpiece of the cathedral of Siena. The altarpiece was removed in 1506, and by 1798 this part must already have been in private hands."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/nga-open-data",
+     "loc": "object 10",
+     "url": "https://www.nga.gov/artworks/10"
+    }
+   ]
+  },
+  {
+   "id": "object/gospels-of-1193-walters-2494",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "manuscript",
+   "label": "Gospels",
+   "tie": "The Gospels in an Armenian book. A bishop ordered it for a monastery in 1193.",
+   "start": {
+    "y": 1193
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "W.538"
+    },
+    {
+     "k": "material",
+     "v": "ink and pigments on well finished, medium-weight parchment, bound between wooden boards covered with leather, and metal plaques nailed on the upper cover"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall H: 10 13/16 x W: 7 7/8 x D: 2 15/16 in. (27.5 x 20 x 7.5 cm); Folio H: 10 3/8 × W: 7 5/16 in. (26.4 × 18.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Christian; Armenian"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1193"
+    },
+    {
+     "k": "history",
+     "v": "The holder names the owners of the book from 1193 on, and Henry Walters by 1931. It says that where the book was between 1903 and 1931 is not known, and that it may have been removed from Armenian territory in that time."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 2494",
+     "url": "https://purl.thewalters.org/art/W.538"
+    }
+   ]
+  },
+  {
+   "id": "object/gospels-of-966-walters-6994",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "manuscript",
+   "label": "Gospels",
+   "tie": "The Gospels in an Armenian book. A priest finished writing it in 966.",
+   "start": {
+    "y": 966
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "W.537"
+    },
+    {
+     "k": "material",
+     "v": "ink and paint on parchment with trimmed margins, covered with dark brown blind-tooled goatskin"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall H: 12 13/16 x W: 10 1/16 x D: 3 3/4 in. (32.5 x 25.5 x 9.5 cm); Folio H: 12 × W: 9 13/16 in. (30.5 × 25 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Armenian; Christian"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "966"
+    },
+    {
+     "k": "history",
+     "v": "The holder names owners from 1575 on, and a monastery near Istanbul where it was seen in 1909. It says that where the book was between 1909 and 1931 is not known, and that it may have been removed from Armenian territory."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 6994",
+     "url": "https://purl.thewalters.org/art/W.537"
+    }
+   ]
+  },
+  {
+   "id": "object/armenian-mitre-walters-14483",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "clothing",
+   "label": "Miter with the Resurrection of Christ and Coronation of the Virgin",
+   "tie": "A mitre, the headdress of a bishop. Its words say that it was given to a monastery of the Mother of God in 1724.",
+   "start": {
+    "y": 1724
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "83.309"
+    },
+    {
+     "k": "material",
+     "v": "embroidery and seed pearls on silk"
+    },
+    {
+     "k": "dimensions",
+     "v": "H: 16 15/16 x W: 14 in. (43.1 x 35.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Armenian"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1724 (Early Modern)"
+    },
+    {
+     "k": "history",
+     "v": "The holder says that Henry Walters bought it, and that the date is not known."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 14483",
+     "url": "https://purl.thewalters.org/art/83.309"
+    }
+   ]
+  },
+  {
+   "id": "object/ivory-pyx-sapi-walters-13267",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "box",
+   "label": "Ivory Pyx with Scenes from the Passion of Christ",
+   "tie": "A box for the consecrated bread, carved in West Africa. The holder gives its style as Sapi-Portuguese.",
+   "start": {
+    "y": 1490,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1530,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/catholic-church"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "71.108"
+    },
+    {
+     "k": "material",
+     "v": "carved ivory"
+    },
+    {
+     "k": "dimensions",
+     "v": "H: 3 1/8 x Diam: 4 5/16 in. (7.9 x 10.9 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "West African"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "1490-1530 (Renaissance)"
+    },
+    {
+     "k": "history",
+     "v": "The holder says that it was with Henry Walters, and that when and how it came there is not known."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 13267",
+     "url": "https://purl.thewalters.org/art/71.108"
+    }
+   ]
+  },
+  {
+   "id": "object/gospel-leaf-ascension-walters-8691",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "manuscript",
+   "label": "Ascension and Enthronement of Christ",
+   "tie": "A leaf of a Gospel book from northern Ethiopia, with Christ who goes up to heaven.",
+   "start": {
+    "y": 1300,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1325,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "W.836.7V"
+    },
+    {
+     "k": "material",
+     "v": "ink and pigments on heavy, yellow parchment"
+    },
+    {
+     "k": "dimensions",
+     "v": "H: 10 1/2 x W: 6 1/2 in. (26.6 x 16.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Christian Highland Ethiopian"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "early 14th century"
+    },
+    {
+     "k": "history",
+     "v": "The holder names two churches where the book was, the second before 1973. It does not know how it came from there to a collection in Washington. The museum bought it in 1996."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 8691",
+     "url": "https://purl.thewalters.org/art/W.836.7V"
+    }
+   ]
+  },
+  {
+   "id": "object/double-sided-diptych-walters-342",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "icon",
+   "label": "Double-Sided Diptych Icon with Apparition of the Virgin Mary at Dayr al-Maġtas (Däbrä Mǝṭmaq), Archangels, and Saints",
+   "tie": "A small icon from Ethiopia that could be worn from the neck.",
+   "start": {
+    "y": 1675,
+    "p": "circa"
+   },
+   "end": {
+    "y": 1700,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "36.8"
+    },
+    {
+     "k": "material",
+     "v": "glue tempera on panel"
+    },
+    {
+     "k": "dimensions",
+     "v": "H open: 4 3/8 x W: 10 1/8 in. (11.11 x 25.7 cm); H closed: 4 3/8 x W: 3 5/8 in. (11.11 x 9.2 cm); Panel H: 3 3/16 x W: 3 1/4 in. (8.09 x 8.25 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Christian Highland Ethiopian"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "late 17th century (Gondarine)"
+    },
+    {
+     "k": "history",
+     "v": "The holder names a collection in Washington, and says that when and how it came there is not known. The museum bought it in 1996."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 342",
+     "url": "https://purl.thewalters.org/art/36.8"
+    }
+   ]
+  },
+  {
+   "id": "object/ivory-virgin-and-child-walters-6580",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "relief",
+   "label": "Virgin and Child",
+   "tie": "A large ivory carving of Mary with the child. The holder gives its culture as Coptic.",
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 800,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "71.297"
+    },
+    {
+     "k": "material",
+     "v": "ivory"
+    },
+    {
+     "k": "dimensions",
+     "v": "H: 10 1/4 x W: 4 7/8 x D: 1 15/16 in. (26.1 x 12.4 x 5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Coptic"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "7th-8th century (Early Medieval)"
+    },
+    {
+     "k": "history",
+     "v": "The holder names Cologne in the 1870s, and owners in Strasbourg, Paris and Baltimore after that."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 6580",
+     "url": "https://purl.thewalters.org/art/71.297"
+    }
+   ]
+  },
+  {
+   "id": "object/panel-with-a-cross-walters-2481",
+   "file": "datasets/museums/walters-art.csv",
+   "kind": "relief",
+   "label": "Panel with a Cross under an Arch",
+   "tie": "A wooden panel with a cross under an arch. The holder gives its culture as Coptic.",
+   "start": {
+    "y": 600,
+    "p": "circa"
+   },
+   "end": {
+    "y": 700,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/walters-art-museum"
+    ],
+    [
+     "related_to",
+     "tradition/christianity"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "61.300"
+    },
+    {
+     "k": "material",
+     "v": "wood"
+    },
+    {
+     "k": "dimensions",
+     "v": "Overall: 9 x 4 1/8 in. (22.9 x 10.5 cm)"
+    },
+    {
+     "k": "origin",
+     "v": "Coptic"
+    },
+    {
+     "k": "date in the words of the holder",
+     "v": "7th century (Late Antique)"
+    },
+    {
+     "k": "history",
+     "v": "The holder says only that it was bought in 1947."
+    }
+   ],
+   "src": [
+    {
+     "id": "source/walters-open-access",
+     "loc": "object 2481",
+     "url": "https://purl.thewalters.org/art/61.300"
+    }
+   ]
+  }
+ ]
+}
