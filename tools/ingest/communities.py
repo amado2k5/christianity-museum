@@ -89,7 +89,7 @@ C('orthodox-church-in-america', 'church', 'Orthodox Church in America', 'Q694002
   rel=[('received_from', 'tradition/russian-orthodox-church', 0, 'evidence'), ('related_to', 'place/sitka', None)])
 C('old-believers', 'movement', 'Old Believers', 'Q223710', ['ru'], EO,
   'In the seventeenth century Patriarch Nikon of Moscow changed the Russian books of worship. The people who kept the old books are called Old Believers.', F(r'The Raskol schism began in the 17th century when Nikon'),
-  rel=[('parted_from', 'tradition/russian-orthodox-church', 0), ('related_to', 'place/bila-krynytsia', None)])
+  rel=[('parted_from', 'tradition/russian-orthodox-church', 0, 'evidence'), ('related_to', 'place/bila-krynytsia', None)])
 C('monks-of-mount-athos', 'community', 'Monks of Mount Athos', None, [], EO,
   'Monks live in twenty-one monasteries on this mountain, by a book of 1902. The book says that women may not enter.', S('hore-orthodox-church', 'studentshistoryo00hore', r'with its twenty-one establishments'), rel=[('seat_at', 'place/mount-athos', None)])
 C('church-of-sinai', 'church', 'Church of Sinai', None, [], EO,
@@ -157,13 +157,13 @@ C('maronite-church', 'church', 'Maronite Church', 'Q64900', ['ar', 'syc'], EK,
   ('found', None, 'The Catholic Encyclopedia of 1909 answers that they are mistaken in this.', EC(r'The Maronites think they have, but they are mistaken')))
 C('melkite-greek-catholic-church', 'church', 'Melkite Greek Catholic Church', 'Q64885', ['ar', 'el'], EK,
   'In 1724 the patriarchate of Antioch parted into two lines. Cyril VI began the line that is in communion with Rome.', CE(10, r'with him begins the line of Melchite patriarchs in the new sense', 'Melchites'),
-  rel=[('parted_from', 'tradition/greek-orthodox-patriarchate-of-antioch', 0)])
+  rel=[('parted_from', 'tradition/greek-orthodox-patriarchate-of-antioch', 0, 'evidence')])
 C('chaldean-catholic-church', 'church', 'Chaldean Catholic Church', 'Q64868', ['ar', 'syc'], EK,
   'About two thirds of the Christians of Iraq belong to this church.', IRF(r'67 percent of Christians are Chaldean Catholics', 'Iraq'),
   rel=[('related_to', 'place/alqosh', None)])
 C('syriac-catholic-church', 'church', 'Syriac Catholic Church', 'Q755970', ['ar', 'syc'], EK,
   'In 1781 the Syriac Orthodox chose Ignatius Giarve, who joined Rome. The other bishops chose another patriarch. Since then there have been two lines.', CE(11, r'In 1781 Ignatius Giarve, Jacobite Bishop of Aleppo, was elected canonically Patriarch of Antioch', 'Patriarch'),
-  rel=[('parted_from', 'tradition/syriac-orthodox-church', 0)])
+  rel=[('parted_from', 'tradition/syriac-orthodox-church', 0, 'evidence')])
 C('armenian-catholic-church', 'church', 'Armenian Catholic Church', 'Q64842', ['hy'], EK,
   'Armenians in communion with the pope. The Catholic Encyclopedia of 1909 says that their patriarch always takes the name Peter.', EC(r'He always takes the name Peter'),
   rel=[('related_to', 'place/san-lazzaro-degli-armeni', None)])
@@ -208,7 +208,7 @@ C('ambrosian-church-of-milan', 'community', 'Ambrosian church of Milan', None, [
   'The Catholic Encyclopedia of 1907 says that the church of Milan keeps its own liturgy, named after its bishop Ambrose. No direct evidence shows that he wrote it.', CE(1, r'There is no direct evidence that the Rite was in any way', 'Ambrosian Liturgy and Rite'))
 C('old-catholic-churches', 'family', 'Old Catholic Churches', 'Q=OldCath', ['de', 'nl'], None,
   'In September 1870 nearly 1,400 Germans declared that they rejected the dogma that the pope cannot err. They called it an innovation. The Old Catholic churches grew from this.', CE(11, r'nearly 1400 Germans issued, in September, 1870, a declaration', 'Old Catholics'),
-  rel=[('parted_from', 'tradition/catholic-church', 0)])
+  rel=[('parted_from', 'tradition/catholic-church', 0, 'evidence')])
 
 # ---- Before the Reformation
 C('waldensians', 'church', 'Waldensians', 'Q201620', ['it', 'fr'], None,
@@ -220,7 +220,7 @@ C('hussites', 'movement', 'Hussites', 'Q131372', ['cs'], None, 'Followers of Jan
 C('moravian-church', 'church', 'Moravian Church', 'Q159318', ['cs', 'de'], None,
   'The Unity of the Brethren. Followers of Jan Hus founded it in Bohemia. Its followers came from Bohemia and Moravia.', S('moravian-history-de-schweinitz', 'historyofchurchk00desc', r'coming of the Unitas Fratrum whicli was founded by his followers'),
   ('taught', 'self', 'A minister declares at the ordination that the Bible is the only rule of faith and conduct.', S('moravian-manual', 'moravianmanualco00desc_0', r'the Holy Scriptures a,s the only rule of faith')),
-  rel=[('grew_from', 'tradition/hussites', 0), ('related_to', 'place/herrnhut', None), ('related_to', 'place/kunvald', None), ('related_to', 'place/bethlehem-pennsylvania', None)],
+  rel=[('grew_from', 'tradition/hussites', 0, 'evidence'), ('related_to', 'place/herrnhut', None), ('related_to', 'place/kunvald', None), ('related_to', 'place/bethlehem-pennsylvania', None)],
   inside=['moravian-history-de-schweinitz', 'moravian-manual', 'moravian-liturgy-and-hymns'])
 
 # ---- Lutheran
@@ -358,7 +358,7 @@ C('kakure-kirishitan', 'community', 'Kakure Kirishitan', 'Q1524983', ['ja'], Non
 C('philippine-independent-church', 'church', 'Philippine Independent Church', 'Q771902', ['fil', 'es'], None,
   'The church began in 1902 with the Filipino priest Gregorio Aglipay.', CE(11, r'schism of 1902, started by'),
   ('record', None, 'The Catholic Encyclopedia of 1911 calls this a schism. It says that Aglipay had been put out of the Catholic Church.', CE(11, r'schism of 1902, started by')),
-  rel=[('parted_from', 'tradition/catholic-church', 0)], inside=['aglipay-biography'],
+  rel=[('parted_from', 'tradition/catholic-church', 0, 'evidence')], inside=['aglipay-biography'],
   more=[('told', 'self', 'The church’s own life of Aglipay says that he was ordained a priest in 1889.', S('aglipay-biography', 'ajh3760.0001.001.umich.edu', r'elevado al Sacerdocio en el a.o 1889'))])
 C('iglesia-ni-cristo', 'church', 'Iglesia ni Cristo', 'Q1138908', ['fil'], None,
   'Felix Manalo founded this church in Manila on 27 July 1914. He had been a Catholic, then a Methodist. Its members hold that he was the last prophet.', S('iglesia-ni-cristo-in-greece', 'inc-filipinas-greece-mdpi', r'founded in Manila on the 27th of July, 1914'), rel=[('founded_in', 'place/manila', 0)])
@@ -448,7 +448,7 @@ family/oriental-orthodox/ethiopian-tewahedo: ethiopian-orthodox-tewahedo-church
 family/oriental-orthodox/eritrean-tewahedo: eritrean-orthodox-tewahedo-church
 family/oriental-orthodox/armenian-apostolic-etchmiadzin-and-cilicia: armenian-apostolic-church armenian-catholicosate-of-cilicia
 family/oriental-orthodox/syriac-orthodox: syriac-orthodox-church
-family/oriental-orthodox/malankara-orthodox-syrian-and-the-jacobite-syrian: malankara-orthodox-syrian-church jacobite-syrian-christian-church knanaya-christians
+family/oriental-orthodox/malankara-orthodox-syrian-and-the-jacobite-syrian: malankara-orthodox-syrian-church knanaya-christians
 family/church-of-the-east: church-of-the-east
 family/church-of-the-east/assyrian-church-of-the-east: assyrian-church-of-the-east
 family/church-of-the-east/its-medieval-mission-along-the-silk-road: church-of-the-east-in-china church-of-the-east-in-central-asia
@@ -593,12 +593,17 @@ def main():
         r = {'id': rid, 'kind': 'sect' if t['kind'] == 'community' else t['kind'], 'label': t['label']}
         if names:
             r['names'] = names
-        r['desc'] = t['desc']
+        # These sources allow facts and links only.
+        if t['slug'] not in (OO, 'malankara-orthodox-syrian-church',
+                             'syro-malankara-catholic-church', 'uniting-reformed-church-in-southern-africa'):
+            r['desc'] = t['desc']
         if said:
             r['said'] = said
         r['rel'] = rel
         if one:
             for x in rel:
+                if x[0] in ('received_from', 'parted_from', 'grew_from'):
+                    continue
                 x[2].pop('s')
                 if not x[2]:
                     x.pop()

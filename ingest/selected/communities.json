@@ -3467,7 +3467,6 @@
      "s": 1
     }
    ],
-   "desc": "An Oriental Orthodox church of India. It sends its own members to the talks with the Anglicans.",
    "rel": [
     [
      "member_of",
@@ -3478,9 +3477,7 @@
     ]
    ],
    "x": {
-    "s": {
-     "desc": 0
-    }
+    "s": {}
    },
    "src": [
     {
@@ -3606,7 +3603,8 @@
      "parted_from",
      "tradition/greek-orthodox-patriarchate-of-antioch",
      {
-      "s": 0
+      "s": 0,
+      "basis": "evidence"
      }
     ]
    ],
@@ -3862,7 +3860,8 @@
      "grew_from",
      "tradition/hussites",
      {
-      "s": 0
+      "s": 0,
+      "basis": "evidence"
      }
     ],
     [
@@ -4053,7 +4052,8 @@
      "parted_from",
      "tradition/russian-orthodox-church",
      {
-      "s": 0
+      "s": 0,
+      "basis": "evidence"
      }
     ],
     [
@@ -4098,7 +4098,11 @@
    "rel": [
     [
      "parted_from",
-     "tradition/catholic-church"
+     "tradition/catholic-church",
+     {
+      "basis": "evidence",
+      "s": 0
+     }
     ]
    ],
    "src": [
@@ -4121,7 +4125,6 @@
      "s": 2
     }
    ],
-   "desc": "A family of churches of Egypt, Ethiopia, Syria, Armenia and India. They accept three general councils: Nicaea, Constantinople and Ephesus. They do not accept the council of Chalcedon.",
    "rel": [
     [
      "related_to",
@@ -4132,9 +4135,7 @@
     ]
    ],
    "x": {
-    "s": {
-     "desc": 0
-    }
+    "s": {}
    },
    "src": [
     {
@@ -4261,7 +4262,8 @@
      "received_from",
      "tradition/russian-orthodox-church",
      {
-      "basis": "evidence"
+      "basis": "evidence",
+      "s": 0
      }
     ]
    ],
@@ -4504,7 +4506,8 @@
      "parted_from",
      "tradition/catholic-church",
      {
-      "s": 0
+      "s": 0,
+      "basis": "evidence"
      }
     ]
    ],
@@ -5218,7 +5221,8 @@
      "parted_from",
      "tradition/syriac-orthodox-church",
      {
-      "s": 0
+      "s": 0,
+      "basis": "evidence"
      }
     ]
    ],
@@ -5362,7 +5366,6 @@
      "s": 1
     }
    ],
-   "desc": "The church keeps 20 September as the day of its reunion with Rome in 1930.",
    "rel": [
     [
      "member_of",
@@ -5373,9 +5376,7 @@
     ]
    ],
    "x": {
-    "s": {
-     "desc": 0
-    }
+    "s": {}
    },
    "src": [
     {
@@ -5661,7 +5662,6 @@
    "id": "tradition/uniting-reformed-church-in-southern-africa",
    "kind": "church",
    "label": "Uniting Reformed Church in Southern Africa",
-   "desc": "The report of the Truth and Reconciliation Commission says that this church produced the Belhar Confession in 1982.",
    "rel": [
     [
      "member_of",
