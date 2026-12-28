@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "id": "ethiopian-new-year",
+ "calendar": "ethiopian",
+ "title": "Ethiopian New Year",
+ "rule": "The first day of the Ethiopian year, written here with the date of the common calendar.",
+ "source": "source/church-years-table",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "ICU (Node Intl)",
+  "convertdate"
+ ],
+ "limits": [
+  "It was not compared with a printed church calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2027-09-12",
+   "local": "first day of the year 2020"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2028-09-11",
+   "local": "first day of the year 2021"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2029-09-11",
+   "local": "first day of the year 2022"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2030-09-11",
+   "local": "first day of the year 2023"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2031-09-12",
+   "local": "first day of the year 2024"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2032-09-11",
+   "local": "first day of the year 2025"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2033-09-11",
+   "local": "first day of the year 2026"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2034-09-11",
+   "local": "first day of the year 2027"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2035-09-12",
+   "local": "first day of the year 2028"
+  },
+  {
+   "feast": "feast/ethiopian-new-year",
+   "on": "2036-09-11",
+   "local": "first day of the year 2029"
+  }
+ ]
+}

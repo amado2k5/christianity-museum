@@ -1077,6 +1077,52 @@
    "inside": [
     "tradition/christianity"
    ]
+  },
+  {
+   "id": "source/butler-coptic-churches-2",
+   "kind": "book",
+   "label": "Alfred J. Butler, The Ancient Coptic Churches of Egypt, second volume",
+   "lic": "pd",
+   "url": "https://archive.org/details/ancientcopticchu02butliala",
+   "publisher": "Clarendon Press, Oxford, 1884"
+  },
+  {
+   "id": "source/ethiopian-church-calendar",
+   "kind": "reference",
+   "label": "The liturgical year, on the website of the Ethiopian Orthodox Tewahedo Church",
+   "inside": [
+    "tradition/ethiopian-orthodox-tewahedo-church"
+   ],
+   "lic": "read-only",
+   "url": "https://www.ethiopianorthodox.org/english/calendar.html",
+   "publisher": "Ethiopian Orthodox Tewahedo Church"
+  },
+  {
+   "id": "source/mikhail-copts-and-moslems",
+   "kind": "book",
+   "label": "Kyriakos Mikhail, Copts and Moslems under British Control",
+   "lic": "pd",
+   "url": "https://archive.org/details/coptsmoslemsunde00mikh",
+   "publisher": "London, 1911"
+  },
+  {
+   "id": "source/modern-sons-of-the-pharaohs",
+   "kind": "book",
+   "label": "S. H. Leeder, Modern Sons of the Pharaohs",
+   "lic": "pd",
+   "url": "https://archive.org/details/modernsonsofphar00leeduoft",
+   "publisher": "Hodder and Stoughton, London"
+  },
+  {
+   "id": "source/syro-malabar-calendar",
+   "kind": "reference",
+   "label": "Syro-Malabar Liturgical Calendar, First Set, 2026–2027",
+   "inside": [
+    "tradition/syro-malabar-church"
+   ],
+   "lic": "read-only",
+   "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf",
+   "publisher": "Commission for Liturgy of the Syro-Malabar Church, Kerala"
   }
  ]
 }

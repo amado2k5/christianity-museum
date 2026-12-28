@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "slavonic-1915",
+ "lang": "cu",
+ "dir": "ltr",
+ "edition": "Lenten Triodion, Synodal Press, 1915 (transcription of the Slavonic Computing Initiative)",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain: the edition is of 1915; the pack of the transcription is under the MIT licence",
+ "source": "source/lenten-triodion-1915",
+ "url": "https://github.com/slavonic/cu-md-sandbox",
+ "from": {
+  "file": "texts/lenten-prayer-of-ephrem.json",
+  "version": 0
+ },
+ "hash": "892aba34548351b05ac24017792e758431dae719bb863260f65af5b5b8a2287c",
+ "lines": [
+  [
+   "1",
+   "Гдⷭ҇и и҆ влⷣко живота̀ моегѡ̀, дꙋ́хъ пра́здности, ᲂу҆ны́нїѧ, любонача́лїѧ и҆ праздносло́вїѧ не да́ждь мѝ."
+  ],
+  [
+   "2",
+   "Дꙋ́хъ же цѣломꙋ́дрїѧ, смиреномꙋ́дрїѧ, терпѣ́нїѧ и҆ любвѐ, да́рꙋй мѝ рабꙋ̀ твоемꙋ̀."
+  ],
+  [
+   "3",
+   "Є҆́й, гдⷭ҇и цр҃ю̀, да́рꙋй мѝ зрѣ́ти моѧ̑ прегрѣшє́нїѧ и҆ не ѡ҆сꙋжда́ти бра́та моегѡ̀, ꙗ҆́кѡ бл҃гослове́нъ є҆сѝ во вѣ́ки вѣкѡ́въ. Ами́нь."
+  ]
+ ]
+}

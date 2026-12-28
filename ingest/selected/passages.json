@@ -77,6 +77,13 @@
      {
       "s": 0
      }
+    ],
+    [
+     "read_at",
+     "feast/christmas",
+     {
+      "s": 0
+     }
     ]
    ],
    "src": [
@@ -159,6 +166,13 @@
     [
      "passage_of",
      "work/acts-of-the-apostles",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "read_at",
+     "feast/pentecost",
      {
       "s": 0
      }
@@ -249,6 +263,10 @@
     [
      "passage_of",
      "work/hymns-on-the-nativity"
+    ],
+    [
+     "read_at",
+     "feast/christmas"
     ]
    ],
    "src": [

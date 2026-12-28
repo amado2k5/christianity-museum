@@ -124,9 +124,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/libertinus-serif-regular-latin-c1d5e8e340.woff2",
-  "bytes": 2956,
-  "range": "U+0020, U+0028-0029, U+002C, U+002E, U+003B, U+00B7",
+  "file": "text/libertinus-serif-regular-latin-905d970d90.woff2",
+  "bytes": 3020,
+  "range": "U+0020, U+0028-0029, U+002C, U+002E, U+003A-003B, U+00B7, U+2019",
   "scripts": [
    "grek"
   ],
@@ -218,9 +218,9 @@
   "weight": "400 700",
   "style": "normal",
   "subset": "syrc",
-  "file": "text/noto-sans-syriac-var-syrc-772c4f5ab3.woff2",
-  "bytes": 16236,
-  "range": "U+0308, U+0331, U+0700-0702, U+0706-0707, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+0730, U+0733, U+0736, U+073A, U+073D, U+0741-0742",
+  "file": "text/noto-sans-syriac-var-syrc-dafb2e5d5a.woff2",
+  "bytes": 16296,
+  "range": "U+0308, U+0331, U+0700-0702, U+0706-0707, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+0730, U+0733, U+0736, U+073A, U+073D, U+073F, U+0741-0742",
   "script": "syrc",
   "scripts": [
    "arab",

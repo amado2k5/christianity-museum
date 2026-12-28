@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "christianity",
- "rev": "45632b071f967537",
+ "rev": "dfa1ee1337311955",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,15 +11,15 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 388,
- "nodes": 267,
- "relationships": 316,
+ "records": 405,
+ "nodes": 279,
+ "relationships": 354,
  "used_percent": {
-  "nodes": 0.13,
-  "relationships": 0.08
+  "nodes": 0.14,
+  "relationships": 0.09
  },
  "labels": {
-  "Feast": 1,
+  "Feast": 13,
   "Object": 1,
   "Passage": 12,
   "Place": 98,
@@ -32,16 +32,16 @@
   "MEMBER_OF": 88,
   "PARTED_FROM": 5,
   "PASSAGE_OF": 12,
-  "READ_AT": 2,
+  "READ_AT": 5,
   "RECEIVED_FROM": 3,
-  "RELATED_TO": 183,
+  "RELATED_TO": 218,
   "SEAT_AT": 20
  },
  "steps": [
   {
    "name": "traditions, texts and feasts",
-   "records": 168,
-   "loaded": 168,
+   "records": 180,
+   "loaded": 180,
    "left_out": 0
   },
   {
@@ -65,7 +65,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 120
+   "source": 125
   },
   "no_step": 1,
   "cut": 0,

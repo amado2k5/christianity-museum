@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "id": "finding-of-the-true-cross-ethiopian",
+ "calendar": "ethiopian",
+ "title": "Finding of the True Cross on 17 Maskaram of the Ethiopian year",
+ "rule": "17 Maskaram, counted from the first day of the Ethiopian year.",
+ "source": "source/ethiopian-church-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The day of the common calendar that the church itself names: 10 years compared, 3 differ and are left out"
+ ],
+ "limits": [
+  "In 2027, 2031, 2035 the count gives a day that differs by one from the day the church names. These years are left out."
+ ],
+ "days": [
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2028-09-27",
+   "local": "17 Maskaram 2021",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2029-09-27",
+   "local": "17 Maskaram 2022",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2030-09-27",
+   "local": "17 Maskaram 2023",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2032-09-27",
+   "local": "17 Maskaram 2025",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2033-09-27",
+   "local": "17 Maskaram 2026",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2034-09-27",
+   "local": "17 Maskaram 2027",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/finding-of-the-true-cross",
+   "on": "2036-09-27",
+   "local": "17 Maskaram 2029",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  }
+ ]
+}

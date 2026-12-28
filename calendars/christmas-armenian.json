@@ -1,0 +1,121 @@
+{
+ "v": 1,
+ "id": "christmas-armenian",
+ "calendar": "gregorian",
+ "title": "Birth and baptism of Jesus on 6 January",
+ "rule": "The Armenian Apostolic Church keeps the birth, the Epiphany and the baptism of Jesus on 6 January.",
+ "source": "source/catholic-encyclopedia",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "A fixed day of the year: the source names the day of the month"
+ ],
+ "limits": [
+  "The source is of 1912. It was not compared with a calendar of the church itself."
+ ],
+ "days": [
+  {
+   "feast": "feast/christmas",
+   "on": "2027-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2028-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2029-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2030-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2031-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2032-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2033-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2034-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2035-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2036-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2027-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2028-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2029-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2030-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2031-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2032-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2033-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2034-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2035-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2036-01-06",
+   "for": "tradition/armenian-apostolic-church"
+  }
+ ]
+}

@@ -1,0 +1,881 @@
+{
+ "v": 1,
+ "about": "Feasts and fasts, with the communities that keep them and what those say of them.",
+ "by": "tools/ingest/feasts.py: the sentences are written in the script, the numbers and places are read in the harvest",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "feast/easter",
+   "kind": "feast",
+   "label": "Easter",
+   "desc": "The feast of the rising of Jesus from the dead. The Catholic Encyclopedia calls it the principal feast of the church year. Churches find its day by two rules, the Gregorian and the Julian.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar Church keeps Easter on the first Sunday after the full moon that follows 21 March.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/armenian-apostolic-church",
+     "t": "In 1912 Malachia Ormanian wrote that the Armenian Church counts Easter by the old style.",
+     "s": 2
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "In the Ethiopian calendar Easter falls between 26 Megabit and 30 Miyazia.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop05herbuoft/catholicencyclop05herbuoft_djvu.txt",
+     "loc": "vol. 5, article \"Easter\", p. 223",
+     "url": "https://archive.org/details/catholicencyclop05herbuoft"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 35 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/ormanian-church-of-armenia",
+     "line": "books-public-domain/archive-org/thechurchofarmen00ormauoft/thechurchofarmen00ormauoft_djvu.txt",
+     "loc": "at character 305473 of the machine-read text",
+     "url": "https://archive.org/details/thechurchofarmen00ormauoft"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/modern-sons-of-the-pharaohs",
+     "line": "books-public-domain/archive-org/modernsonsofphar00leeduoft/modernsonsofphar00leeduoft_djvu.txt",
+     "loc": "p. 14",
+     "url": "https://archive.org/details/modernsonsofphar00leeduoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/pentecost",
+   "kind": "feast",
+   "label": "Pentecost",
+   "desc": "The feast of the coming of the Holy Spirit upon the apostles. It is the fiftieth day of Easter.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar calendar says that the Holy Spirit came down on the fiftieth day after the resurrection.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "In the Ethiopian calendar Pentecost falls between 15 Ginbot and 19 Sene.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop15herbuoft/catholicencyclop15herbuoft_djvu.txt",
+     "loc": "vol. 15, article \"Whitsunday\", p. 614",
+     "url": "https://archive.org/details/catholicencyclop15herbuoft"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 45 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/modern-sons-of-the-pharaohs",
+     "line": "books-public-domain/archive-org/modernsonsofphar00leeduoft/modernsonsofphar00leeduoft_djvu.txt",
+     "loc": "p. 14",
+     "url": "https://archive.org/details/modernsonsofphar00leeduoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/christmas",
+   "kind": "feast",
+   "label": "Christmas",
+   "desc": "The feast of the birth of Jesus. Churches keep it on 25 December, on 6 January or on 7 January.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar calendar gives the day as 25 December.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church gives the day as 29 Tahsas, 7 January. It calls the feast Liddet or Gena.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "S. H. Leeder wrote in 1918 that the Copts always keep it on 7 January.",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/armenian-catholic-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, article \"Rites\", p. 79",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/modern-sons-of-the-pharaohs",
+     "line": "books-public-domain/archive-org/modernsonsofphar00leeduoft/modernsonsofphar00leeduoft_djvu.txt",
+     "loc": "p. 14",
+     "url": "https://archive.org/details/modernsonsofphar00leeduoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/epiphany",
+   "kind": "feast",
+   "label": "Epiphany",
+   "desc": "A feast of the baptism of Jesus in several churches of the East. The Armenian Apostolic Church keeps it on one day with the birth of Jesus.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar Church calls the feast Denha and keeps it on 6 January.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church gives the day as 11 Ter, 19 January.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, article \"Rites\", p. 79",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/modern-sons-of-the-pharaohs",
+     "line": "books-public-domain/archive-org/modernsonsofphar00leeduoft/modernsonsofphar00leeduoft_djvu.txt",
+     "loc": "p. 14",
+     "url": "https://archive.org/details/modernsonsofphar00leeduoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/ascension",
+   "kind": "feast",
+   "label": "Ascension",
+   "desc": "The feast of the going up of Jesus into heaven. It stands forty days after Easter.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar Church keeps it on the Thursday after the sixth Sunday of Easter.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "In the Ethiopian calendar it falls on a Thursday between 5 Ginbot and 9 Sene.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop03herbuoft/catholicencyclop03herbuoft_djvu.txt",
+     "loc": "vol. 3, article \"Calendar\", p. 159",
+     "url": "https://archive.org/details/catholicencyclop03herbuoft"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/modern-sons-of-the-pharaohs",
+     "line": "books-public-domain/archive-org/modernsonsofphar00leeduoft/modernsonsofphar00leeduoft_djvu.txt",
+     "loc": "p. 14",
+     "url": "https://archive.org/details/modernsonsofphar00leeduoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/assumption-of-mary",
+   "kind": "feast",
+   "label": "Assumption of Mary",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "For the Syro-Malabar Church it is one of the six days on which the faithful should come to worship.",
+     "s": 0
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church gives the day as 16 Nehassie, 22 August.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    }
+   ]
+  },
+  {
+   "id": "feast/finding-of-the-true-cross",
+   "kind": "feast",
+   "label": "Finding of the True Cross",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church gives the day as 17 Maskaram, 27 September.",
+     "s": 0
+    },
+    {
+     "k": "record",
+     "t": "The Catholic Encyclopedia names 3 May as the day of this feast in the Roman calendar of its time.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop04herbuoft/catholicencyclop04herbuoft_djvu.txt",
+     "loc": "vol. 4, article \"Cross and Crucifix\", p. 532",
+     "url": "https://archive.org/details/catholicencyclop04herbuoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/coptic-new-year",
+   "kind": "commemoration",
+   "label": "Coptic New Year",
+   "desc": "The first day of the Coptic year. It falls on 11 or 12 September.",
+   "said": [
+    {
+     "k": "record",
+     "t": "A book of 1911 names the new year with Easter as a feast of the Copts.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/church-years-table",
+     "line": "texts/samples/church-years-2027-2036.json",
+     "loc": "the column coptic_new_year"
+    },
+    {
+     "id": "source/mikhail-copts-and-moslems",
+     "line": "books-public-domain/archive-org/coptsmoslemsunde00mikh/coptsmoslemsunde00mikh_djvu.txt",
+     "loc": "p. 48",
+     "url": "https://archive.org/details/coptsmoslemsunde00mikh"
+    }
+   ]
+  },
+  {
+   "id": "feast/ethiopian-new-year",
+   "kind": "commemoration",
+   "label": "Ethiopian New Year",
+   "desc": "The first day of the Ethiopian year. It falls on 11 or 12 September.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian year has twelve months of 30 days and five or six days more. Its first month is Meskerem.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church counts its years from the birth of Jesus, seven or eight years behind the common calendar.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/church-years-table",
+     "line": "texts/samples/church-years-2027-2036.json",
+     "loc": "the column ethiopian_new_year"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    }
+   ]
+  },
+  {
+   "id": "feast/palm-sunday",
+   "kind": "feast",
+   "label": "Palm Sunday",
+   "desc": "The Sunday before Easter, the first day of Holy Week. The museum has no table of its days yet.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church counts it among the nine great feasts of Jesus and calls it Hosanna too.",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop11herbuoft/catholicencyclop11herbuoft_djvu.txt",
+     "loc": "vol. 11, article \"Palm Sunday\", p. 432",
+     "url": "https://archive.org/details/catholicencyclop11herbuoft"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/modern-sons-of-the-pharaohs",
+     "line": "books-public-domain/archive-org/modernsonsofphar00leeduoft/modernsonsofphar00leeduoft_djvu.txt",
+     "loc": "p. 14",
+     "url": "https://archive.org/details/modernsonsofphar00leeduoft"
+    }
+   ]
+  },
+  {
+   "id": "feast/good-friday",
+   "kind": "fast",
+   "label": "Good Friday",
+   "desc": "The day of the death of Jesus, on the Friday before Easter. The museum has no table of its days yet.",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church counts it among the nine great feasts of Jesus.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar Church asks for a fast on this day.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop01herbuoft/catholicencyclop01herbuoft_djvu.txt",
+     "loc": "vol. 1, article \"Africa\", p. 195",
+     "url": "https://archive.org/details/catholicencyclop01herbuoft"
+    },
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 5 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    }
+   ]
+  },
+  {
+   "id": "feast/great-lent",
+   "kind": "fast",
+   "label": "Lent",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The Ethiopian Church fasts for 56 days. It calls the fast Hudadi or Abiye Tsome.",
+     "s": 0
+    },
+    {
+     "k": "told",
+     "by": "tradition/syro-malankara-catholic-church",
+     "t": "The Syro-Malankara Church calls it the Fifty-Days Nombu.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "The Syro-Malabar Church gives this fast seven weeks.",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malankara-catholic-church",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/syro-malankara-lectionary",
+     "line": "docs/leads-2026-12-27/syro-malankara-lectionary-2025-2026.pdf",
+     "loc": "page 4 of the file",
+     "url": "https://mccna.org/sites/default/files/epl/Panchangom 2025-26 English.pdf"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 17 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    }
+   ]
+  },
+  {
+   "id": "feast/fast-of-nineveh",
+   "kind": "fast",
+   "label": "Fast of Nineveh",
+   "said": [
+    {
+     "k": "told",
+     "by": "tradition/ethiopian-orthodox-tewahedo-church",
+     "t": "The fast lasts from Monday to Wednesday in the third week before Lent.",
+     "s": 0
+    },
+    {
+     "k": "told",
+     "by": "tradition/syro-malabar-church",
+     "t": "In the Syro-Malabar calendar a fast of three days starts eighteen days before the Great Fast.",
+     "s": 1
+    },
+    {
+     "k": "told",
+     "by": "tradition/syro-malankara-catholic-church",
+     "t": "The Syro-Malankara Church kept its Three-Days Nombu from 26 to 29 January 2026.",
+     "s": 2
+    },
+    {
+     "k": "record",
+     "t": "Alfred J. Butler wrote that the Copts keep it for three days, about two weeks before Lent.",
+     "s": 3
+    },
+    {
+     "k": "record",
+     "t": "The Catholic Encyclopedia says that the Armenians keep it for two weeks, a month before Lent.",
+     "s": 4
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/armenian-apostolic-church",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "related_to",
+     "tradition/coptic-orthodox-church",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "tradition/ethiopian-orthodox-tewahedo-church",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malabar-church",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "tradition/syro-malankara-catholic-church",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ethiopian-church-calendar",
+     "line": "docs/leads-2026-12-27/ethiopian-orthodox-calendar.html",
+     "loc": "section on the feasts and fasts",
+     "url": "https://www.ethiopianorthodox.org/english/calendar.html"
+    },
+    {
+     "id": "source/syro-malabar-calendar",
+     "line": "docs/leads-2026-12-27/syro-malabar-calendar-2026-27.pdf",
+     "loc": "page 17 of the file",
+     "url": "https://www.syromalabarliturgy.org/assets/uploads/pdfs/5ff81-2027-english-panchangam-syro-malabar-church.pdf"
+    },
+    {
+     "id": "source/syro-malankara-lectionary",
+     "line": "docs/leads-2026-12-27/syro-malankara-lectionary-2025-2026.pdf",
+     "loc": "page 4 of the file",
+     "url": "https://mccna.org/sites/default/files/epl/Panchangom 2025-26 English.pdf"
+    },
+    {
+     "id": "source/butler-coptic-churches-2",
+     "line": "books-public-domain/archive-org/ancientcopticchu02butliala/ancientcopticchu02butliala_djvu.txt",
+     "loc": "at character 579274 of the machine-read text",
+     "url": "https://archive.org/details/ancientcopticchu02butliala"
+    },
+    {
+     "id": "source/catholic-encyclopedia",
+     "line": "books-public-domain/archive-org/catholicencyclop13herbuoft/catholicencyclop13herbuoft_djvu.txt",
+     "loc": "vol. 13, article \"Rites\", p. 79",
+     "url": "https://archive.org/details/catholicencyclop13herbuoft"
+    }
+   ]
+  }
+ ]
+}

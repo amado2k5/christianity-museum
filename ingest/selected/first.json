@@ -72,18 +72,6 @@
    ]
   },
   {
-   "id": "feast/easter",
-   "file": "texts/samples/church-years-2027-2036.json",
-   "kind": "feast",
-   "label": "Easter",
-   "src": [
-    {
-     "id": "source/church-years-table",
-     "loc": "the columns easter_gregorian and easter_julian"
-    }
-   ]
-  },
-  {
    "id": "place/lalibela",
    "file": "datasets/places/pleiades-places.csv.gz",
    "kind": "town",

@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "id": "pentecost-gregorian",
+ "calendar": "gregorian",
+ "title": "Pentecost by the Gregorian Easter",
+ "rule": "The fiftieth day, with Easter Sunday by the Gregorian rule as the first.",
+ "source": "source/syro-malabar-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The table printed in the Syro-Malabar calendar for 2026–27: 7 years compared, 0 differ",
+  "The yearly table of the Ambrosian Missal, as the Liturgical Calendar project copied it: 10 years compared, 0 differ"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day."
+ ],
+ "days": [
+  {
+   "feast": "feast/pentecost",
+   "on": "2027-05-16"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2028-06-04"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2029-05-20"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2030-06-09"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2031-06-01"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2032-05-16"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2033-06-05"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2034-05-28"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2035-05-13"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2036-06-01"
+  }
+ ]
+}

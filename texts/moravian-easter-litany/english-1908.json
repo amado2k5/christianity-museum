@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "id": "english-1908",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Liturgy and Hymns of the Moravian Church, 1908, page xxxii",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (published before 1931)",
+ "source": "source/moravian-liturgy-and-hymns",
+ "url": "https://archive.org/details/liturgyandhymns00unknuoft",
+ "from": {
+  "file": "texts/moravian-easter-litany.json",
+  "version": 0
+ },
+ "hash": "8edd850e268602332dbeb819246cfd0418a54e556e2c78d721ba75d6fd3bb58c",
+ "lines": [
+  [
+   "1",
+   "I BELIEVE in the One only God, Father, Son, and Holy Ghost, who created all things, and was in Christ, reconciling the world unto himself."
+  ],
+  [
+   "2",
+   "I believe in God, the Father of our Lord Jesus Christ, who chose us in him before the foundation of the world ;"
+  ],
+  [
+   "3",
+   "Who delivered us out of the power of darkness, and hath translated us into the kingdom of the Son of his love ;"
+  ],
+  [
+   "4",
+   "Who hath blessed us with every spiritual blessing in the heavenly places in Christ ;"
+  ],
+  [
+   "5",
+   "Who made us meet to be partakers of the inheritance of the saints in light; having foreordained us unto adoption as sons through Jesus Christ unto himself, according to the good pleasure of his will, to the praise of the glory of his grace, which he freely bestowed on us in the Beloved."
+  ],
+  [
+   "6",
+   "This I verily believe."
+  ]
+ ]
+}
