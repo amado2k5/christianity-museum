@@ -6,52 +6,100 @@
   {
    "id": "family/eastern-orthodox",
    "under": "Families",
-   "name": "Eastern Orthodox"
+   "name": "Eastern Orthodox",
+   "has": [
+    "tradition/eastern-orthodox-church"
+   ]
   },
   {
    "id": "family/eastern-orthodox/constantinople-alexandria-antioch-jerusalem",
    "under": "Eastern Orthodox",
-   "name": "Constantinople, Alexandria, Antioch, Jerusalem"
+   "name": "Constantinople, Alexandria, Antioch, Jerusalem",
+   "has": [
+    "tradition/ecumenical-patriarchate-of-constantinople",
+    "tradition/greek-orthodox-patriarchate-of-alexandria",
+    "tradition/greek-orthodox-patriarchate-of-antioch",
+    "tradition/greek-orthodox-patriarchate-of-jerusalem"
+   ]
   },
   {
    "id": "family/eastern-orthodox/russia-serbia-romania-bulgaria-georgia-cyprus-greece",
    "under": "Eastern Orthodox",
-   "name": "Russia, Serbia, Romania, Bulgaria, Georgia, Cyprus, Greece, Albania, Poland, the Czech lands and Slovakia"
+   "name": "Russia, Serbia, Romania, Bulgaria, Georgia, Cyprus, Greece, Albania, Poland, the Czech lands and Slovakia",
+   "has": [
+    "tradition/russian-orthodox-church",
+    "tradition/serbian-orthodox-church",
+    "tradition/romanian-orthodox-church",
+    "tradition/bulgarian-orthodox-church",
+    "tradition/georgian-orthodox-church",
+    "tradition/church-of-cyprus",
+    "tradition/church-of-greece",
+    "tradition/orthodox-autocephalous-church-of-albania",
+    "tradition/polish-orthodox-church",
+    "tradition/orthodox-church-of-the-czech-lands-and-slovakia"
+   ]
   },
   {
    "id": "family/eastern-orthodox/ukraine-with-its-present-divisions-told-by",
    "under": "Eastern Orthodox",
-   "name": "Ukraine (with its present divisions told by each side)"
+   "name": "Ukraine (with its present divisions told by each side)",
+   "has": [
+    "tradition/orthodox-church-of-ukraine",
+    "tradition/ukrainian-orthodox-church"
+   ]
   },
   {
    "id": "family/eastern-orthodox/finland-estonia-japan-africa",
    "under": "Eastern Orthodox",
-   "name": "Finland, Estonia, Japan, Africa"
+   "name": "Finland, Estonia, Japan, Africa",
+   "has": [
+    "tradition/finnish-orthodox-church",
+    "tradition/estonian-apostolic-orthodox-church",
+    "tradition/estonian-orthodox-church-of-the-moscow-patriarchate",
+    "tradition/orthodox-church-in-japan",
+    "tradition/greek-orthodox-patriarchate-of-alexandria"
+   ]
   },
   {
    "id": "family/eastern-orthodox/the-orthodox-in-america",
    "under": "Eastern Orthodox",
-   "name": "the Orthodox in America"
+   "name": "the Orthodox in America",
+   "has": [
+    "tradition/orthodox-church-in-america"
+   ]
   },
   {
    "id": "family/eastern-orthodox/old-believers",
    "under": "Eastern Orthodox",
-   "name": "Old Believers"
+   "name": "Old Believers",
+   "has": [
+    "tradition/old-believers"
+   ]
   },
   {
    "id": "family/eastern-orthodox/mount-athos-and-sinai",
    "under": "Eastern Orthodox",
-   "name": "Mount Athos and Sinai"
+   "name": "Mount Athos and Sinai",
+   "has": [
+    "tradition/monks-of-mount-athos",
+    "tradition/church-of-sinai"
+   ]
   },
   {
    "id": "family/oriental-orthodox",
    "under": "Families",
-   "name": "Oriental Orthodox"
+   "name": "Oriental Orthodox",
+   "has": [
+    "tradition/oriental-orthodox-churches"
+   ]
   },
   {
    "id": "family/oriental-orthodox/coptic",
    "under": "Oriental Orthodox",
-   "name": "Coptic"
+   "name": "Coptic",
+   "has": [
+    "tradition/coptic-orthodox-church"
+   ]
   },
   {
    "id": "family/oriental-orthodox/ethiopian-tewahedo",
@@ -64,282 +112,527 @@
   {
    "id": "family/oriental-orthodox/eritrean-tewahedo",
    "under": "Oriental Orthodox",
-   "name": "Eritrean Tewahedo"
+   "name": "Eritrean Tewahedo",
+   "has": [
+    "tradition/eritrean-orthodox-tewahedo-church"
+   ]
   },
   {
    "id": "family/oriental-orthodox/armenian-apostolic-etchmiadzin-and-cilicia",
    "under": "Oriental Orthodox",
-   "name": "Armenian Apostolic (Etchmiadzin and Cilicia)"
+   "name": "Armenian Apostolic (Etchmiadzin and Cilicia)",
+   "has": [
+    "tradition/armenian-apostolic-church",
+    "tradition/armenian-catholicosate-of-cilicia"
+   ]
   },
   {
    "id": "family/oriental-orthodox/syriac-orthodox",
    "under": "Oriental Orthodox",
-   "name": "Syriac Orthodox"
+   "name": "Syriac Orthodox",
+   "has": [
+    "tradition/syriac-orthodox-church"
+   ]
   },
   {
    "id": "family/oriental-orthodox/malankara-orthodox-syrian-and-the-jacobite-syrian",
    "under": "Oriental Orthodox",
-   "name": "Malankara Orthodox Syrian and the Jacobite Syrian Christians of India"
+   "name": "Malankara Orthodox Syrian and the Jacobite Syrian Christians of India",
+   "has": [
+    "tradition/malankara-orthodox-syrian-church",
+    "tradition/knanaya-christians"
+   ]
   },
   {
    "id": "family/church-of-the-east",
    "under": "Families",
-   "name": "Church of the East"
+   "name": "Church of the East",
+   "has": [
+    "tradition/church-of-the-east"
+   ]
   },
   {
    "id": "family/church-of-the-east/assyrian-church-of-the-east",
    "under": "Church of the East",
-   "name": "Assyrian Church of the East"
+   "name": "Assyrian Church of the East",
+   "has": [
+    "tradition/assyrian-church-of-the-east"
+   ]
   },
   {
    "id": "family/church-of-the-east/ancient-church-of-the-east",
    "under": "Church of the East",
-   "name": "Ancient Church of the East"
+   "name": "Ancient Church of the East",
+   "left": "No file of the harvest says anything of this church; it needs a source from the church itself."
   },
   {
    "id": "family/church-of-the-east/its-medieval-mission-along-the-silk-road",
    "under": "Church of the East",
-   "name": "its medieval mission along the Silk Road to China and in India"
+   "name": "its medieval mission along the Silk Road to China and in India",
+   "has": [
+    "tradition/church-of-the-east-in-china",
+    "tradition/church-of-the-east-in-central-asia"
+   ]
   },
   {
    "id": "family/eastern-catholic",
    "under": "Families",
-   "name": "Eastern Catholic"
+   "name": "Eastern Catholic",
+   "has": [
+    "tradition/eastern-catholic-churches"
+   ]
   },
   {
    "id": "family/eastern-catholic/maronite-melkite-chaldean-syriac-catholic-armenian-catholic",
    "under": "Eastern Catholic",
-   "name": "Maronite, Melkite, Chaldean, Syriac Catholic, Armenian Catholic, Coptic Catholic, Ethiopian and Eritrean Catholic, Syro-Malabar, Syro-Malankara, Ukrainian Greek Catholic, Ruthenian, Romanian, Slovak, Hungarian and other Byzantine-rite churches"
+   "name": "Maronite, Melkite, Chaldean, Syriac Catholic, Armenian Catholic, Coptic Catholic, Ethiopian and Eritrean Catholic, Syro-Malabar, Syro-Malankara, Ukrainian Greek Catholic, Ruthenian, Romanian, Slovak, Hungarian and other Byzantine-rite churches",
+   "has": [
+    "tradition/maronite-church",
+    "tradition/melkite-greek-catholic-church",
+    "tradition/chaldean-catholic-church",
+    "tradition/syriac-catholic-church",
+    "tradition/armenian-catholic-church",
+    "tradition/coptic-catholic-church",
+    "tradition/ethiopian-catholic-church",
+    "tradition/eritrean-catholic-church",
+    "tradition/syro-malabar-church",
+    "tradition/syro-malankara-catholic-church",
+    "tradition/ukrainian-greek-catholic-church",
+    "tradition/romanian-greek-catholic-church"
+   ]
   },
   {
    "id": "family/latin-catholic",
    "under": "Families",
-   "name": "Latin Catholic"
+   "name": "Latin Catholic",
+   "has": [
+    "tradition/catholic-church",
+    "tradition/latin-church"
+   ]
   },
   {
    "id": "family/latin-catholic/the-papacy",
    "under": "Latin Catholic",
-   "name": "The papacy"
+   "name": "The papacy",
+   "has": [
+    "tradition/catholic-church"
+   ]
   },
   {
    "id": "family/latin-catholic/monastic-and-mendicant-orders-womens-orders-among",
    "under": "Latin Catholic",
-   "name": "monastic and mendicant orders, women's orders among them"
+   "name": "monastic and mendicant orders, women's orders among them",
+   "has": [
+    "tradition/benedictines",
+    "tradition/franciscans",
+    "tradition/poor-clares",
+    "tradition/dominicans",
+    "tradition/jesuits"
+   ]
   },
   {
    "id": "family/latin-catholic/the-mozarabic-ambrosian-and-other-western-rites",
    "under": "Latin Catholic",
-   "name": "the Mozarabic, Ambrosian and other Western rites"
+   "name": "the Mozarabic, Ambrosian and other Western rites",
+   "has": [
+    "tradition/mozarabic-christians-of-toledo",
+    "tradition/ambrosian-church-of-milan"
+   ]
   },
   {
    "id": "family/latin-catholic/lay-movements",
    "under": "Latin Catholic",
-   "name": "lay movements"
+   "name": "lay movements",
+   "left": "No file of the harvest is about a lay movement of the Catholic Church."
   },
   {
    "id": "family/latin-catholic/catholic-africa-asia-latin-america-and-oceania",
    "under": "Latin Catholic",
-   "name": "Catholic Africa, Asia, Latin America and Oceania"
+   "name": "Catholic Africa, Asia, Latin America and Oceania",
+   "left": "The files speak of single places (Nagasaki, Goa, Manila, Tepeyac, Beijing), which have records; none describes the Catholics of a whole continent."
   },
   {
    "id": "family/latin-catholic/old-catholics",
    "under": "Latin Catholic",
-   "name": "Old Catholics"
+   "name": "Old Catholics",
+   "has": [
+    "tradition/old-catholic-churches"
+   ]
   },
   {
    "id": "family/before-the-reformation",
    "under": "Families",
-   "name": "Before the Reformation"
+   "name": "Before the Reformation",
+   "has": [
+    "tradition/waldensians",
+    "tradition/lollards",
+    "tradition/hussites"
+   ]
   },
   {
    "id": "family/before-the-reformation/waldensians-lollards-hussites-and-the-moravians",
    "under": "Before the Reformation",
-   "name": "Waldensians, Lollards, Hussites and the Moravians"
+   "name": "Waldensians, Lollards, Hussites and the Moravians",
+   "has": [
+    "tradition/waldensians",
+    "tradition/lollards",
+    "tradition/hussites",
+    "tradition/moravian-church"
+   ]
   },
   {
    "id": "family/lutheran",
    "under": "Families",
-   "name": "Lutheran"
+   "name": "Lutheran",
+   "has": [
+    "tradition/lutheran-churches"
+   ]
   },
   {
    "id": "family/lutheran/germany-the-nordic-lands-the-baltic",
    "under": "Lutheran",
-   "name": "Germany, the Nordic lands, the Baltic"
+   "name": "Germany, the Nordic lands, the Baltic",
+   "has": [
+    "tradition/evangelical-church-in-germany",
+    "tradition/church-of-sweden"
+   ]
   },
   {
    "id": "family/lutheran/tanzania-ethiopia-mekane-yesus-indonesia-batak-namibia",
    "under": "Lutheran",
-   "name": "Tanzania, Ethiopia (Mekane Yesus), Indonesia (Batak), Namibia, India"
+   "name": "Tanzania, Ethiopia (Mekane Yesus), Indonesia (Batak), Namibia, India",
+   "has": [
+    "tradition/evangelical-lutheran-church-in-tanzania",
+    "tradition/ethiopian-evangelical-church-mekane-yesus",
+    "tradition/batak-christian-protestant-church",
+    "tradition/lutherans-of-namibia"
+   ]
   },
   {
    "id": "family/reformed-and-presbyterian",
    "under": "Families",
-   "name": "Reformed and Presbyterian"
+   "name": "Reformed and Presbyterian",
+   "has": [
+    "tradition/reformed-churches"
+   ]
   },
   {
    "id": "family/reformed-and-presbyterian/switzerland-france-huguenots-the-netherlands-scotland-hungary",
    "under": "Reformed and Presbyterian",
-   "name": "Switzerland, France (Huguenots), the Netherlands, Scotland, Hungary"
+   "name": "Switzerland, France (Huguenots), the Netherlands, Scotland, Hungary",
+   "has": [
+    "tradition/huguenots",
+    "tradition/church-of-scotland",
+    "tradition/reformed-church-in-hungary"
+   ]
   },
   {
    "id": "family/reformed-and-presbyterian/korea-ghana-south-africa-apartheid-and-its",
    "under": "Reformed and Presbyterian",
-   "name": "Korea, Ghana, South Africa (apartheid and its opponents), Indonesia"
+   "name": "Korea, Ghana, South Africa (apartheid and its opponents), Indonesia",
+   "has": [
+    "tradition/presbyterian-church-of-korea",
+    "tradition/presbyterian-church-of-ghana",
+    "tradition/dutch-reformed-church",
+    "tradition/uniting-reformed-church-in-southern-africa"
+   ]
   },
   {
    "id": "family/anglican",
    "under": "Families",
-   "name": "Anglican"
+   "name": "Anglican",
+   "has": [
+    "tradition/anglican-communion"
+   ]
   },
   {
    "id": "family/anglican/england-and-the-communion-in-nigeria-uganda",
    "under": "Anglican",
-   "name": "England, and the Communion in Nigeria, Uganda, Kenya, South Sudan, South Africa, India and Oceania"
+   "name": "England, and the Communion in Nigeria, Uganda, Kenya, South Sudan, South Africa, India and Oceania",
+   "has": [
+    "tradition/church-of-england",
+    "tradition/church-of-nigeria",
+    "tradition/church-of-uganda",
+    "tradition/anglican-church-of-melanesia"
+   ]
   },
   {
    "id": "family/anglican/the-united-churches-of-south-and-north",
    "under": "Anglican",
-   "name": "the united churches of South and North India"
+   "name": "the united churches of South and North India",
+   "has": [
+    "tradition/united-church-of-south-india-1908",
+    "tradition/church-of-north-india"
+   ]
   },
   {
    "id": "family/anabaptist-and-peace-churches",
    "under": "Families",
-   "name": "Anabaptist and Peace churches"
+   "name": "Anabaptist and Peace churches",
+   "has": [
+    "tradition/mennonites",
+    "tradition/quakers"
+   ]
   },
   {
    "id": "family/anabaptist-and-peace-churches/mennonites-amish-hutterites-brethren",
    "under": "Anabaptist and Peace churches",
-   "name": "Mennonites, Amish, Hutterites, Brethren"
+   "name": "Mennonites, Amish, Hutterites, Brethren",
+   "has": [
+    "tradition/mennonites",
+    "tradition/amish",
+    "tradition/schwarzenau-brethren"
+   ]
   },
   {
    "id": "family/anabaptist-and-peace-churches/quakers",
    "under": "Anabaptist and Peace churches",
-   "name": "Quakers"
+   "name": "Quakers",
+   "has": [
+    "tradition/quakers"
+   ]
   },
   {
    "id": "family/baptist-methodist-holiness-salvation-army",
    "under": "Families",
-   "name": "Baptist, Methodist, Holiness, Salvation Army"
+   "name": "Baptist, Methodist, Holiness, Salvation Army",
+   "has": [
+    "tradition/baptists",
+    "tradition/methodists",
+    "tradition/salvation-army"
+   ]
   },
   {
    "id": "family/baptist-methodist-holiness-salvation-army/with-the-black-church-in-america-and",
    "under": "Baptist, Methodist, Holiness, Salvation Army",
-   "name": "With the Black church in America and the Caribbean as a strand of its own"
+   "name": "With the Black church in America and the Caribbean as a strand of its own",
+   "has": [
+    "tradition/african-methodist-episcopal-church",
+    "tradition/national-baptist-convention",
+    "tradition/revival-zion"
+   ]
   },
   {
    "id": "family/adventist-restoration-and-brethren-movements",
    "under": "Families",
-   "name": "Adventist, Restoration and Brethren movements"
+   "name": "Adventist, Restoration and Brethren movements",
+   "has": [
+    "tradition/seventh-day-adventist-church",
+    "tradition/churches-of-christ",
+    "tradition/plymouth-brethren"
+   ]
   },
   {
    "id": "family/adventist-restoration-and-brethren-movements/seventh-day-adventists-churches-of-christ-disciples",
    "under": "Adventist, Restoration and Brethren movements",
-   "name": "Seventh-day Adventists, Churches of Christ, Disciples, Plymouth Brethren"
+   "name": "Seventh-day Adventists, Churches of Christ, Disciples, Plymouth Brethren",
+   "has": [
+    "tradition/seventh-day-adventist-church",
+    "tradition/churches-of-christ",
+    "tradition/plymouth-brethren"
+   ]
   },
   {
    "id": "family/evangelical-and-pentecostal",
    "under": "Families",
-   "name": "Evangelical and Pentecostal"
+   "name": "Evangelical and Pentecostal",
+   "has": [
+    "tradition/pentecostal-churches"
+   ]
   },
   {
    "id": "family/evangelical-and-pentecostal/azusa-street",
    "under": "Evangelical and Pentecostal",
-   "name": "Azusa Street"
+   "name": "Azusa Street",
+   "has": [
+    "tradition/azusa-street-mission"
+   ]
   },
   {
    "id": "family/evangelical-and-pentecostal/brazil-nigeria-ghana-korea-the-philippines-guatemala",
    "under": "Evangelical and Pentecostal",
-   "name": "Brazil, Nigeria, Ghana, Korea, the Philippines, Guatemala"
+   "name": "Brazil, Nigeria, Ghana, Korea, the Philippines, Guatemala",
+   "has": [
+    "tradition/redeemed-christian-church-of-god",
+    "tradition/church-of-pentecost",
+    "tradition/yoido-full-gospel-church",
+    "tradition/pentecostals-of-chile"
+   ]
   },
   {
    "id": "family/evangelical-and-pentecostal/charismatic-movements-within-older-churches",
    "under": "Evangelical and Pentecostal",
-   "name": "charismatic movements within older churches"
+   "name": "charismatic movements within older churches",
+   "has": [
+    "tradition/catholic-charismatics-of-timbunmeli"
+   ]
   },
   {
    "id": "family/african-instituted-churches",
    "under": "Families",
-   "name": "African Instituted Churches"
+   "name": "African Instituted Churches",
+   "has": [
+    "tradition/african-instituted-churches"
+   ]
   },
   {
    "id": "family/african-instituted-churches/kimbanguist-zion-christian-church-aladura-harrist-nazareth",
    "under": "African Instituted Churches",
-   "name": "Kimbanguist, Zion Christian Church, Aladura, Harrist, Nazareth Baptist, Zionist and Apostolic churches"
+   "name": "Kimbanguist, Zion Christian Church, Aladura, Harrist, Nazareth Baptist, Zionist and Apostolic churches",
+   "has": [
+    "tradition/kimbanguist-church",
+    "tradition/zion-christian-church",
+    "tradition/aladura-churches",
+    "tradition/christ-apostolic-church",
+    "tradition/cherubim-and-seraphim",
+    "tradition/harrist-church",
+    "tradition/nazareth-baptist-church"
+   ]
   },
   {
    "id": "family/independent-and-local-churches-of-asia-and",
    "under": "Families",
-   "name": "Independent and local churches of Asia and the Pacific"
+   "name": "Independent and local churches of Asia and the Pacific",
+   "has": [
+    "tradition/three-self-patriotic-movement",
+    "tradition/philippine-independent-church",
+    "tradition/true-jesus-church"
+   ]
   },
   {
    "id": "family/independent-and-local-churches-of-asia-and/house-churches-and-the-three-self-church",
    "under": "Independent and local churches of Asia and the Pacific",
-   "name": "House churches and the Three-Self church in China"
+   "name": "House churches and the Three-Self church in China",
+   "has": [
+    "tradition/three-self-patriotic-movement",
+    "tradition/house-churches-of-china"
+   ]
   },
   {
    "id": "family/independent-and-local-churches-of-asia-and/the-philippine-independent-church",
    "under": "Independent and local churches of Asia and the Pacific",
-   "name": "the Philippine Independent Church"
+   "name": "the Philippine Independent Church",
+   "has": [
+    "tradition/philippine-independent-church"
+   ]
   },
   {
    "id": "family/independent-and-local-churches-of-asia-and/iglesia-ni-cristo-membership-to-be-described",
    "under": "Independent and local churches of Asia and the Pacific",
-   "name": "Iglesia ni Cristo (membership to be described)"
+   "name": "Iglesia ni Cristo (membership to be described)",
+   "has": [
+    "tradition/iglesia-ni-cristo"
+   ]
   },
   {
    "id": "family/independent-and-local-churches-of-asia-and/the-churches-of-fiji-samoa-tonga-and",
    "under": "Independent and local churches of Asia and the Pacific",
-   "name": "the churches of Fiji, Samoa, Tonga and Papua"
+   "name": "the churches of Fiji, Samoa, Tonga and Papua",
+   "has": [
+    "tradition/methodist-church-in-fiji",
+    "tradition/congregational-christian-church-of-samoa",
+    "tradition/free-wesleyan-church-of-tonga",
+    "tradition/united-church-in-papua-new-guinea"
+   ]
   },
   {
    "id": "family/extinct-or-almost-extinct",
    "under": "Families",
-   "name": "Extinct or almost extinct"
+   "name": "Extinct or almost extinct",
+   "has": [
+    "tradition/church-of-nubia",
+    "tradition/donatists",
+    "tradition/gnostics"
+   ]
   },
   {
    "id": "family/extinct-or-almost-extinct/nubia-roman-north-africa-caucasian-albania-socotra",
    "under": "Extinct or almost extinct",
-   "name": "Nubia, Roman North Africa, Caucasian Albania, Socotra, the Goths, medieval Central Asia"
+   "name": "Nubia, Roman North Africa, Caucasian Albania, Socotra, the Goths, medieval Central Asia",
+   "has": [
+    "tradition/church-of-nubia",
+    "tradition/donatists",
+    "tradition/church-of-caucasian-albania",
+    "tradition/christians-of-socotra",
+    "tradition/gothic-christians",
+    "tradition/church-of-the-east-in-central-asia"
+   ]
   },
   {
    "id": "family/extinct-or-almost-extinct/jewish-christian-and-gnostic-groups",
    "under": "Extinct or almost extinct",
-   "name": "Jewish-Christian and Gnostic groups"
+   "name": "Jewish-Christian and Gnostic groups",
+   "has": [
+    "tradition/ebionites",
+    "tradition/gnostics"
+   ]
   },
   {
    "id": "family/extinct-or-almost-extinct/marcionites-donatists-montanists-cathars-bogomils-paulicians-each",
    "under": "Extinct or almost extinct",
-   "name": "Marcionites, Donatists, Montanists, Cathars, Bogomils, Paulicians: each told without the verdict of its opponents"
+   "name": "Marcionites, Donatists, Montanists, Cathars, Bogomils, Paulicians: each told without the verdict of its opponents",
+   "has": [
+    "tradition/marcionites",
+    "tradition/donatists",
+    "tradition/montanists",
+    "tradition/cathars",
+    "tradition/bogomils",
+    "tradition/paulicians"
+   ]
   },
   {
    "id": "family/membership-disputed",
    "under": "Families",
-   "name": "Membership disputed"
+   "name": "Membership disputed",
+   "has": [
+    "tradition/latter-day-saints",
+    "tradition/jehovahs-witnesses",
+    "tradition/christian-science",
+    "tradition/unitarians",
+    "tradition/messianic-jews"
+   ]
   },
   {
    "id": "family/membership-disputed/latter-day-saints-jehovahs-witnesses-christian-science",
    "under": "Membership disputed",
-   "name": "Latter-day Saints, Jehovah's Witnesses, Christian Science, Unitarians, Messianic Jews (shared with Judaism), the Unification movement"
+   "name": "Latter-day Saints, Jehovah's Witnesses, Christian Science, Unitarians, Messianic Jews (shared with Judaism), the Unification movement",
+   "has": [
+    "tradition/latter-day-saints",
+    "tradition/jehovahs-witnesses",
+    "tradition/christian-science",
+    "tradition/unitarians",
+    "tradition/messianic-jews"
+   ]
   },
   {
    "id": "family/between-and-across",
    "under": "Families",
-   "name": "Between and across"
+   "name": "Between and across",
+   "has": [
+    "tradition/ecumenical-movement"
+   ]
   },
   {
    "id": "family/between-and-across/the-ecumenical-movement-united-churches-taize",
    "under": "Between and across",
-   "name": "The ecumenical movement, united churches, Taizé"
+   "name": "The ecumenical movement, united churches, Taizé",
+   "has": [
+    "tradition/ecumenical-movement",
+    "tradition/united-church-of-south-india-1908",
+    "tradition/church-of-north-india"
+   ]
   },
   {
    "id": "family/between-and-across/converts",
    "under": "Between and across",
-   "name": "converts"
+   "name": "converts",
+   "left": "No file of the harvest is about converts as a group."
   },
   {
    "id": "family/between-and-across/people-of-christian-culture-without-belief",
    "under": "Between and across",
-   "name": "people of Christian culture without belief"
+   "name": "people of Christian culture without belief",
+   "left": "No file of the harvest is about them."
   },
   {
    "id": "axis/time/the-world-of-jesus",

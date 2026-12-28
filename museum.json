@@ -32,6 +32,46 @@
   {
    "id": "ethi",
    "lang": "am"
+  },
+  {
+   "id": "cyrl",
+   "lang": "ru",
+   "device": true
+  },
+  {
+   "id": "armn",
+   "lang": "hy",
+   "device": true
+  },
+  {
+   "id": "geor",
+   "lang": "ka",
+   "device": true
+  },
+  {
+   "id": "mlym",
+   "lang": "ml",
+   "device": true
+  },
+  {
+   "id": "hang",
+   "lang": "ko",
+   "device": true
+  },
+  {
+   "id": "hani",
+   "lang": "zh",
+   "device": true
+  },
+  {
+   "id": "hira",
+   "lang": "ja",
+   "device": true
+  },
+  {
+   "id": "kana",
+   "lang": "ja",
+   "device": true
   }
  ],
  "map": {

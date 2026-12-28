@@ -4,18 +4,23 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "2708b72f244c49a9720a9d4c4331df70da222f95a922c1a0b7325b37f5a6f7df",
+   "inputs": "573a9d3b3d8c9f49fd4de95a298fc934b1a78e0dccee2a343d793dc311dcba2f",
    "after": ""
   },
   {
    "name": "first",
-   "inputs": "2c051a57e21ae9a69153c91610d1200e936a0a1193a783a2b9f82fb5027c7259",
-   "after": "68fa2151291404aba364ff6c2bbdbfc6e4b3e5380299c6ff8126755f67c1e82d"
+   "inputs": "486453d5359d70f63dcf1652ae6314c6bd243e992fbbf308c22866f93b9fa19e",
+   "after": "fd7f4000a2aed12abf7f7700b2fea4c3bea5ca4ea09fa6174ce45d2ec45f77af"
   },
   {
    "name": "places",
-   "inputs": "7390e558730eb49a69b352eba99c6afa19ee0429c56e40afd548366705b1650d",
-   "after": "53e1431897f6e090d9ec024d2f1de853a547b582c2351f6a215e6438b7687541"
+   "inputs": "bfd53751226676f11f5c0839d2f458c3add7b38124d59352b94f7b9ce1ad9393",
+   "after": "a39dfbe2396ecba267eb507c8a9cb06f27f7bb04e95ee1ebc848324a3cc27111"
+  },
+  {
+   "name": "communities",
+   "inputs": "c17cefce6efff7f0318573972a7ca075c6cc4037ade2215ff353e5877df7f2ac",
+   "after": "66022668f7046f67959b0fba067ba9825812e415afb56a31a6997ee47b2061a7"
   }
  ]
 }
