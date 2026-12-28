@@ -78,3 +78,7 @@ The Ghana article identifies the Presbyterian Church of Ghana by name. The study
 ## Further topics · Gemini, 28 December 2026
 
 The account of Penzotti now names the question in the abstract. The study asks how Protestant missions and the building of secular states in South America were connected.
+
+## Further topics · Gemini, 28 December 2026
+
+The article calls the churches African Initiated Churches. It considers mission work and social justice as part of a proposal for a curriculum.
