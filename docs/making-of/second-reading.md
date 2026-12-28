@@ -70,3 +70,7 @@ Gemini read the new entries against the attached abstracts and raised questions 
 The study of Bible translation now points to an example of a New Testament book. The second source discusses New Testament translation. The article about church chant identifies Ukraine and its traditions. [The journal entry](https://skhid.kubg.edu.ua/article/view/180794)
 
 The follow-up packet omitted the journal abstract after the link was updated. I reopened the journal page. Its abstract discusses the nineteenth- and twentieth-century histories of chant and the idea of lost unity. Its keywords name the three chant traditions.
+
+## Further subjects · Gemini, 28 December 2026
+
+The Ghana article identifies the Presbyterian Church of Ghana by name. The study of New Biscay names the Society of Jesus. The account of medicine now refers to the imperial administration. The text names only the author identified in the source.

@@ -84,6 +84,60 @@
      "loc": "Daria Morozova, 2019, abstract of Melos of the Undivided Church. Notes on the Interchurch Researches of Early Music"
     }
    ]
+  },
+  {
+   "id": "topic/medicine-in-ghana",
+   "label": "Church hospitals and clinics in Ghana",
+   "kind": "history",
+   "file": "articles/doaj/methodist-missions.jsonl",
+   "tie": "Christian churches in Ghana established hospitals and clinics.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Jacob Kwame Opata, 2023, abstract of “Medivangelism”: History and Antecedents in Ghana",
+     "url": "https://doaj.org/article/0e62235e30d04cb4b1b5f918902c0f08"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/presbyterian-church-of-ghana"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Jacob Kwame Opata examine the work of Catholic, Presbyterian and Methodist churches. Their history considers how the churches brought medical care to people who had little access to it.",
+     "s": 0
+    }
+   ]
+  },
+  {
+   "id": "topic/jesuit-medicine-in-new-biscay",
+   "label": "Medicine in the Jesuit missions of New Biscay",
+   "kind": "history",
+   "file": "articles/doaj/society-of-jesus-missions.jsonl",
+   "tie": "The travelling physician Juan de Esteyneffer worked in the Jesuit missions in New Biscay between 1699 and 1715.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Amaia Cabranes, 2017, abstract of Évangélisation, science et empire au tournant du siècle (fin du XVIIe-début du XVIIIe siècle). Le Florilegio medicinal (1713) du frère jésuite Juan de Esteyneffer : un vade-mecum de médecine pour les missions de la Nouvelle-Biscaye.",
+     "url": "https://doaj.org/article/89c2724b973b453fb0ee3be42e872446"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/jesuits"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Amaia Cabranes studies his medical handbook, Florilegio medicinal. She examines how missionaries used medical care in their work of conversion and how the imperial administration approached the frontier.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
