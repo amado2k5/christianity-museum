@@ -642,22 +642,40 @@
   {
    "id": "axis/time/the-apostles",
    "under": "Time",
-   "name": "the apostles"
+   "name": "the apostles",
+   "has": [
+    "person/james-the-elder",
+    "person/bartholomew-the-apostle",
+    "event/council-of-jerusalem"
+   ]
   },
   {
    "id": "axis/time/before-constantine",
    "under": "Time",
-   "name": "before Constantine"
+   "name": "before Constantine",
+   "has": [
+    "event/council-of-carthage-of-251"
+   ]
   },
   {
    "id": "axis/time/the-councils-325-to-787",
    "under": "Time",
-   "name": "the councils (325 to 787)"
+   "name": "the councils (325 to 787)",
+   "has": [
+    "event/first-council-of-nicaea",
+    "event/first-council-of-constantinople",
+    "event/second-council-of-nicaea"
+   ]
   },
   {
    "id": "axis/time/after-ephesus-and-chalcedon",
    "under": "Time",
-   "name": "after Ephesus and Chalcedon"
+   "name": "after Ephesus and Chalcedon",
+   "has": [
+    "event/first-council-of-ephesus",
+    "event/council-of-chalcedon",
+    "event/chalcedonian-schism"
+   ]
   },
   {
    "id": "axis/time/christians-under-muslim-rule",
@@ -667,27 +685,47 @@
   {
    "id": "axis/time/the-conversion-of-the-north-and-the",
    "under": "Time",
-   "name": "the conversion of the north and the Slavs"
+   "name": "the conversion of the north and the Slavs",
+   "has": [
+    "event/baptism-of-poland",
+    "event/baptism-of-mindaugas"
+   ]
   },
   {
    "id": "axis/time/1054-and-after",
    "under": "Time",
-   "name": "1054 and after"
+   "name": "1054 and after",
+   "has": [
+    "event/east-west-schism"
+   ]
   },
   {
    "id": "axis/time/the-crusades",
    "under": "Time",
-   "name": "the Crusades"
+   "name": "the Crusades",
+   "has": [
+    "event/council-of-clermont",
+    "person/louis-ix-of-france"
+   ]
   },
   {
    "id": "axis/time/the-friars-and-universities",
    "under": "Time",
-   "name": "the friars and universities"
+   "name": "the friars and universities",
+   "has": [
+    "person/clare-of-assisi",
+    "person/bonaventure"
+   ]
   },
   {
    "id": "axis/time/hussites-and-reformations-catholic-lutheran-reformed-and",
    "under": "Time",
-   "name": "Hussites and Reformations, Catholic, Lutheran, Reformed and Radical"
+   "name": "Hussites and Reformations, Catholic, Lutheran, Reformed and Radical",
+   "has": [
+    "event/council-of-constance",
+    "event/protestant-reformation",
+    "event/council-of-trent"
+   ]
   },
   {
    "id": "axis/time/missions-and-empires",
@@ -722,12 +760,18 @@
   {
    "id": "axis/time/churches-under-nazism-and-under-communist-rule",
    "under": "Time",
-   "name": "churches under Nazism and under Communist rule"
+   "name": "churches under Nazism and under Communist rule",
+   "has": [
+    "event/barmer-bekenntnissynode"
+   ]
   },
   {
    "id": "axis/time/vatican-ii",
    "under": "Time",
-   "name": "Vatican II"
+   "name": "Vatican II",
+   "has": [
+    "event/second-vatican-council"
+   ]
   },
   {
    "id": "axis/time/decolonisation-and-the-turn-to-the-global",
@@ -737,7 +781,11 @@
   {
    "id": "axis/time/today",
    "under": "Time",
-   "name": "today"
+   "name": "today",
+   "has": [
+    "event/pan-orthodox-council",
+    "event/2018-moscow-constantinople-schism"
+   ]
   },
   {
    "id": "axis/regions/west-asia",
@@ -972,7 +1020,11 @@
   {
    "id": "axis/texts/councils-and-creeds",
    "under": "Texts",
-   "name": "councils and creeds"
+   "name": "councils and creeds",
+   "has": [
+    "event/first-council-of-nicaea",
+    "event/first-council-of-constantinople"
+   ]
   },
   {
    "id": "axis/texts/liturgies",
@@ -992,7 +1044,11 @@
   {
    "id": "axis/texts/hymns",
    "under": "Texts",
-   "name": "hymns"
+   "name": "hymns",
+   "has": [
+    "person/john-of-damascus",
+    "person/hildegard-of-bingen"
+   ]
   },
   {
    "id": "axis/texts/modern-bible-translation-in-the-languages-of",
@@ -1032,7 +1088,12 @@
   {
    "id": "axis/practice/pilgrimage-jerusalem-rome-santiago-lalibela-guadalupe-sinai",
    "under": "Practice",
-   "name": "pilgrimage (Jerusalem, Rome, Santiago, Lalibela, Guadalupe, Sinai, Etchmiadzin, Velankanni)"
+   "name": "pilgrimage (Jerusalem, Rome, Santiago, Lalibela, Guadalupe, Sinai, Etchmiadzin, Velankanni)",
+   "has": [
+    "monument/santiago-de-compostela-cathedral",
+    "monument/bete-abba-libanos",
+    "monument/basilica-of-our-lady-of-guadalupe"
+   ]
   },
   {
    "id": "axis/practice/icons-relics-crosses",
@@ -1047,7 +1108,12 @@
   {
    "id": "axis/arts/house-churches-basilicas-rock-churches-stave-churches",
    "under": "Arts",
-   "name": "house churches, basilicas, rock churches, stave churches, cathedrals, chapels and megachurches"
+   "name": "house churches, basilicas, rock churches, stave churches, cathedrals, chapels and megachurches",
+   "has": [
+    "monument/urnes-stave-church",
+    "monument/borgund-stave-church",
+    "monument/bete-abba-libanos"
+   ]
   },
   {
    "id": "axis/arts/icons-mosaics-manuscripts-glass-textiles-khachkars-processional",
@@ -1062,7 +1128,12 @@
   {
    "id": "axis/life/childhood-women-monks-and-nuns-clergy-and",
    "under": "Life",
-   "name": "childhood, women, monks and nuns, clergy and lay people, food, work, death, migration"
+   "name": "childhood, women, monks and nuns, clergy and lay people, food, work, death, migration",
+   "has": [
+    "person/clare-of-assisi",
+    "person/hildegard-of-bingen",
+    "person/martin-of-tours"
+   ]
   },
   {
    "id": "axis/hard-subjects/anti-jewish-teaching-and-violence",
@@ -1072,7 +1143,11 @@
   {
    "id": "axis/hard-subjects/the-crusades",
    "under": "Hard subjects",
-   "name": "the Crusades"
+   "name": "the Crusades",
+   "has": [
+    "event/council-of-clermont",
+    "person/louis-ix-of-france"
+   ]
   },
   {
    "id": "axis/hard-subjects/inquisitions-and-witch-trials",

@@ -7,8 +7,10 @@
   "selected-feasts": "feasts",
   "selected-first": "first",
   "selected-objects": "objects",
+  "selected-onehunga": "onehunga",
   "selected-passages": "passages",
-  "selected-places": "places"
+  "selected-places": "places",
+  "wikidata": "wikidata"
  },
  "heirs": {},
  "open": {}

@@ -11,3 +11,6 @@ What the import took out, for the second reader. An account, a story or a list t
 - `tradition/nazareth-baptist-church` named a removed record and does not any more
 - `place/ekuphakameni` is removed; its address leads to `place`
 - `place/ekuphakameni` stands again; its row in the redirect table is removed
+- `monument/onehunga-cooperating-chuch` is removed
+- `source/onehunga-parish` is removed
+- `source/presbyterian-directory` is removed

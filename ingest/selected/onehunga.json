@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "about": "The Grey Street church and its parish in Onehunga, Auckland.",
+ "by": "Codex, from the parish and Presbyterian directory",
+ "records": [
+  {
+   "id": "monument/grey-street-church-onehunga",
+   "kind": "church",
+   "label": "Grey Street Co-operating Church",
+   "tie": "The listing names the Churches of Christ, Methodism and Presbyterianism.",
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q131630551, English aliases and church affiliations",
+     "url": "https://www.wikidata.org/wiki/Q131630551"
+    }
+   ],
+   "file": "wikidata/entities/part-00064.jsonl.gz"
+  }
+ ]
+}
