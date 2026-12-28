@@ -1155,6 +1155,15 @@
    "lic": "cc0",
    "url": "https://doaj.org/",
    "publisher": "DOAJ"
+  },
+  {
+   "id": "source/oxford-cult-of-saints",
+   "kind": "database",
+   "label": "The Cult of Saints in Late Antiquity",
+   "desc": "Oxford research records on the Life of Antony and its reception",
+   "lic": "cc0",
+   "url": "https://doi.org/10.25446/oxford.13756825.v1",
+   "publisher": "University of Oxford"
   }
  ]
 }

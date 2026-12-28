@@ -82,3 +82,7 @@ The account of Penzotti now names the question in the abstract. The study asks h
 ## Further topics · Gemini, 28 December 2026
 
 The article calls the churches African Initiated Churches. It considers mission work and social justice as part of a proposal for a curriculum.
+
+## The Life of Antony · 28 December 2026
+
+Gemini read all four Oxford project records. The entry distinguishes the probable order of the translations from the later manuscript evidence and gives the dates of the Greek account and Gregory’s address.

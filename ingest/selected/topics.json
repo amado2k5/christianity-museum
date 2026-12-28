@@ -1,6 +1,6 @@
 {
  "v": 1,
- "about": "Subject entries based on journal abstracts. The statements are paraphrases. No person has checked them.",
+ "about": "Subject entries drawn from journal abstracts and the Oxford catalogue. The statements are paraphrases. No person has checked them.",
  "by": "Codex",
  "model": "Codex",
  "records": [
@@ -192,6 +192,62 @@
      "tradition/african-instituted-churches"
     ]
    ]
+  },
+  {
+   "id": "topic/the-life-of-antony",
+   "label": "The Life of Antony in Greek and Latin",
+   "kind": "history",
+   "file": "datasets/cult-of-saints/records.jsonl",
+   "tie": "Athanasius of Alexandria wrote the Life of Antony in Greek around 360 at the request of monks outside Egypt.",
+   "src": [
+    {
+     "id": "source/oxford-cult-of-saints",
+     "loc": "E00631, preface and sections 1, 3–10 and 94",
+     "url": "https://doi.org/10.25446/oxford.13756825.v1"
+    },
+    {
+     "id": "source/oxford-cult-of-saints",
+     "loc": "E01236, Oration 21",
+     "url": "https://doi.org/10.25446/oxford.13805765.v1"
+    },
+    {
+     "id": "source/oxford-cult-of-saints",
+     "loc": "E00260, anonymous translation",
+     "url": "https://doi.org/10.25446/oxford.13796804.v1"
+    },
+    {
+     "id": "source/oxford-cult-of-saints",
+     "loc": "E00930, translation by Evagrius",
+     "url": "https://doi.org/10.25446/oxford.13802594.v1"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "In the account, hearing Scripture in church leads Antony to sell his property and take up an ascetic life. At the end Athanasius asks readers to share the story with monks as an example of how to live."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "In a speech in 379 or 380, Gregory of Nazianzus described the narrative as a guide to monastic life."
+    },
+    {
+     "k": "found",
+     "s": 2,
+     "t": "Robert Wiśniewski considers the anonymous Latin translation probably earlier than the one by Evagrius of Antioch."
+    },
+    {
+     "k": "found",
+     "s": 3,
+     "t": "Evagrius dedicated his translation to Innocentius. Wiśniewski counts about 170 surviving manuscripts of this version and one of the anonymous translation. The earliest date from the ninth century, so these numbers tell us about later readership."
+    }
+   ],
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   }
   }
  ]
 }
