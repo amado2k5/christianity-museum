@@ -760,7 +760,10 @@
   {
    "id": "axis/time/the-great-mission-century",
    "under": "Time",
-   "name": "the great mission century"
+   "name": "the great mission century",
+   "has": [
+    "topic/methodist-preaching-in-peru"
+   ]
   },
   {
    "id": "axis/time/the-genocide-of-armenians-assyrians-and-greeks",

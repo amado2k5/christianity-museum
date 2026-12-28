@@ -74,3 +74,7 @@ The follow-up packet omitted the journal abstract after the link was updated. I 
 ## Further subjects · Gemini, 28 December 2026
 
 The Ghana article identifies the Presbyterian Church of Ghana by name. The study of New Biscay names the Society of Jesus. The account of medicine now refers to the imperial administration. The text names only the author identified in the source.
+
+## Further topics · Gemini, 28 December 2026
+
+The account of Penzotti now names the question in the abstract. The study asks how Protestant missions and the building of secular states in South America were connected.

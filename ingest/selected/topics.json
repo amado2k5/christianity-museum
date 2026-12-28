@@ -138,6 +138,33 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/methodist-preaching-in-peru",
+   "label": "Methodist preaching in Peru",
+   "kind": "history",
+   "file": "articles/doaj/methodist-missions.jsonl",
+   "tie": "Francisco Penzotti was a Methodist missionary in Peru.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Paula Seiguer, 2019, abstract of “Penzotti’s Pathways”. Protestant Missions in South America and the Building of Secularism",
+     "url": "https://doaj.org/article/a292dcdefb1f44fcaeb1e9b8179cc578"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/methodists"
+    ]
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Paula Seiguer examines Penzotti’s nine months in prison for preaching between 1889 and 1891. She asks how the press and Protestant writers used the case and how the spread of Protestantism related to the creation of secular states in South America.",
+     "s": 0
+    }
+   ]
   }
  ]
 }
