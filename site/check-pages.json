@@ -2,6 +2,8 @@
  "about": "One address of every page family, and the parts that a script fills.",
  "families": {
   "home": "/",
+  "list-person": "/lives/",
+  "person": "/lives/augustine-of-hippo/",
   "tradition": "/churches/ethiopian-orthodox-tewahedo-church/",
   "feast": "/feasts/easter/",
   "passage": "/texts/mark-4-26-29/",

@@ -1,0 +1,29 @@
+{
+ "about": "Statements and names of the stored Wikidata that this museum does not take, each with its reason (tools/ingest/lib/fixes.ts of the engine).",
+ "leftOut": [
+  ["Q3916007", "Lübeck Cathedral", "P576", "+1942-03-29", "The cathedral history records bombing in 1942 and reconstruction through 1982. https://www.domzuluebeck.de/der-dom/geschichte"],
+  ["Q2472818", "St. Michael's Cathedral", "P576", "+1966-01-02", "The fire destroyed the original building. The US National Park Service records the reconstruction. https://www.nps.gov/places/saint-michaels-cathedral.htm"],
+  ["Q7207", "Elizabeth I of England", "name", "1 ኤልሳበጥ", "The initial numeral is an ordinal, and the wording leaves the regnal number ambiguous."],
+  ["Q128538", "Luke the Evangelist", "P106", "Q1028181", "The statement of work as a painter gives no source. The attribution belongs to a tradition."],
+  ["Q128538", "Luke the Evangelist", "P570", "+0084-01-01", "The entry supplies no evidence for this precise year of death."],
+  ["Q328804", "John the Evangelist", "P569", "+0010-01-01", "The entry gives no source for this precise year and notes that several identities are traditionally combined."],
+  ["Q328804", "John the Evangelist", "P570", "+0098-01-01", "The entry gives no source for this precise year and notes that several identities are traditionally combined."],
+  ["Q128538", "Luke the Evangelist", "name", "የሉቃስ ወንጌል", "the Amharic label is the name of the Gospel of Luke, not of the person"],
+  ["Q174880", "Teresa of Ávila", "name", "Avil̔skaia Tereza", "a library spelling with a sign that no typeface of the museum holds"],
+  ["Q334303", "St Augustine's Abbey", "P825", "Q8018", "the abbey in Canterbury is that of Augustine of Canterbury, not of Augustine of Hippo"],
+  ["Q334303", "St Augustine's Abbey", "P138", "Q8018", "the abbey in Canterbury is that of Augustine of Canterbury, not of Augustine of Hippo"]
+ ],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}

@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "christianity",
- "rev": "40f72b1ef0753abe",
+ "rev": "f92e6b547faa3ff7",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,32 +11,50 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 511,
- "nodes": 379,
- "relationships": 452,
+ "records": 1311,
+ "nodes": 1179,
+ "relationships": 706,
  "used_percent": {
-  "nodes": 0.19,
-  "relationships": 0.11
+  "nodes": 0.59,
+  "relationships": 0.18
  },
  "labels": {
+  "Event": 100,
   "Feast": 13,
+  "Monument": 200,
   "Object": 101,
   "Passage": 12,
+  "Person": 500,
   "Place": 98,
   "Tradition": 144,
   "Work": 11
  },
  "types": {
+  "BURIED_IN": 37,
+  "CHILD_OF": 6,
+  "DEDICATED_TO": 21,
+  "DIED_IN": 7,
+  "FOLLOWS": 34,
+  "FOUNDED_BY": 3,
   "FOUNDED_IN": 2,
   "GREW_FROM": 1,
+  "HAD_PARTICIPANT": 48,
+  "INFLUENCED_BY": 14,
   "MADE_IN": 1,
-  "MEMBER_OF": 85,
+  "MEMBER_OF": 87,
+  "NAMED_AFTER": 29,
+  "OCCURRED_AT": 2,
   "PARTED_FROM": 5,
+  "PARTICIPATED_IN": 31,
+  "PART_OF": 2,
   "PASSAGE_OF": 12,
   "READ_AT": 5,
   "RECEIVED_FROM": 3,
   "RELATED_TO": 318,
-  "SEAT_AT": 20
+  "SEAT_AT": 20,
+  "SIBLING_OF": 1,
+  "SPOUSE_OF": 6,
+  "STUDENT_OF": 11
  },
  "steps": [
   {
@@ -47,8 +65,8 @@
   },
   {
    "name": "people and events",
-   "records": 0,
-   "loaded": 0,
+   "records": 800,
+   "loaded": 800,
    "left_out": 0
   },
   {

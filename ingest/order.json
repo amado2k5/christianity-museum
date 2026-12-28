@@ -7,6 +7,17 @@
    "stage": "base"
   },
   {
+   "name": "wikidata",
+   "run": "wikidata",
+   "stage": "wikidata"
+  },
+  {
+   "name": "onehunga",
+   "run": "selected",
+   "stage": "objects",
+   "list": "onehunga"
+  },
+  {
    "name": "first",
    "run": "selected",
    "stage": "objects",
