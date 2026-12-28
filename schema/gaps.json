@@ -1059,7 +1059,10 @@
   {
    "id": "axis/texts/lives-of-saints",
    "under": "Texts",
-   "name": "lives of saints"
+   "name": "lives of saints",
+   "has": [
+    "topic/the-life-of-antony"
+   ]
   },
   {
    "id": "axis/texts/reformation-confessions",
