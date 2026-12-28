@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "english-1867",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "Slave Songs of the United States, New York, 1867, no. 31",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (published before 1931)",
+ "source": "source/slave-songs-1867",
+ "url": "https://archive.org/details/slavesongsofunit00alle",
+ "from": {
+  "file": "texts/michael-row-9-13.json",
+  "version": 0
+ },
+ "hash": "e97ea6e1687fc9390b9dec440f3ea7cefd66e1adf3b1bc532993302dcb19f564",
+ "lines": [
+  [
+   "9",
+   "Boastin’ talk will sink your soul."
+  ],
+  [
+   "10",
+   "Brudder, lend a helpin’ hand."
+  ],
+  [
+   "11",
+   "Sister, help for trim dat boat."
+  ],
+  [
+   "12",
+   "Jordan stream is wide and deep."
+  ],
+  [
+   "13",
+   "Jesus stand on t’ oder side."
+  ]
+ ]
+}

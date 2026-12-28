@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "passage": "passage/nicene-creed",
+ "title": "The Nicene Creed",
+ "system": "numbers of this museum",
+ "versions": [
+  "english-percival",
+  "english-western"
+ ],
+ "aligned": [],
+ "notes": [
+  "Copied by a program.",
+  "The first text is the creed as the council of 381 gave it. The second is the western text: it says that the Spirit proceeds from the Father \"and the Son\".",
+  "The two texts are not matched line by line. The numbers are made by this museum.",
+  "The first text was read by a machine from a printed book; the signs of its notes are left out."
+ ]
+}

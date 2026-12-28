@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "id": "christmas-julian",
+ "calendar": "julian",
+ "title": "Christmas on 25 December of the Julian calendar",
+ "rule": "25 December of the Julian calendar, written here with the date of the common calendar: 7 January in all these years.",
+ "source": "source/modern-sons-of-the-pharaohs",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The day that S. H. Leeder names for the Copts, 7 January: 10 years compared, 0 differ"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day."
+ ],
+ "days": [
+  {
+   "feast": "feast/christmas",
+   "on": "2027-01-07",
+   "local": "25 December 2026, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2028-01-07",
+   "local": "25 December 2027, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2029-01-07",
+   "local": "25 December 2028, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2030-01-07",
+   "local": "25 December 2029, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2031-01-07",
+   "local": "25 December 2030, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2032-01-07",
+   "local": "25 December 2031, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2033-01-07",
+   "local": "25 December 2032, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2034-01-07",
+   "local": "25 December 2033, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2035-01-07",
+   "local": "25 December 2034, Julian"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2036-01-07",
+   "local": "25 December 2035, Julian"
+  }
+ ]
+}

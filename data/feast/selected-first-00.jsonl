@@ -1,1 +1,0 @@
-{"id":"feast/easter","kind":"feast","label":"Easter","src":[{"id":"source/church-years-table","loc":"the columns easter_gregorian and easter_julian","at":"2026-12-27"}],"prov":{"by":"ingest/selected-first","v":2,"model":"claude-opus-5-6"}}

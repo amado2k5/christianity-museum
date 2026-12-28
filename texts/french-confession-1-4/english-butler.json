@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "id": "english-butler",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "French Confession of Faith, 1559, in the pack Creeds.json",
+ "translator": "Emily O. Butler",
+ "lic": "pd",
+ "terms": "Public Domain (statement of the file)",
+ "source": "source/creeds-json",
+ "url": "https://github.com/NonlinearFruit/Creeds.json",
+ "from": {
+  "file": "texts/french-confession-1-4.json",
+  "version": 0
+ },
+ "hash": "1d14e49c9167a8c019e637ce358b042c31af4408bf4fdc0a668abc56af29ae41",
+ "lines": [
+  [
+   "I",
+   "We believe and confess that there is but one God, who is one sole and simple essence, spiritual, eternal, invisible, immutable, infinite, incomprehensible, ineffable, omnipotent; who is all-wise all-good, all-just, and all-merciful."
+  ],
+  [
+   "II",
+   "As such this God reveals himself to men; firstly, in his works, in their creation, as well as in their preservation and control. Secondly, and more clearly, in his Word, which was in the beginning revealed through oracles, and which was afterward committed to writing in the books which we call the Holy Scriptures."
+  ],
+  [
+   "IV",
+   "We know these books to be canonical, and the sure rule of our faith, not so much by the common accord and consent of the Church, as by the testimony and inward illumination of the Holy Spirit, which enables us to distinguish them from other ecclesiastical books upon which, however useful, we can not found any articles of faith."
+  ]
+ ]
+}

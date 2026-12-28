@@ -330,15 +330,13 @@
      "id": "english-percival",
      "version": 0,
      "lic": "pd",
-     "source": "source/seven-ecumenical-councils",
-     "note": "public domain (published before 1931)"
+     "source": "source/seven-ecumenical-councils"
     },
     {
      "id": "english-western",
      "version": 1,
      "lic": "pd",
-     "source": "source/creeds-json",
-     "note": "Public Domain (statement of the file)"
+     "source": "source/creeds-json"
     }
    ],
    "notes": [
@@ -346,7 +344,8 @@
     "The first text is the creed as the council of 381 gave it. The second is the western text: it says that the Spirit proceeds from the Father \"and the Son\".",
     "The two texts are not matched line by line. The numbers are made by this museum.",
     "The first text was read by a machine from a printed book; the signs of its notes are left out."
-   ]
+   ],
+   "aligned": []
   },
   {
    "passage": "passage/didache-9",
@@ -356,15 +355,15 @@
      "id": "greek-lake",
      "version": 0,
      "lic": "cc-by-sa",
-     "source": "source/first1kgreek-didache",
-     "note": "CC BY-SA 4.0 (statement in the file)"
+     "source": "source/first1kgreek-didache"
     }
    ],
    "notes": [
     "Copied by a program.",
     "The notes of the editor are left out. The file writes the raised point of Greek as a colon.",
     "No translation with an open licence is on file yet."
-   ]
+   ],
+   "aligned": []
   },
   {
    "passage": "passage/ephrem-nativity-1-1-8",
@@ -374,15 +373,15 @@
      "id": "syriac-beck",
      "version": 0,
      "lic": "cc-by",
-     "source": "source/ephrem-nativity",
-     "note": "CC BY 4.0 (statement in the file)"
+     "source": "source/ephrem-nativity"
     }
    ],
    "notes": [
     "Copied by a program.",
     "The answer of the choir, which the edition prints in brackets after the first stanza, is left out.",
     "No translation with an open licence is on file yet."
-   ]
+   ],
+   "aligned": []
   },
   {
    "passage": "passage/lenten-prayer-of-ephrem",
@@ -392,15 +391,15 @@
      "id": "slavonic-1915",
      "version": 0,
      "lic": "pd",
-     "source": "source/lenten-triodion-1915",
-     "note": "public domain: the edition is of 1915; the pack of the transcription is under the MIT licence"
+     "source": "source/lenten-triodion-1915"
     }
    ],
    "notes": [
     "Copied by a program.",
     "The book gives the prayer the name of Ephrem the Syrian.",
     "The numbers are made by this museum."
-   ]
+   ],
+   "aligned": []
   },
   {
    "passage": "passage/french-confession-1-4",
@@ -410,14 +409,14 @@
      "id": "english-butler",
      "version": 0,
      "lic": "pd",
-     "source": "source/creeds-json",
-     "note": "Public Domain (statement of the file)"
+     "source": "source/creeds-json"
     }
    ],
    "notes": [
     "Copied by a program.",
     "Article 3, the list of the books of the Bible, is left out here."
-   ]
+   ],
+   "aligned": []
   },
   {
    "passage": "passage/michael-row-9-13",
@@ -427,15 +426,15 @@
      "id": "english-1867",
      "version": 0,
      "lic": "pd",
-     "source": "source/slave-songs-1867",
-     "note": "public domain (published before 1931)"
+     "source": "source/slave-songs-1867"
     }
    ],
    "notes": [
     "Copied by a program.",
     "The words are written as the collectors of 1867 heard and spelled them. After each line people sang \"Hallelujah\".",
     "The text was read by a machine and compared with the picture of page 23 by an AI model."
-   ]
+   ],
+   "aligned": []
   },
   {
    "passage": "passage/moravian-easter-litany",
@@ -445,15 +444,15 @@
      "id": "english-1908",
      "version": 0,
      "lic": "pd",
-     "source": "source/moravian-liturgy-and-hymns",
-     "note": "public domain (published before 1931)"
+     "source": "source/moravian-liturgy-and-hymns"
     }
    ],
    "notes": [
     "Copied by a program.",
     "The numbers are made by this museum.",
     "The text was read by a machine and compared with the picture of page xxxii by an AI model."
-   ]
+   ],
+   "aligned": []
   }
  ]
 }

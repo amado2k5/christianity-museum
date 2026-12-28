@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "id": "epiphany-gregorian",
+ "calendar": "gregorian",
+ "title": "Epiphany on 6 January",
+ "rule": "6 January of the common calendar.",
+ "source": "source/syro-malabar-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "A fixed day of the year: the source names the day of the month"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day.",
+  "In some lands the feast is moved to a Sunday. Such days are not in this table."
+ ],
+ "days": [
+  {
+   "feast": "feast/epiphany",
+   "on": "2027-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2028-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2029-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2030-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2031-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2032-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2033-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2034-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2035-01-06"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2036-01-06"
+  }
+ ]
+}

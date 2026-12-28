@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "id": "epiphany-ethiopian",
+ "calendar": "ethiopian",
+ "title": "Epiphany on 11 Ter of the Ethiopian year",
+ "rule": "11 Ter, counted from the first day of the Ethiopian year.",
+ "source": "source/ethiopian-church-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The day of the common calendar that the church itself names: 10 years compared, 3 differ and are left out"
+ ],
+ "limits": [
+  "In 2028, 2032, 2036 the count gives a day that differs by one from the day the church names. These years are left out."
+ ],
+ "days": [
+  {
+   "feast": "feast/epiphany",
+   "on": "2029-01-19",
+   "local": "11 Ter 2021",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2030-01-19",
+   "local": "11 Ter 2022",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2031-01-19",
+   "local": "11 Ter 2023",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2033-01-19",
+   "local": "11 Ter 2025",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2034-01-19",
+   "local": "11 Ter 2026",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2035-01-19",
+   "local": "11 Ter 2027",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/epiphany",
+   "on": "2037-01-19",
+   "local": "11 Ter 2029",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  }
+ ]
+}

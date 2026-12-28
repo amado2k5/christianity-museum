@@ -64,7 +64,11 @@ def raw_text(sid):
     whole = os.path.join(RAW, path)
     if path.endswith('.pdf'):
         return subprocess.run(['pdftotext', '-layout', whole, '-'], capture_output=True, check=True).stdout.decode('utf8', 'replace')
-    return open(whole, errors='replace').read()
+    text = open(whole, errors='replace').read()
+    if path.endswith('.html'):
+        import html
+        return html.unescape(re.sub(r'<[^>]+>', ' ', text))
+    return text
 
 
 HEAD = re.compile(r'^(?:(\d{1,4})\s+[^a-z\d]{4,}|[^a-z\d]{4,}\s+(\d{1,4})|[^a-z\d]{3,}\s(\d{1,4})\s[^a-z\d]{3,}|(\d{1,4}))$')
@@ -170,7 +174,7 @@ def write_list(name, about, records):
     o = os.path.join(ROOT, 'ingest/order.json')
     order = json.load(open(o))
     if not any(s['name'] == name for s in order['steps']):
-        order['steps'].append({'name': name, 'run': 'selected', 'stage': 'objects', 'list': name})
+        order['steps'].append({'name': name, 'run': 'selected', 'stage': order['steps'][-1]['stage'], 'list': name})
         with open(o, 'w') as f:
             json.dump(order, f, indent=1); f.write('\n')
     print(f'{name}: {len(records)} records')

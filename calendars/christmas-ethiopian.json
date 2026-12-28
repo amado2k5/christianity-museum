@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "id": "christmas-ethiopian",
+ "calendar": "ethiopian",
+ "title": "Christmas on 29 Tahsas of the Ethiopian year",
+ "rule": "29 Tahsas, counted from the first day of the Ethiopian year.",
+ "source": "source/ethiopian-church-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The day of the common calendar that the church itself names: 10 years compared, 3 differ and are left out"
+ ],
+ "limits": [
+  "In 2028, 2032, 2036 the count gives a day that differs by one from the day the church names. These years are left out."
+ ],
+ "days": [
+  {
+   "feast": "feast/christmas",
+   "on": "2029-01-07",
+   "local": "29 Tahsas 2021",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2030-01-07",
+   "local": "29 Tahsas 2022",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2031-01-07",
+   "local": "29 Tahsas 2023",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2033-01-07",
+   "local": "29 Tahsas 2025",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2034-01-07",
+   "local": "29 Tahsas 2026",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2035-01-07",
+   "local": "29 Tahsas 2027",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/christmas",
+   "on": "2037-01-07",
+   "local": "29 Tahsas 2029",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  }
+ ]
+}

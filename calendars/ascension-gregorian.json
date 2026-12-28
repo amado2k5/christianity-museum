@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "id": "ascension-gregorian",
+ "calendar": "gregorian",
+ "title": "Ascension by the Gregorian Easter",
+ "rule": "The Thursday after the sixth Sunday of Easter, with Easter by the Gregorian rule.",
+ "source": "source/syro-malabar-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The yearly table of the Ambrosian Missal, as the Liturgical Calendar project copied it: 10 years compared, 0 differ"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day.",
+  "In some lands the feast is moved to a Sunday. Such days are not in this table."
+ ],
+ "days": [
+  {
+   "feast": "feast/ascension",
+   "on": "2027-05-06"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2028-05-25"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2029-05-10"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2030-05-30"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2031-05-22"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2032-05-06"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2033-05-26"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2034-05-18"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2035-05-03"
+  },
+  {
+   "feast": "feast/ascension",
+   "on": "2036-05-22"
+  }
+ ]
+}

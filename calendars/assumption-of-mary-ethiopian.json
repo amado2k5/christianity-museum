@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "id": "assumption-of-mary-ethiopian",
+ "calendar": "ethiopian",
+ "title": "Assumption of Mary on 16 Nehassie of the Ethiopian year",
+ "rule": "16 Nehassie, counted from the first day of the Ethiopian year.",
+ "source": "source/ethiopian-church-calendar",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The day of the common calendar that the church itself names: 10 years compared, 0 differ and are left out"
+ ],
+ "limits": [],
+ "days": [
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2028-08-22",
+   "local": "16 Nehassie 2020",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2029-08-22",
+   "local": "16 Nehassie 2021",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2030-08-22",
+   "local": "16 Nehassie 2022",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2031-08-22",
+   "local": "16 Nehassie 2023",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2032-08-22",
+   "local": "16 Nehassie 2024",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2033-08-22",
+   "local": "16 Nehassie 2025",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2034-08-22",
+   "local": "16 Nehassie 2026",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2035-08-22",
+   "local": "16 Nehassie 2027",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2036-08-22",
+   "local": "16 Nehassie 2028",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  },
+  {
+   "feast": "feast/assumption-of-mary",
+   "on": "2037-08-22",
+   "local": "16 Nehassie 2029",
+   "for": "tradition/ethiopian-orthodox-tewahedo-church"
+  }
+ ]
+}

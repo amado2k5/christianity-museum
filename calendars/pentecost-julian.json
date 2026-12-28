@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "id": "pentecost-julian",
+ "calendar": "julian",
+ "title": "Pentecost by the Julian Easter",
+ "rule": "The fiftieth day, with Easter Sunday by the Julian rule as the first. Written here with the date of the common calendar.",
+ "source": "source/catholic-encyclopedia",
+ "maker": {
+  "name": "a program of this museum",
+  "url": "https://github.com/amado2k5/christianity-museum",
+  "terms": "free to use"
+ },
+ "tested": [
+  "The Easter days that it is counted from were compared with three programs"
+ ],
+ "limits": [
+  "The table does not say which church keeps which day.",
+  "It was not compared with a printed church calendar."
+ ],
+ "days": [
+  {
+   "feast": "feast/pentecost",
+   "on": "2027-06-20"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2028-06-04"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2029-05-27"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2030-06-16"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2031-06-01"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2032-06-20"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2033-06-12"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2034-05-28"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2035-06-17"
+  },
+  {
+   "feast": "feast/pentecost",
+   "on": "2036-06-08"
+  }
+ ]
+}

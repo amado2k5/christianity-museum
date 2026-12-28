@@ -221,7 +221,7 @@ def main():
         one = {x['lic'] for x in vs}
         rows[slug] = json.dumps({'source': 'museum-passages', 'source_id': slug, 'local_path': path, 'source_url': vs[0]['v']['source_url'], 'license': vs[0]['v']['licence'] if len(one) == 1 else 'More than one licence: see the note', 'license_class': one.pop() if len(one) == 1 else 'mixed',
                                  'license_note': '; '.join(f'{x["id"]}: {x["v"]["licence"]}' for x in vs), 'sha256': hashlib.sha256(raw).hexdigest(), 'file_size_bytes': len(raw), 'timestamp_utc': '2026-12-27T15:00:00Z', 'kind': 'text'}, ensure_ascii=False)
-        passages['passage/' + slug] = {'passage': 'passage/' + slug, 'file': path, 'versions': [{'id': x['id'], 'version': i, 'lic': x['lic'], 'source': x['source'], 'note': x['v']['licence']} for i, x in enumerate(vs)], **({'aligned': aligned} if aligned else {}), 'notes': notes}
+        passages['passage/' + slug] = {'passage': 'passage/' + slug, 'file': path, 'versions': [{'id': x['id'], 'version': i, 'lic': x['lic'], 'source': x['source'], **({'note': x['v']['licence']} if len({v['lic'] for v in vs}) > 1 else {})} for i, x in enumerate(vs)], 'aligned': aligned, 'notes': notes}
         src = list(dict.fromkeys(x['source'] for x in vs))
         many = len(src) > 1
         mixed = json.loads(rows[slug])['license_class'] == 'mixed'
