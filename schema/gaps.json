@@ -789,7 +789,10 @@
   {
    "id": "axis/time/decolonisation-and-the-turn-to-the-global",
    "under": "Time",
-   "name": "decolonisation and the turn to the global South"
+   "name": "decolonisation and the turn to the global South",
+   "has": [
+    "topic/theology-and-education-in-south-africa"
+   ]
   },
   {
    "id": "axis/time/today",

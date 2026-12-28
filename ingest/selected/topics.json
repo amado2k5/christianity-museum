@@ -165,6 +165,33 @@
      "s": 0
     }
    ]
+  },
+  {
+   "id": "topic/theology-and-education-in-south-africa",
+   "label": "African Initiated Churches and theological education",
+   "kind": "history",
+   "file": "articles/doaj/african-initiated-churches.jsonl",
+   "tie": "The study concerns the role of African Initiated Churches in debates over theological education in South Africa.",
+   "src": [
+    {
+     "id": "source/doaj",
+     "loc": "Tobias Mnyalaza Masuku, 2020, abstract of The agenda of African Initiated Churches on decolonising theological education",
+     "url": "https://doaj.org/article/f66a67ef8dab40e38d5cabb3781978bd"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "t": "Tobias Mnyalaza Masuku argues that the churches should speak for themselves in discussions about what to teach. He examines their mission work and their views on social justice.",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/african-instituted-churches"
+    ]
+   ]
   }
  ]
 }
