@@ -248,6 +248,42 @@
      "tie": 0
     }
    }
+  },
+  {
+   "id": "topic/the-great-codices",
+   "label": "The great Bible codices",
+   "kind": "history",
+   "file": "books-public-domain/archive-org/catholicencyclop04herbuoft/catholicencyclop04herbuoft_djvu.txt",
+   "tie": "The surviving manuscripts show how readers encountered the Bible in Greek and Latin.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/catholic-encyclopedia",
+     "loc": "Volume 4, Codex and the individual manuscript entries, printed pages 80–88",
+     "url": "https://archive.org/details/catholicencyclop04herbuoft"
+    },
+    {
+     "id": "source/vatican-library-vat-gr-1209",
+     "loc": "Vat.gr.1209, catalogue entries 1–63",
+     "url": "https://digi.vatlib.it/mss/detail/Vat.gr.1209"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Codex Bezae sets the Greek text on the left and Latin on the facing page. In Codex Ephraemi a later copyist wrote Greek translations of works by Ephrem over the earlier text."
+    },
+    {
+     "k": "found",
+     "s": 1,
+     "t": "The Vatican Library catalogue lists the books under Vat.gr.1209, starting with Genesis on pages 1 to 46."
+    }
+   ]
   }
  ]
 }

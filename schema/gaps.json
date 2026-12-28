@@ -1021,7 +1021,10 @@
   {
    "id": "axis/texts/the-great-codices",
    "under": "Texts",
-   "name": "the great codices"
+   "name": "the great codices",
+   "has": [
+    "topic/the-great-codices"
+   ]
   },
   {
    "id": "axis/texts/the-apostolic-fathers",

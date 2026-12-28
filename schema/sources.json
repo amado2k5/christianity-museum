@@ -1164,6 +1164,14 @@
    "lic": "cc0",
    "url": "https://doi.org/10.25446/oxford.13756825.v1",
    "publisher": "University of Oxford"
+  },
+  {
+   "id": "source/vatican-library-vat-gr-1209",
+   "kind": "reference",
+   "label": "Vatican Library, Vat.gr.1209",
+   "url": "https://digi.vatlib.it/mss/detail/Vat.gr.1209",
+   "publisher": "Vatican Library",
+   "lic": "link-only"
   }
  ]
 }

@@ -86,3 +86,7 @@ The article calls the churches African Initiated Churches. It considers mission 
 ## The Life of Antony · 28 December 2026
 
 Gemini read all four Oxford project records. The entry distinguishes the probable order of the translations from the later manuscript evidence and gives the dates of the Greek account and Gregory’s address.
+
+## The great codices · 28 December 2026
+
+Gemini checked the complete entries in the OCR of volume 4, printed pages 80–88. It identified the missing scan 114 and the garbled plates. I checked the sequence against the scan. The account uses the printed page numbers and avoids the early encyclopedia’s ranking of the manuscripts and its historical location for Sinaiticus. The Vatican Library catalogue gives the shelfmark and the order of books.
