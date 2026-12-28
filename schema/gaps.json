@@ -730,7 +730,10 @@
   {
    "id": "axis/time/missions-and-empires",
    "under": "Time",
-   "name": "missions and empires"
+   "name": "missions and empires",
+   "has": [
+    "topic/jesuit-medicine-in-new-biscay"
+   ]
   },
   {
    "id": "axis/time/nagasaki-kongo-and-the-guarani",
@@ -1150,7 +1153,10 @@
   {
    "id": "axis/practice/service-schools-hospitals",
    "under": "Practice",
-   "name": "service, schools, hospitals"
+   "name": "service, schools, hospitals",
+   "has": [
+    "topic/medicine-in-ghana"
+   ]
   },
   {
    "id": "axis/arts/house-churches-basilicas-rock-churches-stave-churches",
