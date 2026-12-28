@@ -72,6 +72,10 @@
    "id": "kana",
    "lang": "ja",
    "device": true
+  },
+  {
+   "id": "copt",
+   "lang": "cop"
   }
  ],
  "map": {

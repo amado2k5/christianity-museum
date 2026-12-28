@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "id": "latin-1598",
+ "lang": "la",
+ "dir": "ltr",
+ "edition": "Clementine Vulgate, 1598",
+ "translator": "Jerome (as stated)",
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/clementine-vulgate",
+ "url": "https://ebible.org/details.php?id=latVUC",
+ "from": {
+  "file": "texts/acts-2-1-11.json",
+  "version": 1
+ },
+ "hash": "17add7f8f55f47aaccad2a53c263277113c7ffba7c903df6c94bc0138e4c14d9",
+ "lines": [
+  [
+   "2:1",
+   "Et cum complerentur dies Pentecostes, erant omnes pariter in eodem loco:"
+  ],
+  [
+   "2:2",
+   "et factus est repente de cælo sonus, tamquam advenientis spiritus vehementis, et replevit totam domum ubi erant sedentes."
+  ],
+  [
+   "2:3",
+   "Et apparuerunt illis dispertitæ linguæ tamquam ignis, seditque supra singulos eorum:"
+  ],
+  [
+   "2:4",
+   "et repleti sunt omnes Spiritu Sancto, et cœperunt loqui variis linguis, prout Spiritus Sanctus dabat eloqui illis."
+  ],
+  [
+   "2:5",
+   "Erant autem in Jerusalem habitantes Judæi, viri religiosi ex omni natione quæ sub cælo est."
+  ],
+  [
+   "2:6",
+   "Facta autem hac voce, convenit multitudo, et mente confusa est, quoniam audiebat unusquisque lingua sua illos loquentes."
+  ],
+  [
+   "2:7",
+   "Stupebant autem omnes, et mirabantur, dicentes: Nonne ecce omnes isti qui loquuntur, Galilæi sunt?"
+  ],
+  [
+   "2:8",
+   "et quomodo nos audivimus unusquisque linguam nostram in qua nati sumus?"
+  ],
+  [
+   "2:9",
+   "Parthi, et Medi, et Ælamitæ, et qui habitant Mespotamiam, Judæam, et Cappadociam, Pontum, et Asiam,"
+  ],
+  [
+   "2:10",
+   "Phrygiam, et Pamphyliam, Ægyptum, et partes Libyæ quæ est circa Cyrenen: et advenæ Romani,"
+  ],
+  [
+   "2:11",
+   "Judæi quoque, et Proselyti, Cretes, et Arabes: audivimus eos loquentes nostris linguis magnalia Dei."
+  ]
+ ]
+}

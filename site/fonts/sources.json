@@ -64,14 +64,14 @@
    "licence": "OFL-firasans.txt"
   },
   {
-   "family": "GFS Didot",
-   "file": "GFSDidot-Regular.ttf",
+   "family": "Libertinus Serif",
+   "file": "LibertinusSerif-Regular.ttf",
    "weight": "400",
    "style": "normal",
    "subsets": [
     "grek"
    ],
-   "licence": "OFL-gfsdidot.txt"
+   "licence": "OFL-libertinusserif.txt"
   },
   {
    "family": "Noto Sans Syriac",
@@ -122,6 +122,16 @@
     "wdth": 100
    },
    "licence": "OFL-notoserifethiopic.txt"
+  },
+  {
+   "family": "Noto Sans Coptic",
+   "file": "NotoSansCoptic-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "copt"
+   ],
+   "licence": "OFL-notosanscoptic.txt"
   }
  ]
 }

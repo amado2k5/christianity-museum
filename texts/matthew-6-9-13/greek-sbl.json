@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "greek-sbl",
+ "lang": "grc",
+ "dir": "ltr",
+ "edition": "SBL Greek New Testament, ed. Michael W. Holmes, 2010",
+ "translator": null,
+ "lic": "cc-by",
+ "terms": "The SBLGNT is licensed under a Creative Commons Attribution 4.0 International License",
+ "source": "source/sblgnt",
+ "url": "https://github.com/Faithlife/SBLGNT",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 0
+ },
+ "hash": "e1684045ca51a25aa483faf8fc65632eb0b7e324e56dbe7a84b63cdf92cc74da",
+ "lines": [
+  [
+   "6:9",
+   "Οὕτως οὖν προσεύχεσθε ὑμεῖς· Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς· ἁγιασθήτω τὸ ὄνομά σου,"
+  ],
+  [
+   "6:10",
+   "ἐλθέτω ἡ βασιλεία σου, γενηθήτω τὸ θέλημά σου, ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς·"
+  ],
+  [
+   "6:11",
+   "τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον·"
+  ],
+  [
+   "6:12",
+   "καὶ ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν, ὡς καὶ ἡμεῖς ἀφήκαμεν τοῖς ὀφειλέταις ἡμῶν·"
+  ],
+  [
+   "6:13",
+   "καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν, ἀλλὰ ῥῦσαι ἡμᾶς ἀπὸ τοῦ πονηροῦ."
+  ]
+ ]
+}

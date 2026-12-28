@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "passage": "passage/acts-2-1-11",
+ "title": "Acts 2:1–11",
+ "system": "chapter and verse",
+ "versions": [
+  "greek-sbl",
+  "latin-1598",
+  "russian-synodal",
+  "english-web"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "greek-sbl",
+    "latin-1598",
+    "russian-synodal",
+    "english-web"
+   ],
+   "why": "Each of the 4 editions prints the numbers 1 to 11 of chapter 2 beside these words. They are matched by verse, never word by word.",
+   "source": "source/world-english-bible"
+  }
+ ],
+ "notes": [
+  "Copied by a program. No reader of these languages has checked a text.",
+  "The Greek is shown without the signs that point to the notes of its edition."
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "v": 1,
+ "about": "Passages of the sacred texts, creeds, prayers and hymns of several communities, and the works they stand in.",
+ "by": "tools/ingest/passages.py: the sentences are written in the script, the numbers and places are read in the harvest",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "passage/matthew-6-9-13",
+   "file": "texts/matthew-6-9-13.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "prayer",
+   "label": "Matthew 6:9–13, the Lord’s Prayer",
+   "rel": [
+    [
+     "passage_of",
+     "work/gospel-of-matthew",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sblgnt",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/clementine-vulgate",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/peshitta-1905",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/coptic-new-testament",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/van-dyck",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/russian-synodal-bible",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/korean-bible-1910",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/hawaiian-bible-1868",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/tongan-bible",
+     "loc": "Matthew 6:9–13"
+    },
+    {
+     "id": "source/world-english-bible",
+     "loc": "Matthew 6:9–13"
+    }
+   ]
+  },
+  {
+   "id": "passage/luke-2-1-14",
+   "file": "texts/luke-2-1-14.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "section",
+   "label": "Luke 2:1–14",
+   "rel": [
+    [
+     "passage_of",
+     "work/gospel-of-luke",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sblgnt",
+     "loc": "Luke 2:1–14"
+    },
+    {
+     "id": "source/clementine-vulgate",
+     "loc": "Luke 2:1–14"
+    },
+    {
+     "id": "source/peshitta-1905",
+     "loc": "Luke 2:1–14"
+    },
+    {
+     "id": "source/coptic-new-testament",
+     "loc": "Luke 2:1–14"
+    },
+    {
+     "id": "source/world-english-bible",
+     "loc": "Luke 2:1–14"
+    }
+   ]
+  },
+  {
+   "id": "passage/mark-16-1-8",
+   "file": "texts/mark-16-1-8.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "section",
+   "label": "Mark 16:1–8",
+   "rel": [
+    [
+     "passage_of",
+     "work/gospel-of-mark",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "read_at",
+     "feast/easter",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sblgnt",
+     "loc": "Mark 16:1–8"
+    },
+    {
+     "id": "source/clementine-vulgate",
+     "loc": "Mark 16:1–8"
+    },
+    {
+     "id": "source/peshitta-1905",
+     "loc": "Mark 16:1–8"
+    },
+    {
+     "id": "source/van-dyck",
+     "loc": "Mark 16:1–8"
+    },
+    {
+     "id": "source/world-english-bible",
+     "loc": "Mark 16:1–8"
+    }
+   ]
+  },
+  {
+   "id": "passage/acts-2-1-11",
+   "file": "texts/acts-2-1-11.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "section",
+   "label": "Acts 2:1–11",
+   "rel": [
+    [
+     "passage_of",
+     "work/acts-of-the-apostles",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/sblgnt",
+     "loc": "Acts 2:1–11"
+    },
+    {
+     "id": "source/clementine-vulgate",
+     "loc": "Acts 2:1–11"
+    },
+    {
+     "id": "source/russian-synodal-bible",
+     "loc": "Acts 2:1–11"
+    },
+    {
+     "id": "source/world-english-bible",
+     "loc": "Acts 2:1–11"
+    }
+   ]
+  },
+  {
+   "id": "passage/nicene-creed",
+   "file": "texts/nicene-creed.json",
+   "kind": "section",
+   "label": "The Nicene Creed",
+   "rel": [
+    [
+     "passage_of",
+     "work/nicene-creed",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/nicaea",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "place/constantinople",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/seven-ecumenical-councils",
+     "loc": "The creed of 381, in The Seven Ecumenical Councils, ed. Henry R. Percival"
+    },
+    {
+     "id": "source/creeds-json",
+     "loc": "Nicene Creed, western text, in the pack Creeds.json"
+    }
+   ]
+  },
+  {
+   "id": "passage/didache-9",
+   "file": "texts/didache-9.json",
+   "kind": "section",
+   "label": "Didache 9, on the eucharist",
+   "rel": [
+    [
+     "passage_of",
+     "work/didache"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/first1kgreek-didache",
+     "loc": "Didache, ed. Kirsopp Lake, The Apostolic Fathers, 1912 (via First1KGreek)"
+    }
+   ]
+  },
+  {
+   "id": "passage/ephrem-nativity-1-1-8",
+   "file": "texts/ephrem-nativity-1-1-8.json",
+   "kind": "hymn",
+   "label": "Ephrem the Syrian, Hymns on the Nativity 1, stanzas 1 to 8",
+   "rel": [
+    [
+     "passage_of",
+     "work/hymns-on-the-nativity"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/ephrem-nativity",
+     "loc": "Ephrem the Syrian, Hymns on the Nativity 1, ed. Edmund Beck (via Digital Syriac Corpus)"
+    }
+   ]
+  },
+  {
+   "id": "passage/lenten-prayer-of-ephrem",
+   "file": "texts/lenten-prayer-of-ephrem.json",
+   "kind": "prayer",
+   "label": "The Lenten prayer of Ephrem",
+   "rel": [
+    [
+     "passage_of",
+     "work/lenten-triodion"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/lenten-triodion-1915",
+     "loc": "Lenten Triodion, Synodal Press, 1915 (transcription of the Slavonic Computing Initiative)"
+    }
+   ]
+  },
+  {
+   "id": "passage/french-confession-1-4",
+   "file": "texts/french-confession-1-4.json",
+   "kind": "section",
+   "label": "French Confession of Faith, articles 1, 2 and 4",
+   "rel": [
+    [
+     "passage_of",
+     "work/french-confession"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/creeds-json",
+     "loc": "French Confession of Faith, 1559, in the pack Creeds.json"
+    }
+   ]
+  },
+  {
+   "id": "passage/michael-row-9-13",
+   "file": "texts/michael-row-9-13.json",
+   "kind": "hymn",
+   "label": "Michael Row the Boat Ashore, verses 9 to 13",
+   "rel": [
+    [
+     "passage_of",
+     "work/slave-songs-of-the-united-states"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/slave-songs-1867",
+     "loc": "Slave Songs of the United States, New York, 1867, no. 31"
+    }
+   ]
+  },
+  {
+   "id": "passage/moravian-easter-litany",
+   "file": "texts/moravian-easter-litany.json",
+   "kind": "prayer",
+   "label": "Moravian litany for Easter, first part",
+   "rel": [
+    [
+     "passage_of",
+     "work/moravian-liturgy"
+    ],
+    [
+     "read_at",
+     "feast/easter"
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/moravian-liturgy-and-hymns",
+     "loc": "Liturgy and Hymns of the Moravian Church, 1908, page xxxii"
+    }
+   ]
+  },
+  {
+   "id": "work/gospel-of-matthew",
+   "file": "texts/matthew-6-9-13.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "text",
+   "label": "The Gospel according to Matthew",
+   "tie": "The World English Bible prints it in the New Testament.",
+   "src": [
+    {
+     "id": "source/world-english-bible",
+     "loc": "the book Matthew"
+    }
+   ]
+  },
+  {
+   "id": "work/gospel-of-luke",
+   "file": "texts/luke-2-1-14.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "text",
+   "label": "The Gospel according to Luke",
+   "tie": "The World English Bible prints it in the New Testament.",
+   "src": [
+    {
+     "id": "source/world-english-bible",
+     "loc": "the book Luke"
+    }
+   ]
+  },
+  {
+   "id": "work/acts-of-the-apostles",
+   "file": "texts/acts-2-1-11.json",
+   "lic": "pd",
+   "note": "english-web: public domain (statement of eBible.org)",
+   "kind": "text",
+   "label": "The Acts of the Apostles",
+   "tie": "The World English Bible prints it in the New Testament.",
+   "src": [
+    {
+     "id": "source/world-english-bible",
+     "loc": "the book Acts"
+    }
+   ]
+  },
+  {
+   "id": "work/nicene-creed",
+   "file": "texts/nicene-creed.json",
+   "kind": "text",
+   "label": "The Nicene Creed",
+   "tie": "The council of Constantinople of 381 is named as the source of this creed.",
+   "src": [
+    {
+     "id": "source/seven-ecumenical-councils",
+     "loc": "p. 163"
+    }
+   ]
+  },
+  {
+   "id": "work/didache",
+   "file": "texts/didache-9.json",
+   "kind": "text",
+   "label": "Didache",
+   "tie": "An early Christian book of rules on baptism, fasting and the eucharist.",
+   "src": [
+    {
+     "id": "source/first1kgreek-didache",
+     "loc": "title of the file"
+    }
+   ]
+  },
+  {
+   "id": "work/hymns-on-the-nativity",
+   "file": "texts/ephrem-nativity-1-1-8.json",
+   "kind": "text",
+   "label": "Hymns on the Nativity",
+   "tie": "Hymns of Ephrem the Syrian on the birth of Jesus.",
+   "src": [
+    {
+     "id": "source/ephrem-nativity",
+     "loc": "title of the file"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/syriac-orthodox-church"
+    ]
+   ]
+  },
+  {
+   "id": "work/lenten-triodion",
+   "file": "texts/lenten-prayer-of-ephrem.json",
+   "kind": "text",
+   "label": "Lenten Triodion",
+   "tie": "The book of services for Lent in the Russian Orthodox Church. This edition is of 1915.",
+   "src": [
+    {
+     "id": "source/lenten-triodion-1915",
+     "loc": "title of the book"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/russian-orthodox-church"
+    ]
+   ]
+  },
+  {
+   "id": "work/french-confession",
+   "file": "texts/french-confession-1-4.json",
+   "kind": "text",
+   "label": "French Confession of Faith",
+   "tie": "The confession of the Protestants of France of 1559.",
+   "src": [
+    {
+     "id": "source/creeds-json",
+     "loc": "the file french_confession_of_faith.json"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/huguenots"
+    ]
+   ]
+  },
+  {
+   "id": "work/slave-songs-of-the-united-states",
+   "file": "texts/michael-row-9-13.json",
+   "kind": "text",
+   "label": "Slave Songs of the United States",
+   "tie": "A book of 1867 with the religious songs of Black people who had been enslaved.",
+   "src": [
+    {
+     "id": "source/slave-songs-1867",
+     "loc": "title of the book"
+    }
+   ]
+  },
+  {
+   "id": "work/moravian-liturgy",
+   "file": "texts/moravian-easter-litany.json",
+   "kind": "text",
+   "label": "Liturgy and Hymns of the Moravian Church",
+   "tie": "A book of worship of the Moravian Church, 1908.",
+   "src": [
+    {
+     "id": "source/moravian-liturgy-and-hymns",
+     "loc": "title of the book"
+    }
+   ],
+   "rel": [
+    [
+     "related_to",
+     "tradition/moravian-church"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "russian-synodal",
+ "lang": "ru",
+ "dir": "ltr",
+ "edition": "Synodal Translation",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/russian-synodal-bible",
+ "url": "https://ebible.org/details.php?id=russyn",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 5
+ },
+ "hash": "081b0bab73945c7ab95ca9765a8b79cb916b9ae081272fad41cbe3a6f78b4a43",
+ "lines": [
+  [
+   "6:9",
+   "Молитесь же так: Отче наш, сущий на небесах! да святится имя Твое;"
+  ],
+  [
+   "6:10",
+   "да приидет Царствие Твое; да будет воля Твоя и на земле, как на небе;"
+  ],
+  [
+   "6:11",
+   "хлеб наш насущный дай нам на сей день;"
+  ],
+  [
+   "6:12",
+   "и прости нам долги наши, как и мы прощаем должникам нашим;"
+  ],
+  [
+   "6:13",
+   "и не введи нас в искушение, но избавь нас от лукавого. Ибо Твое есть Царство и сила и слава во веки. Аминь."
+  ]
+ ]
+}

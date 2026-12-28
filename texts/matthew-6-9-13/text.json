@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "passage": "passage/matthew-6-9-13",
+ "title": "Matthew 6:9–13, the Lord’s Prayer",
+ "system": "chapter and verse",
+ "versions": [
+  "greek-sbl",
+  "latin-1598",
+  "syriac-1905",
+  "coptic-bohairic",
+  "arabic-van-dyck",
+  "russian-synodal",
+  "korean-1910",
+  "hawaiian-1868",
+  "tongan-west",
+  "english-web"
+ ],
+ "aligned": [
+  {
+   "versions": [
+    "greek-sbl",
+    "latin-1598",
+    "syriac-1905",
+    "coptic-bohairic",
+    "arabic-van-dyck",
+    "russian-synodal",
+    "korean-1910",
+    "hawaiian-1868",
+    "tongan-west",
+    "english-web"
+   ],
+   "why": "Each of the 10 editions prints the numbers 9 to 13 of chapter 6 beside these words. They are matched by verse, never word by word.",
+   "source": "source/world-english-bible"
+  }
+ ],
+ "notes": [
+  "Copied by a program. No reader of these languages has checked a text.",
+  "The Greek is shown without the signs that point to the notes of its edition."
+ ]
+}

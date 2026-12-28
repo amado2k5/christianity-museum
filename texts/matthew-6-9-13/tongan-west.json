@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "id": "tongan-west",
+ "lang": "to",
+ "dir": "ltr",
+ "edition": "Ko e Tohi Tapu Kātoa, revised West version",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/tongan-bible",
+ "url": "https://ebible.org/details.php?id=ton",
+ "from": {
+  "file": "texts/matthew-6-9-13.json",
+  "version": 8
+ },
+ "hash": "531a4a4ca32216e3a6346aebfdfb6a3f16fc3346635e1148520bbeba0a05fe6c",
+ "lines": [
+  [
+   "6:9",
+   "Ko ia ke pehē ni hoʻomou lotu: Ko ʻemau Tamai ʻoku ʻi he langi, Ke tāpuhā ho huafa."
+  ],
+  [
+   "6:10",
+   "Ke hoko mai hoʻo pule. Ke fai ho finangalo ʻi māmani, ʻo hangē ʻi he langi."
+  ],
+  [
+   "6:11",
+   "Ke foaki mai he ʻaho ni haʻamau meʻakai."
+  ],
+  [
+   "6:12",
+   "Pea fakamolemole ʻemau angahala, ʻo hangē ko ʻemau fakamolemolea ʻakinautolu kuo fai angahala kiate kimautolu."
+  ],
+  [
+   "6:13",
+   "Pea ʻoua naʻa tuku ʻakimautolu ki he ʻahiʻahi, kae fakamoʻui ʻakimautolu mei he kovi: He ʻoku ʻoʻou ʻae pule, mo e mālohi, mo e nāunau, ʻo taʻengata. ʻEmeni."
+  ]
+ ]
+}

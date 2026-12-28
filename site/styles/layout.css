@@ -133,7 +133,8 @@ details.pick[open] summary { margin-bottom: 0.5rem; }
 .live { font: var(--s-1) var(--ui); color: var(--ink2); min-height: 1.2em; margin: 0; }
 
 /* ---- scripts: each in a face made for it, a little larger where the letters are small ---- */
-:lang(grc), :lang(el) { font-family: "Side by Side Greek", var(--read); }
+:lang(cop) { font-family: "Noto Sans Coptic", var(--read); }
+:lang(grc), :lang(el) { font-family: "Libertinus Serif", var(--read); }
 :lang(syc), :lang(syr) { font-family: "Noto Sans Syriac", var(--read); font-size: 1.12em; line-height: 1.7; }
 :lang(am), :lang(gez), :lang(ti) { font-family: "Noto Serif Ethiopic", var(--read); line-height: 1.65; }
 :lang(ar) { font-family: "Mirza", var(--read); font-size: 1.15em; line-height: 1.8; }

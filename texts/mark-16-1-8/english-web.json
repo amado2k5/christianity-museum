@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "id": "english-web",
+ "lang": "en",
+ "dir": "ltr",
+ "edition": "World English Bible Classic",
+ "translator": null,
+ "lic": "pd",
+ "terms": "public domain (statement of eBible.org)",
+ "source": "source/world-english-bible",
+ "url": "https://ebible.org/details.php?id=eng-web",
+ "from": {
+  "file": "texts/mark-16-1-8.json",
+  "version": 4
+ },
+ "hash": "96dc0a93dc1a411011bd4641fe41649c414382064ab8ad7d4669a11307e45613",
+ "lines": [
+  [
+   "16:1",
+   "When the Sabbath was past, Mary Magdalene, and Mary the mother of James, and Salome bought spices, that they might come and anoint him."
+  ],
+  [
+   "16:2",
+   "Very early on the first day of the week, they came to the tomb when the sun had risen."
+  ],
+  [
+   "16:3",
+   "They were saying among themselves, “Who will roll away the stone from the door of the tomb for us?”"
+  ],
+  [
+   "16:4",
+   "for it was very big. Looking up, they saw that the stone was rolled back."
+  ],
+  [
+   "16:5",
+   "Entering into the tomb, they saw a young man sitting on the right side, dressed in a white robe; and they were amazed."
+  ],
+  [
+   "16:6",
+   "He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen! He is not here. See the place where they laid him!"
+  ],
+  [
+   "16:7",
+   "But go, tell his disciples and Peter, ‘He goes before you into Galilee. There you will see him, as he said to you.’”"
+  ],
+  [
+   "16:8",
+   "They went out, and fled from the tomb, for trembling and astonishment had come on them. They said nothing to anyone; for they were afraid."
+  ]
+ ]
+}
