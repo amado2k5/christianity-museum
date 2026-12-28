@@ -62,3 +62,11 @@ Gemini checked the internal consistency of the nine catalogue packets. Codex com
 The source rows give 1870s for the baptism painting, which now uses decade precision. The pendant 317829, Kongo figure 318319 and Goa figure 923382 retain the holder’s display dates. Their numeric bounds would misstate the period. The cover of the Roman Missal 769318 has distinct city, country and culture fields. The page now identifies the conflict.
 
 The triple cross records the different centuries of the figures. The pendant 464571 uses the holder’s place of manufacture. The box 910054 has no accession year in that row. The catalogue’s spellings and measurements are retained. The existing protected flags stay in force.
+
+## Subject entries · Gemini, 28 December 2026
+
+Gemini read the new entries against the attached abstracts and raised questions about the links. Codex compared the claims to the catalogue records and added sources where needed. The entries give examples from the studies. No person has checked them.
+
+The study of Bible translation now points to an example of a New Testament book. The second source discusses New Testament translation. The article about church chant identifies Ukraine and its traditions. [The journal entry](https://skhid.kubg.edu.ua/article/view/180794)
+
+The follow-up packet omitted the journal abstract after the link was updated. I reopened the journal page. Its abstract discusses the nineteenth- and twentieth-century histories of chant and the idea of lost unity. Its keywords name the three chant traditions.
