@@ -10,7 +10,7 @@ import { blank, row } from './shell.ts';
 export const block = (b: Block | undefined, cls = ''): Raw | '' => (b ? row(b.label, b.body, { id: at(b), ...(cls ? { cls } : {}), ...(b.n && b.n > 1 ? { small: num(b.n) } : {}) }) : '');
 
 /** The names in their own letters, each with its language. */
-export const forms = (v: Pick<RecordView, 'forms'>): Raw | '' => (v.forms.length ? h`<p class="forms">${join(v.forms.map((n) => h`${name(n.text, n.lang)} <span>${n.langName}</span>${n.latin ? h` ${name(n.latin, n.latinLang)}` : ''}${cites(n.note)}`), ' · ')}</p>` : '');
+export const forms = (v: Pick<RecordView, 'forms'>): Raw | '' => (v.forms.length ? h`<ul class="forms">${join(v.forms.map((n) => h`<li><span>${name(n.text, n.lang)}${n.latin ? h` ${name(n.latin, n.latinLang)}` : ''}${cites(n.note)}</span><span class="meta">${n.langName}</span></li>`), '')}</ul>` : '');
 
 const SHOWN = 5;
 const chapter = (ref: string): [string, string] => { const i = ref.lastIndexOf(':'); return i < 0 ? ['', ref] : [ref.slice(0, i + 1), ref.slice(i + 1)]; };
