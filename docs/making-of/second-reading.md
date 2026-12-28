@@ -33,3 +33,24 @@ Report: [second-reading-r04-gemini.md](second-reading-r04-gemini.md). One line f
 - latter-day-saints: kept. The relation to Salt Lake City cites the source of the place record; the packet had not printed that line.
 
 Changed besides, by the same rules: the Church of Greece, the Amish and the Methodists are now "related to" the church they came from, as their sources tell of no parting. Sentences in the present tense from old handbooks now name the book or its year: Constantinople, Jerusalem, Sinai, Athos, Milan, the Latin Church.
+
+
+## R-05, first packet
+
+Gemini checked the record metadata on 27 December 2026. The [download](second-reading-r05-1-gemini.md) contains only its opening paragraph. The following notes record the questions in the full on-screen report and the checks against the harvest.
+
+| Record | Decision |
+|---|---|
+| Matthew 6:9–13 | The file has ten versions. The record takes its licence from the public-domain English version. The Greek and Syriac editions carry separate CC BY statements. |
+| Luke 2:1–14 | Five versions. The Christmas link exists. A lectionary is needed to establish the use of these verses in a particular church. |
+| Mark 16:1–8 | Five versions. The Easter link exists. A lectionary is needed to identify the church and rite. |
+| Acts 2:1–11 | Four versions. The Greek edition has its own CC BY statement. The Pentecost link exists. A lectionary is needed for the exact selection. |
+| Nicene Creed | Re-extraction matched both editions. The notes explain the difference between the text of 381 and the western text. The public-domain statement for the western version comes from the pack. |
+| Didache 9 | Re-extraction matched the Greek text. The file and its version both carry CC BY-SA. |
+| Ephrem, Hymns on the Nativity | Re-extraction matched the first eight stanzas. The Syriac edition has its own CC BY statement. The Christmas link needs independent evidence of the use of this precise selection. |
+| Lenten prayer | The three parts match the Slavonic transcription. The title attributes the prayer to Ephrem. It does not establish authorship. |
+| French Confession | The three articles match the source pack. Its metadata misspells the translator’s name and assigns 1692 to her translation. Schaff, volume III, page 356, credits Emily O. Butler and identifies 1692 as the year of the older version. The museum names Butler and dates the confession to 1559. [Schaff’s edition](https://www.ccel.org/ccel/schaff/creeds3.iv.vii.html) |
+| Michael Row the Boat Ashore | The extraction matched verses 9 to 13. The work record gives the collection and the year 1867. |
+| Moravian Easter litany | The extraction matched the first part of the litany. The numbers are the museum’s own. |
+| Gospel of Matthew | This work has a passage with ten versions. The work itself has no version table. |
+| Licence and coverage | For a single-licence file the selected importer takes its terms from the manifest. For a mixed file the record names the version it uses, and each version keeps its own terms. All references from the packet resolve. The next packets need their own review for regional coverage. |
