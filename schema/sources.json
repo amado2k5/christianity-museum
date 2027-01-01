@@ -1217,6 +1217,24 @@
    "publisher": "Une Sacra",
    "desc": "M. L. McClure and C. L. Feltoe, translators, 1919. Une Sacra digital edition 1.1.",
    "url": "https://unesacra.com/downloads/classicos-cristaos/peregrinacao-de-egeria/peregrinacao-de-egeria-en-unesacra-com.pdf"
+  },
+  {
+   "id": "source/aphrahat-faith",
+   "label": "Demonstration 1: On Faith",
+   "kind": "web-page",
+   "lic": "link-only",
+   "publisher": "Digital Syriac Corpus",
+   "desc": "Aphrahat. Syriac transcription by David G. K. Taylor, based on the edition of Jean Parisot, 1894. Digital Syriac Corpus, 2019.",
+   "url": "https://syriaccorpus.org/1"
+  },
+  {
+   "id": "source/shenoute-letters",
+   "label": "Letters of Shenoute",
+   "kind": "document",
+   "lic": "link-only",
+   "publisher": "Alin Suciu",
+   "desc": "Anthony Alcock, translator. Letters 1–13 from the Coptic texts published by J. Leipoldt in 1931.",
+   "url": "https://alinsuciu.com/wp-content/uploads/2014/02/shenoute-letters.pdf"
   }
  ]
 }
