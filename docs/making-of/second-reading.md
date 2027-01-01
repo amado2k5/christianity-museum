@@ -90,3 +90,7 @@ Gemini read all four Oxford project records. The entry distinguishes the probabl
 ## The great codices · 28 December 2026
 
 Gemini checked the complete entries in the OCR of volume 4, printed pages 80–88. It identified the missing scan 114 and the garbled plates. I checked the sequence against the scan. The account uses the printed page numbers and avoids the early encyclopedia’s ranking of the manuscripts and its historical location for Sinaiticus. The Vatican Library catalogue gives the shelfmark and the order of books.
+
+## Tobit and Judith in two lists of books · 1 January 2027
+
+Gemini read the published excerpt of the Easter letter and the full Catechism section through note 108. It clarified that Athanasius attributed the choice of books for instruction to the Fathers. I corrected the attribution and added the Teaching of the Apostles and the Shepherd.

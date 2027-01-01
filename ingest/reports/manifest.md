@@ -6,7 +6,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 - 36 files, 9163 lines, 7624 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- the files were not looked at (--quick): how many wait is not known
+- 0 paths wait: their file is not finished
 - 7624 paths are left to import
 - 0 lines cannot be read
 
@@ -38,7 +38,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 - 1 files, 12 lines, 12 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- the files were not looked at (--quick): how many wait is not known
+- 0 paths wait: their file is not finished
 - 12 paths are left to import
 - 0 lines cannot be read
 
@@ -54,7 +54,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 - 5 files, 211 lines, 209 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- the files were not looked at (--quick): how many wait is not known
+- 0 paths wait: their file is not finished
 - 209 paths are left to import
 - 0 lines cannot be read
 
