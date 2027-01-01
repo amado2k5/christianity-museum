@@ -1172,6 +1172,24 @@
    "url": "https://digi.vatlib.it/mss/detail/Vat.gr.1209",
    "publisher": "Vatican Library",
    "lic": "link-only"
+  },
+  {
+   "id": "source/athanasius-letter-39",
+   "kind": "web-page",
+   "label": "Festal Letter 39",
+   "desc": "Athanasius of Alexandria, 367",
+   "publisher": "Coptic Study",
+   "url": "https://copticstudy.net/festal-letters-letter-39/",
+   "lic": "link-only"
+  },
+  {
+   "id": "source/catechism-canon",
+   "kind": "web-page",
+   "label": "The Canon of Scripture",
+   "desc": "Catechism of the Catholic Church",
+   "publisher": "Holy See",
+   "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html",
+   "lic": "link-only"
   }
  ]
 }
