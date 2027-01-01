@@ -98,3 +98,7 @@ Gemini read the published excerpt of the Easter letter and the full Catechism se
 ## Baruch and the Prayer of Manasseh · 1 January 2027
 
 Gemini read the complete published excerpt of the Easter letter, the Catechism section through note 108, the Orthodox Church in America’s answer and all thirty-nine Articles of Religion. I checked the lists and distinguished the two books of Maccabees named in Article VI from the unspecified number in the Orthodox answer. The wider subject of the biblical canons remains open.
+
+## Egeria on baptism and interpretation in Jerusalem · 1 January 2027
+
+Gemini read the full digital edition through its closing notice and checked the draft against the baptismal teaching and interpretation sections. I checked the forms of address and the description of Greek, Syriac and Latin. The surviving manuscript lacks its opening, ending and some leaves. The broader subject of Christian writers remains open.

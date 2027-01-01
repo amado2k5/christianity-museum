@@ -376,6 +376,32 @@
     }
    ],
    "unfiled": "The museum cites the published statements by their addresses and paraphrases their contents."
+  },
+  {
+   "id": "topic/egeria-jerusalem",
+   "label": "Egeria on baptism and interpretation in Jerusalem",
+   "kind": "history",
+   "tie": "Egeria describes the teaching of new Christians and the use of three languages in Jerusalem.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/egeria-pilgrimage",
+     "loc": "Baptism, sections 3–4 and 8–9",
+     "url": "https://unesacra.com/downloads/classicos-cristaos/peregrinacao-de-egeria/peregrinacao-de-egeria-en-unesacra-com.pdf"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "Egeria describes how worshippers heard the teaching in Greek, Syriac and Latin."
+    }
+   ],
+   "unfiled": "The original is cited by section."
   }
  ]
 }
