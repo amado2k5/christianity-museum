@@ -94,3 +94,7 @@ Gemini checked the complete entries in the OCR of volume 4, printed pages 80–8
 ## Tobit and Judith in two lists of books · 1 January 2027
 
 Gemini read the published excerpt of the Easter letter and the full Catechism section through note 108. It clarified that Athanasius attributed the choice of books for instruction to the Fathers. I corrected the attribution and added the Teaching of the Apostles and the Shepherd.
+
+## Baruch and the Prayer of Manasseh · 1 January 2027
+
+Gemini read the complete published excerpt of the Easter letter, the Catechism section through note 108, the Orthodox Church in America’s answer and all thirty-nine Articles of Religion. I checked the lists and distinguished the two books of Maccabees named in Article VI from the unspecified number in the Orthodox answer. The wider subject of the biblical canons remains open.
