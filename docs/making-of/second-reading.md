@@ -102,3 +102,7 @@ Gemini read the complete published excerpt of the Easter letter, the Catechism s
 ## Egeria on baptism and interpretation in Jerusalem · 1 January 2027
 
 Gemini read the full digital edition through its closing notice and checked the draft against the baptismal teaching and interpretation sections. I checked the forms of address and the description of Greek, Syriac and Latin. The surviving manuscript lacks its opening, ending and some leaves. The broader subject of Christian writers remains open.
+
+## Aphrahat and Shenoute · 1 January 2027
+
+Gemini read the Syriac text of Aphrahat’s first Demonstration through section 20 and Anthony Alcock’s translation of the thirteen letters through the last note. It checked both drafts against the complete texts. I checked the building image in sections 2–4 and the oath in letter 6. The amended account distinguishes the editor’s titles from the translator’s explanation and leaves the date in the corpus metadata out of the prose. The broader subject of Christian writers remains open.

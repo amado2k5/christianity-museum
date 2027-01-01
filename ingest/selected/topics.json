@@ -402,6 +402,58 @@
     }
    ],
    "unfiled": "The original is cited by section."
+  },
+  {
+   "id": "topic/aphrahat-on-faith",
+   "label": "Aphrahat on faith and the building of a house",
+   "kind": "history",
+   "tie": "Aphrahat explains faith through the image of a building.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/aphrahat-faith",
+     "loc": "Sections 1–4 and edition information",
+     "url": "https://syriaccorpus.org/1"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "In his first Demonstration, Aphrahat describes a foundation of stone and the building that rises from it."
+    }
+   ],
+   "unfiled": "The text is cited by section."
+  },
+  {
+   "id": "topic/shenoute-letters",
+   "label": "Shenoute’s letters on monastic vows",
+   "kind": "history",
+   "tie": "Shenoute discusses an oath in a letter to an elder.",
+   "x": {
+    "s": {
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/shenoute-letters",
+     "loc": "Introduction and letters 6–7",
+     "url": "https://alinsuciu.com/wp-content/uploads/2014/02/shenoute-letters.pdf"
+    }
+   ],
+   "said": [
+    {
+     "k": "found",
+     "s": 0,
+     "t": "The sixth letter includes a pledge and a discussion of how an oath might affect conduct."
+    }
+   ],
+   "unfiled": "The text is cited by section."
   }
  ]
 }
